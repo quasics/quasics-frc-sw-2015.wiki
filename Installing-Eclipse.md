@@ -12,6 +12,7 @@ How to set up Eclipse for Quasics code development
 # How To Set Up
 ## Eclipse Setup
 [(original instructions here)](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
+
 1. Download and install Java 8 JDK for your operating system [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Download Eclipse [here](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
 3. Run Installer _Is there an installer? please confirm_
