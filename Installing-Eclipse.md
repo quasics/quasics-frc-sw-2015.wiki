@@ -14,8 +14,7 @@ How to set up Eclipse for Quasics code development
 [(original instructions here)](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
 1. Download and install Java 8 JDK for your operating system [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Download Eclipse [here](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
-3. ?????????
-4. Profit
+3. Run Installer _Is there an installer? please confirm_
 
 ## FRC Toolkit Setup
 [(original instructions here)](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
@@ -23,7 +22,8 @@ How to set up Eclipse for Quasics code development
 2. Open Eclipse and open the "Install New Software" option under the "Help" menu
 3. Click the "Add..." button
 4. Under "Name" type "FRC Toolkits", and under URL type "http://first.wpi.edu/FRC/roborio/release/eclipse/"
-5. 
+5. Choose the C++ tool kits and agree to the EULA _More than one? Please confirm_ 
+6. Restart eclipse when prompted
 
 Open Eclipse
 Choose Your Workbench
