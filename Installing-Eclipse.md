@@ -40,6 +40,12 @@ How to set up Eclipse for Quasics code development
    * All but Mylyn Integration from Subclipse dropdown
    * Only the SVNKit Library from the SVNKit Tab
    * Mac Only get the svn adapter to use the pure Java adapter
+1. When you're done installing the above, restart Eclipse.
+
+## Accessing the team's repositories
+
+*Note:* The following steps assume that you've installed both Eclipse and the Subclipse plugins, and that you've set up a free [personal account on GitHub](https://github.com/join?source=header-home) (this site).
+
 1. After restarting, open the Window tab, go to the other option under showview, and select SVN Repositories under SVN
 1. Right Click the new space
 1. Select "New repository location" under new
