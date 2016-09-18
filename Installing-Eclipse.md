@@ -25,6 +25,7 @@ How to set up Eclipse for Quasics code development
 5. Choose the C++ tool kits and agree to the EULA _More than one? Please confirm_ 
 6. Restart eclipse when prompted
 
+## Subclipse Setup
 Open Eclipse
 Choose Your Workbench
 Under the Help tab, click Install new software
