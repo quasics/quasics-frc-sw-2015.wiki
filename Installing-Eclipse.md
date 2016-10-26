@@ -36,10 +36,10 @@ How to set up Eclipse for Quasics code development
 1. Enter the following
    * Under Name, put "Subclipse 1.10.x"
    * Under URL, put "http://subclipse.tigris.org/update_1.10.x/"
-1. Download and install the following from the dropdown menus
-   * All but Mylyn Integration from Subclipse dropdown
-   * Only the SVNKit Library from the SVNKit Tab
-   * Mac Only get the svn adapter to use the pure Java adapter
+1. Download and install the following from the dropdown menus:
+   * On the "Subclipse" dropdown: everything *except* "Mylyn Integration"
+   * On the "SVNKit" tab: the "SVNKit Library"
+   * (Mac Only) The "svn adapter" to use the pure Java adapter
 1. When you're done installing the above, restart Eclipse.
 
 ## Accessing the team's repositories
@@ -49,9 +49,5 @@ How to set up Eclipse for Quasics code development
 1. After restarting, open the Window tab, go to the other option under showview, and select SVN Repositories under SVN
 1. Right Click the new space
 1. Select "New repository location" under new
-1. Open browser and log into gmail/google
-1. Go to code.google.com
-1. Search for your file and go through to it (For example, go to quasics 2015 code after searching for quasics)
-1. Copy first URL from source tab
-1. Paste into bar
+1. In the field for the repository location, enter "https://github.com/quasics/quasics-frc-sw-2015.git".
 1. Follow instructions to download correct project.
