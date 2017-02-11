@@ -3,7 +3,7 @@
 
 ## Core Requirements   
    The things which first mandates be on every bot, mainly the control and power systems  
-   * [[RoboRio | RoboRio]]
+   * [[RoboRio]]
    * [[Power Distribution Panel (PDP) | Power Distribution Panel]]
    * [[Voltage Regulator Module (VRM) | Voltage Regulator Module]]
    * [[Robot Signal Light (RSL) | Robot Signal Light]]
@@ -16,7 +16,7 @@
    * [[Spark | Spark (Motor Controller)]]
    * [[Talon SR | Talon SR (Motor Controller)]]
    * [[Victor | Victor (Motor Controller)]]
-   * [[Spike Relay | Spike Relay]]  
+   * [[Spike Relay]]  
    *Note: The spike Relay only has full forward and full back settings, no in between*
 
 ## Motors
