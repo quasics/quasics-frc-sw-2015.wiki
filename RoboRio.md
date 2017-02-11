@@ -13,7 +13,15 @@ As the main robot controller for all FIRST Robotics Competition robots, the Nati
   * Used for analog sensors (such as [potentiometers](https://en.wikipedia.org/wiki/Potentiometer]))
   * **NOT** an output
 * Relay Rail
-  * Used exclusively with Relays (such as the [[Spike Relays|Spike Relay]])
+  * Used exclusively with Relays (such as the [[Spike Relay]])
 * CAN Bus
   * Used for various devices, such as
-    *Power Distribution Pannel
+    * [[Power Distribution Panel]]
+    * [[Pneumatic Control Module]]
+    * Some Motor Controllers, such as the [[Jaguar | Jaguar (Motor Controller)]]
+  * Stands for [**C**ontroller **A**rea **N**etwork](https://en.wikipedia.org/wiki/CAN_bus)
+* Various Serial Communications Ports
+  * [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus)
+  * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter)
+    * Main taken from the NavX MXP, and is used to communicate with the Arduino through a logic translator ([Fritzing diagram download](https://github.com/quasics/quasics-frc-sw-2015/raw/master/Arduino/Fritzing/Logic%20Translator%20Demo.fzz))
+    * 3.3 Volts
