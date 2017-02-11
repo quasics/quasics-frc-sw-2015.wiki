@@ -87,12 +87,12 @@
     		<th>ID</th>
     	</tr>
 		<tr>
-			<td>Camera</td>
+			<td>[[Camera|Cameras]]</td>
 			<td>USB</td>
 			<td>Camera 0</td>
 		</tr>
 		<tr>
-			<td>PDB</td>
+			<td>[[PDB|Power Distribution Panel]]</td>
 			<td>CAN</td>
 			<td>0</td>
 		</tr>
