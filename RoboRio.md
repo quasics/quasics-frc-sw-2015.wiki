@@ -37,3 +37,7 @@ As the main robot controller for all FIRST Robotics Competition robots, the Nati
   * [USB-A Ports](https://en.wikipedia.org/wiki/USB) (2)
     * What you think when you hear USB
     * Commonly used to power [[Arduino]] and to communicate with [[USB Cameras| Cameras]] such as the Microsoft LifeCam
+
+## Resources
+* [NI Manual](http://www.ni.com/pdf/manuals/375275a.pdf)
+* [General WPI Tips](http://wpilib.screenstepslive.com/s/4485)
