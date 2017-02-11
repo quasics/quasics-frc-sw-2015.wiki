@@ -1,5 +1,5 @@
 # NI RoboRio
-As the main robot controller for all FIRST Robotics Competition robots, the National Instruments RoboRio is the most important piece of the Control System. All other commands fall to the RoboRio, even those delegated to other controllers (such as the Arduino) and communicates directly with the driver laptop outside of competition, and the FMS during competition. The Rio gets its power from the [[Power Distribution Panel (PDP) | Power Distribution Panel]], and connects to the [[Robot Radio | FRC Radio]].
+As the main robot controller for all FIRST Robotics Competition robots, the National Instruments RoboRio is the most important piece of the Control System. All other commands fall to the RoboRio, even those delegated to other controllers (such as the [[Arduino]]) and communicates directly with the driver laptop outside of competition, and the FMS during competition. The Rio gets its power from the [[Power Distribution Panel (PDP) | Power Distribution Panel]], and connects to the [[Robot Radio | FRC Radio]].
 
 ## Communications possibilities
 * 6-Volt PWM Rail
@@ -23,6 +23,17 @@ As the main robot controller for all FIRST Robotics Competition robots, the Nati
 * Various Serial Communications Ports
   * [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus)
   * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter)
-    * Main taken from the NavX MXP, and is used to communicate with the Arduino through a logic translator ([Fritzing diagram download](https://github.com/quasics/quasics-frc-sw-2015/raw/master/Arduino/Fritzing/Logic%20Translator%20Demo.fzz))
+    * Main taken from the [[navX-MXP]], and is used to communicate with the [[Arduino]] through a logic translator 
+      * ([Fritzing diagram download here](https://github.com/quasics/quasics-frc-sw-2015/raw/master/Arduino/Fritzing/Logic%20Translator%20Demo.fzz))
     * 3.3 Volts
-  *[I%C2%B2C](https://en.wikipedia.org/wiki/I%C2%B2C)
+  * [I2C](https://en.wikipedia.org/wiki/I%C2%B2C)
+  * [Ethernet](https://en.wikipedia.org/wiki/Ethernet)
+    * Primarily used to communicate with the [[radio | FRC Radio]]
+    * Can be extended with Ethernet hubs, and other objects (mainly [[cameras|Cameras]]) can be connected to over Ethernet
+    * Can be used to directly connect to the RoboRio, without the need for a radio
+  * USB-B Port
+    * Another wired-communications option, the fallback.
+    * **IMPORTANT** You must use this port to image the RoboRio at the start of each new season, and it is your best option when updating the firmware
+  * [USB-A Ports](https://en.wikipedia.org/wiki/USB) (2)
+    * What you think when you hear USB
+    * Commonly used to power [[Arduino]] and to communicate with [[USB Cameras| Cameras]] such as the Microsoft LifeCam
