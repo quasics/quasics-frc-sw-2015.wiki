@@ -1,4 +1,7 @@
 # NI RoboRio
+
+![yolo](https://camo.githubusercontent.com/b342c3674a9c3aec1aa576412ba1dbd844f701ae/68747470733a2f2f6d696c696c616e69726f626f746963732e676974626f6f6b732e696f2f6672632d656c656374726963616c2d6269626c652f636f6e74656e742f726f626f52494f2f696d6167696e672e6a7067)
+
 As the main robot controller for all FIRST Robotics Competition robots, the National Instruments RoboRio is the most important piece of the Control System. All other commands fall to the RoboRio, even those delegated to other controllers (such as the [[Arduino]]) and communicates directly with the driver laptop outside of competition, and the FMS during competition. The Rio gets its power from the [[Power Distribution Panel (PDP) | Power Distribution Panel]], and connects to the [[Robot Radio | FRC Radio]].
 
 ## Communications possibilities
