@@ -8,3 +8,7 @@ The board gets its power directly from the main breaker and battery, with its co
 At the bottom of the image are 6 small connectors, in-between a 20 and a 10 amp car fuse. The pair furthest to the right (closest to the 10 A fuse) is the dedicated power supply for the [[RoboRio]]. The four remaining terminals provide power to the [[Voltage Regulator Module]] and the [[Pneumatic Control Module]].
 
 In order to be competition Legal, the [[RoboRio]] **MUST** connect to the PDB over [CAN](https://en.wikipedia.org/wiki/CAN_bus) for safety reasons. This can also be used to monitor current draw from specific terminals in code.
+
+## Other Resources
+* [WPILib C++ Reference](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classfrc_1_1PowerDistributionPanel.html)
+* [CTR Electronics Product Page](http://www.ctr-electronics.com/control-system/pdp.html#product_tabs_description_tabbed)
