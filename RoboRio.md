@@ -25,3 +25,4 @@ As the main robot controller for all FIRST Robotics Competition robots, the Nati
   * [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter)
     * Main taken from the NavX MXP, and is used to communicate with the Arduino through a logic translator ([Fritzing diagram download](https://github.com/quasics/quasics-frc-sw-2015/raw/master/Arduino/Fritzing/Logic%20Translator%20Demo.fzz))
     * 3.3 Volts
+  *[I%C2%B2C](https://en.wikipedia.org/wiki/I%C2%B2C)
