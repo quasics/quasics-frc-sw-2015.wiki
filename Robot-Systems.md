@@ -21,15 +21,23 @@
 
 ## Pneumatics system
    Generate and use compressed air to generate powerful and fast, binary state actuation
-   * **[[Pneumatic Control Module]]**
+   * **[[Pneumatic Control Module (PCM)| Pneumatic Control Module]]**
       * Central Controller for all things Pneumatic
    * [[Analog Pressure Sensor]]
       * Allows for the code to monitor tank Pressure
-   * **[[Pressure Switch]]**
-      * Turns off the compressor to prevent over-pressure situations
-   * **[[Pressure Gage]]**
+   * **Pressure Switch**
+      * Automatically turns off the compressor to prevent over-pressure situations
+      * Plugs into the "PRESSURE SW." leads on the [[PCM| Pneumatic Control Module]]
+   * **Pressure Gage**
       * Allows anyone to check robot pressure without powering up the robot
-   
+      * A simple black dial
+   * **[[Air Compressor]]**
+      * Compresses air for use in the pneumatic sub-system
+      * Can be on board or off board, but must always be powered from the "COMPRESSOR OUT" leads on the [[PCM| Pneumatic Control Module]] for safety reasons
+   * [[Solenoids]]
+      * Come in [single](http://www.andymark.com/product-p/am-2344.htm) and [double](http://www.andymark.com/CKD-4GA120-M5-E01-4-double-solenoid-valve-p/am-2343.htm) variants
+      * Controlled from the [[PCM| Pneumatic Control Module]], and control the flow of air from the tanks to the actuators (analogous to [Motor Controllers](https://github.com/quasics/quasics-frc-sw-2015/wiki/Robot-Systems/_edit#motor-controllers))
+
    _NOTE: **Bold lines are requirements**_
 
 ## Motors
