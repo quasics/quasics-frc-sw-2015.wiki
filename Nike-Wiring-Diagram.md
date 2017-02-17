@@ -31,22 +31,22 @@
 		<tr>
 			<td>0</td>
 			<td>DriveTrain FrontLeft</td>
-			<td>Talon MC</td>
+			<td>[[Talon MC|Talon SR (Motor Controller)]]</td>
 		</tr>
 		<tr>
 			<td>1</td>
 			<td>DriveTrain BackLeft</td>
-			<td>Talon MC</td>
+			<td>[[Talon MC|Talon SR (Motor Controller)]]</td>
 		</tr>
 		<tr>
 			<td>2</td>
 			<td>DriveTrain FrontRight</td>
-			<td>Talon MC</td>
+			<td>[[Talon MC|Talon SR (Motor Controller)]]</td>
 		</tr>
 		<tr>
 			<td>3</td>
 			<td>DriveTrain BackRight</td>
-			<td>Talon MC</td>
+			<td>[[Talon MC|Talon SR (Motor Controller)]]</td>
 		</tr>
 		<tr>
 			<td>4</td>
@@ -56,7 +56,7 @@
 		<tr>
 			<td>5</td>
 			<td>Gear Door </td>
-			<td>Servo</td>
+			<td>[[Servo]]</td>
 		</tr>
 		<tr>
 			<td>6</td>
@@ -66,7 +66,7 @@
 		<tr>
 			<td>7</td>
 			<td>Fuel Exhaust Gate (both actuators) </td>
-			<td>[Linear Actuator](http://www.andymark.com/product-p/am-3517.htm)</td>
+			<td> [[Linear Actuator| Servo]] </td>
 		</tr>
 	</table>
            	                                         
