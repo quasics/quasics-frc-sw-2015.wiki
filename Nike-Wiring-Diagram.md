@@ -68,6 +68,11 @@
 			<td>Fuel Exhaust Gate (both actuators) </td>
 			<td> [[Linear Actuator| Servo]] </td>
 		</tr>
+                <tr>
+			<td>8</td>
+			<td>Climber Motor</td>
+			<td>[[SPARK MC| Spark (Motor Controller)]]</td>
+		</tr>
 	</table>
            	                                         
 <h2>Other Devices</h2>
