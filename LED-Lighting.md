@@ -1,5 +1,3 @@
-# LED Lighting
-
 If you want to add lighting effects to your robot, LED strips are a great way to start it out.
 
 ## Analog LED strips
