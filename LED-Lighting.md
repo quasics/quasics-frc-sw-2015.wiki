@@ -1,5 +1,7 @@
 If you want to add lighting effects to your robot, LED strips are a great way to start it out.
 
+And if you need to document your circuits (and you *will*), I'd suggest looking at [Fritzing](http://fritzing.org/home/), which is a great open-source tool for just this task.
+
 ## Analog LED strips
 
 Analog LED strips basically work from an electrical standpoint as though they are a single (*huge*) LED.  As a result, while you can get some interesting effects with them (e.g., flashing, "breathing", etc.), you're going to be turning the whole strip on/off at once every time.  However, this can also make them easier to work with than a digital LED strip, and you can easily work up your lighting effects with a single RGB LED plugged into the circuit outside of the robot, and then just swap in the LED strip and everything will work exactly the same way (other than a higher power requirement).
