@@ -15,6 +15,7 @@ Price points generally range from under $5 to about $50, usually depending on a 
 * [Home page](https://www.arduino.cc/)
 * [Integrated development environment (IDE)](https://www.arduino.cc/en/main/software)
 * [Library documentation](http://playground.arduino.cc/Main/LibraryList)
+* [Some useful tutorials](https://www.sunfounder.com/learn/category/Super-Kit-V2-0-for-Arduino.html): I'd suggest at least Exercises 1-3 and 5-6 if you're planning on using the Arduino for lighting control.
 
 ## Raspberry Pi
 
