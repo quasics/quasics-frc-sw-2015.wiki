@@ -79,6 +79,40 @@
       * No Load RPM: 13,180 rpm (+/- 10%)
       * Max Torque: 0.4 N-m
    * [PG-71 (link is our most commonly used model)] (http://www.andymark.com/PG71-Gearmotor-With-Encoder-p/am-2971.htm)
-      * Massively slow, but ungodly powerful. Often used in elevators and shoulder motors for it massive torque and built-in encoder
+      * Massively slow, but ungodly powerful. Often used in elevators and shoulder motors for its massive torque and built-in encoder
       * No Load RPM: 75 rpm
       * Max Torque: 22.51 N-m
+
+## Extras
+### Cameras
+* Microsoft LifeCam - a good option for a driver's view camera.  Can also be used for basic image processing using the [image pipelines supported by the FRC libraries](https://wpilib.screenstepslive.com/s/4485/m/24194).
+* CMU Pixy - designed to provide basic image (color) recognition in embedded module, which means that you don't need to write any code in order to find the "bounding box" for stuff that you care about.  You just teach the camera what colors (or color codes) you care about, and then ask it, "Where do you see the stuff I want?"
+
+### Co-processing
+These provide an option for off-loading some processing from the Rio (e.g., for lights, vision control, etc.), which can make it easier to get stuff done.
+
+* Arduino
+* Raspberry Pi
+
+### LED Lighting
+If you want to add lighting effects to your robot, LED strips are a great way to start it out.
+
+#### Analog LED strips
+
+Analog LED strips basically work from an electrical standpoint as though they are a single (*huge*) LED.  As a result, while you can get some interesting effects with them (e.g., flashing, "breathing", etc.), you're going to be turning the whole strip on/off at once every time.  However, this can also make them easier to work with than a digital LED strip, and you can easily work up your lighting effects with a single RGB LED plugged into the circuit outside of the robot, and then just swap in the LED strip and everything will work exactly the same way (other than a higher power requirement).
+
+You may choose to control the LEDs directly from the Rio, or you may choose to have a co-processor (Arduino, Raspberry Pi, etc.) do so, optionally under some sort of "remote control" from the Rio.
+
+Some sources for analog LED strips:
+* AdaFruit [Analog RGBW LED Strip - RGB plus Cool White](https://www.adafruit.com/products/2440) - We used these (or something similar) on our 2016 FRC robot ("Dante").  They're also available in just RGB form, or in varying densities.
+* Amazon (various options, including [this one](https://www.amazon.com/Flexible-Non-waterproof-Christmas-Decoration-Daylight/dp/B00HSF65MC)).
+
+#### Digital LED strips
+
+Digital LED strips have tiny microprocessors embedded into the strip along with the lights.  As a result, each LED is individually programmable, allowing you to do more sophisticated stuff (e.g., use different colors along the strip, "chasing" lights that run around the strip, etc.).
+
+But with this sophistication comes greater complexity of control: you're pretty much going to *have* to use a computer of some sort (e.g., an Arduino, Raspberry Pi, etc.) to drive them, which drives up the cost of materials and programming effort.  It's also likely that it's *not* going to be your Rio that's directly controlling the lights, which means you'll also need to have a way for the Rio to communicate with the co-processor (e.g., via a serial port, SPI, or other interface).
+
+* Adafruit NeoPixels (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/products/1376)) was an option that we used on our 2017 FRC robot ("Nike").  In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an Arduino-powered circuit when writing the code to generate different patterns.
+* Other products from Adafruit include "[Digital RGB LED Weatherproof Strip - LPD8806 32 LED](https://www.adafruit.com/products/306)".
+* Other seller options exist, such as [this one on Amazon](https://www.amazon.com/NooElec-Addressable-Waterproof-Connectors-Pre-Soldered/dp/B008F05N54).
