@@ -2,6 +2,6 @@ Welcome to the Wiki for the Quasics (FRC team 2656) software group!
 
 The purpose of a wiki is to provide a website that "allows collaborative editing of its content and structure by its users."  In other words, it's intended to be a site that is easy for team members to edit and modify, which can give us a place to host documentation and other resources (designs, style guidelines, "how to" notes, etc.).
 
-##Useful Internal Links:
+## Useful Internal Links:
 * [[Robot Systems Main Page| Robot Systems]]
 * [[Robot Wiring Table|Nike Wiring Diagram]]
