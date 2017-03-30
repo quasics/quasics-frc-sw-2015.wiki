@@ -1,1 +1,8 @@
-![yolo](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjQ5qPrrP_SAhUE4iYKHXPuDCsQjRwIBw&url=https%3A%2F%2Fmililanirobotics.gitbooks.io%2Ffrc-electrical-bible%2Fcontent%2FMotor_Controllers%2Fvictor_888.html&bvm=bv.151325232,bs.1,d.amc&psig=AFQjCNHxvtLOMEEV3bp-GZGBQc_NilzGCA&ust=1491001840208031)
+# Victor Motor Controllers
+
+![yolo](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/Motor_Controllers/victor.png)
+
+The Victor Motor controller is a discontinued motor controller once produced be VexPro. Simple, reliable, and with active cooling from the small computer fan on standoffs above the main circuitry, powered from the battery leads
+
+## Useful Links 
+ *  [Programming Reference](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classfrc_1_1SpeedController.html)
