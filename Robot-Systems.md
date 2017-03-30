@@ -1,7 +1,7 @@
 # Robot Systems   
   This Page is designed as a breakout for the various system pages, giving descriptions of what falls under each category.
 
-*Core Requirements*
+## *Core Requirements*
 
    The things which FIRST mandates must be present on every bot, mainly the control and power systems:
    * [[RoboRio]]
@@ -11,7 +11,7 @@
    * [[Battery | FRC Batteries]]
    * [[Radio | FRC Radio]]
 
-*Motor Controllers and Other PWM Actuators*
+## *Motor Controllers and Other PWM Actuators*
 
    These are the actual interfaces between the RoboRio and the motors, and allow motor speeds to be set.
    * [[Jaguar | Jaguar (Motor Controller)]]
@@ -22,12 +22,12 @@
       * **Note: The spike Relay only has full forward and full back settings, no in-between**
    * [[Servo]]
 
-*Sensors*
+## *Sensors*
 
   * [[Quadrature Encoders]]
       * Sense rotation speed, direction, and distance.
 
-*Pneumatics system*
+## *Pneumatics system*
    Generate and use compressed air to generate powerful and fast, binary state actuation
    * **[[Pneumatic Control Module (PCM)| Pneumatic Control Module]]**
       * Central Controller for all things Pneumatic
@@ -66,13 +66,13 @@
 
    _NOTE: **Bold lines are safety requirements**_
 
-*Extra stuff*
+## *Extra stuff*
 
    * [[Cameras]]
    * [[Co-processing]]
    * [[LED Lighting]]
 
-## Motors
+## *Motors*
    The actual electrical motors driving robot motion (links are to supplier websites)
    * [CIM motor](http://www.andymark.com/CIM-Motor-p/am-0255.htm)
       * Motor of choice for the drive base.
