@@ -25,7 +25,7 @@
 <table>
     	<tr>
 			<th class="pound">#</th>
-			<th>Motor</th>
+			<th>Device</th>
 			<th>Type</th>
 		</tr>
 		<tr>
@@ -49,29 +49,19 @@
 			<td>[[Talon MC|Talon SR (Motor Controller)]]</td>
 		</tr>
 		<tr>
-			<td>4</td>
-			<td>Intake Motor </td>
-			<td>[[SPARK MC| Spark (Motor Controller)]]</td>
-		</tr>
-		<tr>
 			<td>5</td>
 			<td>Gear Door </td>
 			<td>[[Servo]]</td>
-		</tr>
-		<tr>
-			<td>6</td>
-			<td>Output Motor </td>
-			<td>[[SPARK MC| Spark (Motor Controller)]]</td>
-		</tr>
-		<tr>
-			<td>7</td>
-			<td>Fuel Exhaust Gate (both actuators) </td>
-			<td> [[Linear Actuator| Servo]] </td>
 		</tr>
                 <tr>
 			<td>8</td>
 			<td>Climber Motor</td>
 			<td>[[SPARK MC| Spark (Motor Controller)]]</td>
+		</tr>
+                <tr>
+			<td>9</td>
+			<td>Kicker Servo</td>
+			<td>[[Servo]]</td>
 		</tr>
 	</table>
            	                                         
