@@ -87,7 +87,7 @@
       * Smaller than the Mini-CIM, but much lighter. Excellent for motors on extensions. Much, much faster, and much much much weaker
       * No Load RPM: 13,180 rpm (+/- 10%)
       * Max Torque: 0.4 N-m
-   * [PG-71 (link is our most commonly used model)] (http://www.andymark.com/PG71-Gearmotor-With-Encoder-p/am-2971.htm)
+   * [PG-71 (link is our most commonly used model)](http://www.andymark.com/PG71-Gearmotor-With-Encoder-p/am-2971.htm)
       * Massively slow, but ungodly powerful. Often used in elevators and shoulder motors for its massive torque and built-in encoder
       * No Load RPM: 75 rpm
       * Max Torque: 22.51 N-m
