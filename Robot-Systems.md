@@ -26,6 +26,10 @@
 
   * [[Quadrature Encoders]]
       * Sense rotation speed, direction, and distance.
+  * [[Gyroscope]]
+      * Sense Robot Orientation
+  * [[NavX]]
+      * 9-Axis, MXP compatible [AHRS](https://en.wikipedia.org/wiki/Attitude_and_heading_reference_system)
 
 ## *Pneumatics system*
    Generate and use compressed air to generate powerful and fast, binary state actuation
