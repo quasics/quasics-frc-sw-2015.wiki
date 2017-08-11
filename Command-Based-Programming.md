@@ -17,9 +17,18 @@ Each subsystem will have its own set of basic functions, called primitives. Thes
 * Read the raw, unprocessed counts given by the Left/Right [[Encoder|Quadrature Encoders]]
 * Reset the Left/Right [[Encoder|Quadrature Encoders]] Distance/Raw Reading
 * Stop both [Motors](https://github.com/quasics/quasics-frc-sw-2015/wiki/Robot-Systems#motor-controllers-and-other-pwm-actuators)
+
 Note that all of the mentioned primitives serve as the most basic building blocks of any robot movement (setting the robot to move at a speed, understanding where it is pointing, and knowing how far/fast it has gone). Anything more complicated than this most basic level of functionality Is handled at higher levels
 
 ### Commands
-Commands organize the building blocks of the primitives into more complex chains of action. By convention, these commands generally only use one subsystem each. More coordinated action between subsystems is generally accomplished in the next level up, the [Command Group](https://github.com/quasics/quasics-frc-sw-2015/wiki/Command-Based-Programming#command-group)
+Commands organize the building blocks of the primitives into more complex chains of action. By convention, these commands generally only use one subsystem each. More coordinated action between subsystems is generally accomplished in the next level up, the [Command Group](https://github.com/quasics/quasics-frc-sw-2015/wiki/Command-Based-Programming#command-group). 
+
+These commands claim use of their respective subsystem(s) using the **Requires** tag. For example:
+
+`Requires(Robot::driveBase.get());`
+
+This would tell the [Scheduler](https://github.com/quasics/quasics-frc-sw-2015/wiki/Command-Based-Programming#scheduler) that this command uses the subsystem that the **driveBase** pointer (generally a shared pointer) from the **Robot** class references. Claiming use of a subsystem in this manner has a two-fold impact. Firstly, it allows the use of that specific subsystem's primitives. Secondly, the command cancels any other command attempting to use the same subsystem, calling the already running command's interrupted function. This second function assures that the first can be used
 
 ### Command Group
+
+### Scheduler
