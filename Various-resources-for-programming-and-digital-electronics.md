@@ -1,0 +1,30 @@
+## FRC (RoboRio) programming
+
+* [Installing Eclipse for C++/Java](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
+* [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
+
+## Arduino programming
+
+* [Arduino project site](https://www.arduino.cc)
+   * [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
+   * [Arduino language reference](https://www.arduino.cc/en/Reference/HomePage)
+* Some tutorials
+   * [From the Arduino project](https://www.arduino.cc/en/Tutorial/HomePage)
+   * Some commercial kits we've picked up
+      * [Sunfounder](https://www.sunfounder.com/learn)
+      * [Elegoo](https://www.elegoo.com/download/)
+
+Want to get some hardware to play with?  This is the stuff I've been buying for the team's use, but there's lots of other sellers out there.
+* [Arduino Uno](https://smile.amazon.com/gp/product/B01EWOE0UU/)
+* [Arduino Mega](https://www.amazon.com/gp/product/B01H4ZLZLQ)
+* A couple of kits from SunFounder, available with/without an Arduino: [kit 1](https://www.amazon.com/gp/product/B00CXMMDZI), [kit 2](https://www.amazon.com/gp/product/B00D9M4BQU)
+* A couple of kits from Elegoo: [basic kit](https://www.amazon.com/gp/product/B01DGD2GAO), [super starter kit](https://www.amazon.com/gp/product/B01D8KOZF4)
+
+## Digital electronics
+
+* [Fritzing](http://fritzing.org/home/) - a free tool for drawing circuit diagrams (used a lot in the Arduino world)
+
+## Version control
+
+**TODO(matt): Write this section**
+
