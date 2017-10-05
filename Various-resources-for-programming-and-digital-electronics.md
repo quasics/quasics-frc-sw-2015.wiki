@@ -1,7 +1,13 @@
 ## FRC (RoboRio) programming
 
+### Primary resources
+
 * [Installing Eclipse for C++/Java](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
+
+### Secondary resources (articles, etc.)
+
+* [Instructable on programming an FRC robot in 2015](http://www.instructables.com/id/Programming-an-FRC-Robot/)
 
 ## Arduino programming
 
