@@ -3,6 +3,18 @@
 ### Primary resources
 
 * [Installing Eclipse for C++/Java](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
+   * Changes from the FRC instructions:
+      * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same page.
+      * When downloading Eclipse, don't just use the "Download" link on the main page, and (at least in the lab) don't install it to "Program Files".
+         1. Scroll down a little and click on the "Packages" link
+         2. Follow the link to the "[Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package.
+         3. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
+         4. Open the downloaded archive and copy the Eclipse folder to someplace reasonable on your machine (e.g., your desktop).
+         5. Before starting Eclipse for the first time, you'll need to modify the "Eclipse.ini" file inside the extracted folder.
+            * Oracle has updated Java in a way that causes the current Eclipse build to crash on launch.  There is a work-around (documented [here](https://www.eclipse.org/forums/index.php/t/1089060/)) until the Eclipse group updates their app.
+      * You do **not** need to follow the steps in "Adding Java to C++ Eclipse" or "Setting up the JDK in eclipse".
+      * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
+
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
 
 ### Secondary resources (articles, etc.)
