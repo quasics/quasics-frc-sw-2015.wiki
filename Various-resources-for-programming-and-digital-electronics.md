@@ -3,7 +3,7 @@
 ### Primary resources
 
 * [Installing Eclipse for C++/Java](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
-   * Changes from the FRC instructions:
+   * Changes from the 2016-2017 FRC instructions:
       * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same page.
       * When downloading Eclipse, don't just use the "Download" link on the main page, and (at least in the lab) don't install it to "Program Files".
          1. Scroll down a little and click on the "Packages" link
