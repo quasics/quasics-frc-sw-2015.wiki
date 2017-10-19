@@ -40,7 +40,11 @@ Want to get some hardware to play with?  This is the stuff I've been buying for 
 
 ## Digital electronics
 
+### Software
 * [Fritzing](http://fritzing.org/home/) - a free tool for drawing circuit diagrams (used a lot in the Arduino world)
+
+### Sample circuits
+* [Basic NeoPixel strip circuit](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/CircuitDiagrams/BasicStrip.pdf)
 
 ## Version control
 
