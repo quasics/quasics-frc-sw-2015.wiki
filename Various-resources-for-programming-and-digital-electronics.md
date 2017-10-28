@@ -9,7 +9,7 @@
          1. Scroll down a little and click on the "Packages" link
          2. Follow the link to the "[Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package.
          3. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
-         4. Open the downloaded archive and copy the Eclipse folder to someplace reasonable on your machine (e.g., your desktop).
+         4. Open the downloaded archive and copy the Eclipse folder to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory.
       * Before starting Eclipse for the first time, you'll need to modify a file named "Eclipse.ini" (a.k.a. the "Eclipse configuration settings" file) inside the extracted folder.<p /> This is because Oracle has updated Java in a way that causes the current Eclipse build to crash on launch.  There is a work-around (documented [here](https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules)) <!-- https://www.eclipse.org/forums/index.php/t/1089060/ --> until the Eclipse group updates their app.
          1. Open up the extracted folder.
          2. Right-click on the configuration settings file.
