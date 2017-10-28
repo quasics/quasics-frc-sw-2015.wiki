@@ -18,6 +18,7 @@
          5. Save the file and close Wordpad.  (You should now be able to run Eclipse.)
       * You do **not** need to follow the steps in "Adding Java to C++ Eclipse" or "Setting up the JDK in eclipse".
       * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
+* [Installing Subclipse for version control](https://github.com/subclipse/subclipse/wiki)
 
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
 
