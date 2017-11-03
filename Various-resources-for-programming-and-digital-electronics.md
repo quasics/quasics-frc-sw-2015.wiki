@@ -4,13 +4,14 @@
 
 * [Installing Eclipse for C++/Java](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java)
    * Changes from the 2016-2017 FRC instructions:
-      * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same page.
+      * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same page.  However, you **must** install the [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version of the tools: Java 9 does not (yet) work in the FRC environment.
       * When downloading Eclipse, don't just use the "Download" link on the main page, and (at least in the lab) don't install it to "Program Files".
          1. Scroll down a little and click on the "Packages" link
          2. Follow the link to the "[Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package.
          3. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
          4. Open the downloaded archive and copy the Eclipse folder to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory.
-      * Before starting Eclipse for the first time, you'll need to modify a file named "Eclipse.ini" (a.k.a. the "Eclipse configuration settings" file) inside the extracted folder.<p /> This is because Oracle has updated Java in a way that causes the current Eclipse build to crash on launch.  There is a work-around (documented [here](https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules)) <!-- https://www.eclipse.org/forums/index.php/t/1089060/ --> until the Eclipse group updates their app.
+<!--
+      * Before starting Eclipse for the first time, you'll need to modify a file named "Eclipse.ini" (a.k.a. the "Eclipse configuration settings" file) inside the extracted folder.<p /> This is because Oracle has updated Java in a way that causes the current Eclipse build to crash on launch.  There is a work-around (documented [here](https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules)) until the Eclipse group updates their app.
          1. Open up the extracted folder.
          2. Right-click on the configuration settings file.
          3. Select "Open with | Wordpad" from the menu that appears.
@@ -18,6 +19,8 @@
          5. Save the file and close Wordpad.  (You should now be able to run Eclipse.)
       * You do **not** need to follow the steps in "Adding Java to C++ Eclipse" or "Setting up the JDK in eclipse".
       * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
+-->
+
 * [Installing Subclipse for version control](https://github.com/subclipse/subclipse/wiki)
 
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
