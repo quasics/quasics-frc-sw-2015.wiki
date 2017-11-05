@@ -29,6 +29,11 @@
 
 * [Instructable on programming an FRC robot in 2015](http://www.instructables.com/id/Programming-an-FRC-Robot/)
 
+### NavX support articles
+
+* [Magnetometer calibration](http://www.pdocs.kauailabs.com/navx-mxp/software/tools/magnetometer-calibration/)
+* [Sample code](http://www.pdocs.kauailabs.com/navx-mxp/examples/)
+
 ## Arduino programming
 
 * [Arduino project site](https://www.arduino.cc)
