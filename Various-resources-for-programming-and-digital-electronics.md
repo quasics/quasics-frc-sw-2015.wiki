@@ -61,10 +61,9 @@ Want to get some hardware to play with?  This is the stuff I've been buying for 
 
 ## Version control
 
-**TODO(matt): Write this section**
-
 Some useful introductory materials:
 * [Version control overview (video)](https://www.youtube.com/watch?v=6_JtvswKzII)
 * [A visual guide to version control](https://betterexplained.com/articles/a-visual-guide-to-version-control/)
 * [Software developers know source control](https://simpleprogrammer.com/2017/01/16/software-developers-know-source-control/)
 
+**TODO(matt): Add more to this section**
