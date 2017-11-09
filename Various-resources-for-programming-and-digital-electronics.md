@@ -24,6 +24,7 @@
 * [Installing Subclipse for version control](https://github.com/subclipse/subclipse/wiki)
 
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
+* [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
 
 ### Secondary resources (articles, etc.)
 
