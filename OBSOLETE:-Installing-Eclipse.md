@@ -1,3 +1,5 @@
+**These instructions are mostly obsolete, and have been replaced with those found [here](Setting-up-tools-for-programming-the-RoboRio).**
+
 # Introduction
 
 How to set up Eclipse for Quasics code development 
