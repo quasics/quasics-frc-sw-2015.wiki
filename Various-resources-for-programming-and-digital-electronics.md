@@ -49,3 +49,6 @@ Want to get some hardware to play with?  This is the stuff I've been buying for 
 
 ## Sample circuits
 * [Basic NeoPixel strip circuit](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/CircuitDiagrams/BasicStrip.pdf)
+
+## Misc. notes
+* [[LED-Lighting]]
