@@ -49,4 +49,14 @@ To install Subclipse for version control: <!-- (https://github.com/subclipse/sub
 
 # Checking out the code for the robot
 
-<b style="color: red;">TODO: Matt needs to fill this in</b>
+<b style="color: red;">TODO: Matt needs to fill this in, but the following is an old version of the instructions.</b>
+
+Note: The following steps assume that you've installed both Eclipse and the Subclipse plugins, and that you've set up a free personal account on GitHub (this site).
+
+   1. Start up Eclipse.
+   2. Open the Window tab, go to the "Other" option under "show view", and select "SVN Repositories" under the SVN group.
+   3. Right-click the new space
+   4. Select "New repository location" under new
+   5. In the field for the repository location, enter "https://github.com/quasics/quasics-frc-sw-2015.git".
+   6. Follow the instructions to download the correct project.
+
