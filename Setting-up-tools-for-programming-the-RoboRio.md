@@ -24,6 +24,8 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
       * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same area of Oracle's web site.  However, you **must** install the [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version of the tools, as Java 9 does not (yet) work in the FRC environment.
       * **Note:** There are several different versions of Java 8 available for download; make sure that you get the *latest* version -- the one with the highest number -- and just get the regular JRE, not the "Server JRE".
    2. [Installing the C++ Toolchains](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java#installing_the_c_toolchains_c_teams_only)
+      * **DO NOT INSTALL THE 2018 BETA TOOLS!!!**
+      * Until we determine otherwise, you want to install the "2017 (GCC 4.9.3)" version of the toolchain.
    3. To get Eclipse, use this process:
       1. [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package
       2. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
@@ -54,7 +56,7 @@ To install Subclipse for version control: <!-- (https://github.com/subclipse/sub
    4. Click "OK" to add the new software repository.
    5. Eclipse will scan the repository, and then present a list of components to be installed.  Select:
       * Core SVNKit Library
-      *Under Subclipse, everything except Subclipse intergration for Mylyn
+      * Under Subclipse, everything except Subclipse intergration for Mylyn
    6. Click "Next".
    7. Click "Next" again.
    8. Click on the radio button to accept the licensing terms, then click "Finish".
