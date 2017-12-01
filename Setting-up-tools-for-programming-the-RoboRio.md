@@ -53,7 +53,8 @@ To install Subclipse for version control: <!-- (https://github.com/subclipse/sub
       * Location: https://dl.bintray.com/subclipse/releases/subclipse/latest/
    4. Click "OK" to add the new software repository.
    5. Eclipse will scan the repository, and then present a list of components to be installed.  Select:
-      * <b style="color: red;">TODO: Matt needs to fill this in</b>
+      * Core SVNKit Library
+      *Under Subclipse, everything except Subclipse intergration for Mylyn
    6. Click "Next".
    7. Click "Next" again.
    8. Click on the radio button to accept the licensing terms, then click "Finish".
