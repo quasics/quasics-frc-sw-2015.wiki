@@ -70,8 +70,6 @@ To install Subclipse for version control: <!-- (https://github.com/subclipse/sub
 
 # Checking out the code for the robot
 
-<b style="color: red;">TODO: Matt needs to fill this in, but the following is an old version of the instructions.</b>
-
 Note: The following steps assume that you've installed both Eclipse and the Subclipse plugins, and that you've set up a free personal account on GitHub (this site).
 
    1. Start up Eclipse.
