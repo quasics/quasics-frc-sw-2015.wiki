@@ -15,6 +15,7 @@
 
 * [Magnetometer calibration](http://www.pdocs.kauailabs.com/navx-mxp/software/tools/magnetometer-calibration/)
 * [Sample code](http://www.pdocs.kauailabs.com/navx-mxp/examples/)
+* [Code documentation](http://www.kauailabs.com/public_files/navx-mxp/apidocs/c++/annotated.html)
 
 ### Version control
 
