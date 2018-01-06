@@ -6,15 +6,7 @@ There's four core things that you'll need to do in order to be able to get, modi
 
 # Getting a GitHub account set up
 
-Chances are good that if you're reading this, you already have an account.  But in case you don't, follow these instructions:
-
-   1. Go to <https://github.com>.
-   2. Click on the "Sign up" option.
-   3. Follow the instructions to create a personal account.
-   4. When asked to select your personal plan, choose "Unlimited public repositories for free."
-   5. In the "Tailor your experience" step, answer the questions as you feel appropriate (or click on the link to skip this step).
-   6. Once you've created your account, send your user name to Mr. Healy, so that he can add you as a contributor to the team's repository.
-   7. Watch your inbox at the email address you used to create the account for a note from GitHub, inviting you to be a contributor, and follow the directions to accept the invitation.
+Instructions are [here](Creating-a-GitHub-account).
 
 # Installing Eclipse and the FRC development tools
 
@@ -47,26 +39,7 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
 
 # Installing Subclipse
 
-To install Subclipse for version control: <!-- (https://github.com/subclipse/subclipse/wiki) -->
-   1. Open Eclipse
-   2. Select "Help | Install new software"
-   3. Click on the "Add..." button, then fill in the "Add Repository" dialog with:
-      * Name: Subclipse
-      * Location: https://dl.bintray.com/subclipse/releases/subclipse/latest/
-   4. Click "OK" to add the new software repository.
-   5. Eclipse will scan the repository, and then present a list of components to be installed.  Select:
-      * Core SVNKit Library
-      * Under Subclipse, everything except Subclipse intergration for Mylyn
-   6. Click "Next".
-   7. Click "Next" again.
-   8. Click on the radio button to accept the licensing terms, then click "Finish".
-   9. After a bit, Eclipse will display a prompt to ask if you're willing to install unsigned software.  Tell it to continue.
-   10. After installing the software, Eclipse will ask permission to restart.  Tell it to do so.
-   11. Once Eclipse has restarted, select "Windows | Preferences".
-   12. Click on the triangle next to "Team" in the list to the left of the preferences dialog.
-   13. Click on the entry for "Eclipse" in the list.
-   14. In the "SVN Interface" section, select the "SVNKit (Pure Java) SVNKit <version number>" option for the client.
-   15. Click "OK" to save the change.
+Instructions are [here](Installing-Subclipse-for-repo-access).
 
 # Checking out the code for the robot
 
