@@ -11,23 +11,6 @@ Instructions are [here](Creating-a-GitHub-account).
 
 # Installing Eclipse and the FRC development tools
 
-<TBD>
-
-# Installing Subclipse
-
-Instructions are [here](Installing-Subclipse-for-repo-access).
-
-# Checking out the code for the robot
-
-Instructions are [here](Checking-out-RoboRio-code-via-Eclipse)
-
-
-***
-
-**Note: everything from here down is under construction**
-
-# Installing Eclipse and the FRC development tools
-
 To install Eclipse, you'll need to follow a subset of the instructions from [FIRST's documentation](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), with the changes outlined below:
 
    1. [Getting Java](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#getting_java)
@@ -54,3 +37,11 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
       * You do **not** need to follow the steps in "Adding Java to C++ Eclipse" or "Setting up the JDK in eclipse".
       * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
 -->
+
+# Installing Subclipse
+
+Instructions are [here](Installing-Subclipse-for-repo-access).
+
+# Checking out the code for the robot
+
+Instructions are [here](Checking-out-RoboRio-code-via-Eclipse)
