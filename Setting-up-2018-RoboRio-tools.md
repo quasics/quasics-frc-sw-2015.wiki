@@ -39,7 +39,7 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
    3. To get Eclipse, use this process:
       1. Go to the page for the [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package
       2. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
-      3. Open the downloaded archive (e.g., by double-clicking on the downloaded file) and copy the "Eclipse" folder inside it to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory.
+      3. Open the downloaded archive (e.g., by double-clicking on the downloaded file) and copy the "Eclipse" folder inside it to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory on the machines in the workshop.
    4. [Starting Eclipse for the first time](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#starting_eclipse_for_the_first_time)
    5. [Configuring Eclipse](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#Configuring-eclipse)
    6. [Installing the development plugins - Option 1: Online Install](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#installing-the-development-plugins-option-1-online-install)
