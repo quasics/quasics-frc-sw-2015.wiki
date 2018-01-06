@@ -1,0 +1,56 @@
+
+There's four core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
+   * Get an account set up on GitHub (this site)
+   * Install Eclipse and the FRC development tools
+   * Install Subclipse, which is used to access the team's source code repository
+   * Check out an initial copy of the code for the project.
+
+# Getting a GitHub account set up
+
+Instructions are [here](Creating-a-GitHub-account).
+
+# Installing Eclipse and the FRC development tools
+
+<TBD>
+
+# Installing Subclipse
+
+Instructions are [here](Installing-Subclipse-for-repo-access).
+
+# Checking out the code for the robot
+
+Instructions are [here](Checking-out-RoboRio-code-via-Eclipse)
+
+
+***
+
+**Note: everything from here down is under construction**
+
+# Installing Eclipse and the FRC development tools
+
+To install Eclipse, you'll need to follow a subset of the instructions from [FIRST's documentation](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), with the changes outlined below:
+
+   1. [Getting Java](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#getting_java)
+      * Despite the FRC instructions saying that you need to have the JDK installed, that's really only if you're just going to write Java code for the robot.  We don't, and only the JRE is needed, which can be downloaded from a separate link on the same area of Oracle's web site.  However, you **must** install the [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) version of the tools, as Java 9 does not (yet) work for the FRC environment.
+      * **Note:** There are several different versions of Java 8 available for download; make sure that you get the *latest* version -- the one with the highest number -- and just get the regular JRE, not the "Server JRE".
+   2. [Installing the C++ Toolchains](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#installing_the_c_toolchains_c_teams_only)
+      * **DO NOT INSTALL THE 2018 BETA TOOLS!!!**
+      * Until we determine otherwise, you want to install the "2017 (GCC 4.9.3)" version of the toolchain.
+   3. To get Eclipse, use this process:
+      1. Go to the page for the [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package
+      2. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
+      3. Open the downloaded archive (e.g., by double-clicking on the downloaded file) and copy the "Eclipse" folder inside it to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory.
+   4. [Starting Eclipse for the first time](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#starting_eclipse_for_the_first_time)
+   5. [Configuring Eclipse](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#Configuring-eclipse)
+   6. [Installing the development plugins - Option 1: Online Install](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#installing-the-development-plugins-option-1-online-install)
+
+<!--
+      * Before starting Eclipse for the first time, you'll need to modify a file named "Eclipse.ini" (a.k.a. the "Eclipse configuration settings" file) inside the extracted folder.<p /> This is because Oracle has updated Java in a way that causes the current Eclipse build to crash on launch.  There is a work-around (documented [here](https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules)) until the Eclipse group updates their app.
+         1. Open up the extracted folder.
+         2. Right-click on the configuration settings file.
+         3. Select "Open with | Wordpad" from the menu that appears.
+         4. Scroll to the bottom of the file in Wordpad, and type "--add-modules=ALL-SYSTEM" (without quotes) on a line by itself at the end.
+         5. Save the file and close Wordpad.  (You should now be able to run Eclipse.)
+      * You do **not** need to follow the steps in "Adding Java to C++ Eclipse" or "Setting up the JDK in eclipse".
+      * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
+-->
