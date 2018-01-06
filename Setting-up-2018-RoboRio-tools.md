@@ -5,11 +5,11 @@ There's four core things that you'll need to do in order to be able to get, modi
    * Install Subclipse, which is used to access the team's source code repository
    * Check out an initial copy of the code for the project.
 
-# Getting a GitHub account set up
+# Phase 1: Getting a GitHub account set up
 
 Instructions are [here](Creating-a-GitHub-account).
 
-# Installing Eclipse and the FRC development tools
+# Phase 2: Installing Eclipse and the FRC development tools
 
 To install Eclipse, you'll need to follow a subset of the instructions from [FIRST's documentation](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java), with the changes outlined below:
 
@@ -38,10 +38,10 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
       * Make sure that you follow the "Option 1: Online Install" for installing the development plugins for Eclipse.
 -->
 
-# Installing Subclipse
+# Phase 3: Installing Subclipse
 
 Instructions are [here](Installing-Subclipse-for-repo-access).
 
-# Checking out the code for the robot
+# Phase 4: Checking out the code for the robot
 
 Instructions are [here](Checking-out-RoboRio-code-via-Eclipse)
