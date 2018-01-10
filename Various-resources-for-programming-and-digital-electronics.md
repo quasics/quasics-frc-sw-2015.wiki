@@ -9,6 +9,9 @@
    * The [WPILib project home](https://github.com/wpilibsuite)
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
 
+## SysAdmin resources
+* [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
+
 ## Secondary resources (articles, etc.)
 
 * [Instructable on programming an FRC robot in 2015](http://www.instructables.com/id/Programming-an-FRC-Robot/)
