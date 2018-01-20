@@ -8,6 +8,7 @@
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
    * The [WPILib project home](https://github.com/wpilibsuite)
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
+   * The [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP)
 
 ## SysAdmin resources
 * [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
