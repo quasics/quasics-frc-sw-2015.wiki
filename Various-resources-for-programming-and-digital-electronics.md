@@ -9,10 +9,14 @@
    * The [WPILib project home](https://github.com/wpilibsuite)
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
    * The [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP)
-   * [Some advice on using code produced by GRIP on your robot](https://wpilib.screenstepslive.com/s/currentCS/m/24194/l/674733-using-generated-code-in-a-robot-program)
-   * [FIRST docs on image processing, including distance computation](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288985-identifying-and-processing-the-targets)
    * [Sample images for the 2018 game](https://github.com/wpilibsuite/roboRIOVisionExamples/tree/master/2018)
-   * [Another team's sample code, including distance computation using the images](https://github.com/TheGuyWhoCodes/LiftTracker)
+   * Some useful FIRST documentation on specific aspects of image processing
+      * [Some advice on using code produced by GRIP on your robot](https://wpilib.screenstepslive.com/s/currentCS/m/24194/l/674733-using-generated-code-in-a-robot-program)
+      * [FIRST docs on image processing, including distance computation](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288985-identifying-and-processing-the-targets)
+      * [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
+   * Stuff from other teams
+      * [Vision Tracking in FRC — What I’ve Learned this Year](https://medium.com/@christopherariagno/vision-tracking-in-frc-what-ive-learned-this-year-2bbb2e713794)
+      * [Another team's sample code, including distance computation using the images](https://github.com/TheGuyWhoCodes/LiftTracker)
 
 ## SysAdmin resources
 * [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
