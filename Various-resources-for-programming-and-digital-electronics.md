@@ -10,6 +10,7 @@
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
    * The [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP)
    * [Some advice on using code produced by GRIP on your robot](https://wpilib.screenstepslive.com/s/currentCS/m/24194/l/674733-using-generated-code-in-a-robot-program)
+   * [FIRST docs on image processing, including distance computation](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288985-identifying-and-processing-the-targets)
    * [Sample images for the 2018 game](https://github.com/wpilibsuite/roboRIOVisionExamples/tree/master/2018)
    * [Another team's sample code, including distance computation using the images](https://github.com/TheGuyWhoCodes/LiftTracker)
 
