@@ -1,5 +1,5 @@
 
-## Some useful FIRST documentation on specific aspects of image processing
+## Some useful FIRST documentation
 * [Some advice on using code produced by GRIP on your robot](https://wpilib.screenstepslive.com/s/currentCS/m/24194/l/674733-using-generated-code-in-a-robot-program)
 * [FIRST docs on image processing, including distance computation](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288985-identifying-and-processing-the-targets)
 * [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
