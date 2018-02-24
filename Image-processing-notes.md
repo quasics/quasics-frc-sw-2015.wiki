@@ -26,6 +26,11 @@
 * [Specs for data when published by GRIP over HTTP](https://github.com/WPIRoboticsProjects/GRIP/wiki/HTTP)
    * Sample URL for data (assuming table name is "quasicsContoursReport", and you're browsing from the same machine): http://localhost:2084/GRIP/data?quasicsContoursReport
 
+* Accessing NetworkTables data on the robot
+   * [NetworkTable class documentation (from WPILib)](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classnt_1_1NetworkTable.html)
+   * [Reading array values published by NetworkTables](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/479908-reading-array-values-published-by-networktables)
+   * [Using TableViewer to see NetworkTable values](https://wpilib.screenstepslive.com/s/3120/m/7912/l/84115-using-tableviewer-to-see-networktable-values)
+
 ### Other ways to write the code
 * https://www.pyimagesearch.com/
 * http://robotpy.readthedocs.io/en/stable/guide/nt.html
