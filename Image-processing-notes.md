@@ -10,14 +10,23 @@
 ## OpenCV documentation of interest
 * [Calibrating your camera (to remove distortion)](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)
 
-## Stuff from other teams
+## Code and discussion from other teams
 * [Vision Tracking in FRC — What I’ve Learned this Year](https://medium.com/@christopherariagno/vision-tracking-in-frc-what-ive-learned-this-year-2bbb2e713794)
 * [Another team's sample code, including distance computation using the images](https://github.com/TheGuyWhoCodes/LiftTracker)
+* [GarnetSquadron4901/rpi-vision-processing](https://github.com/GarnetSquadron4901/rpi-vision-processing)
+* [Tower Tracker 1.0](https://www.chiefdelphi.com/forums/showthread.php?t=142173&highlight=towertracker)
+* ["What did you use?" thread on CD](https://www.chiefdelphi.com/forums/showthread.php?t=147984)
 
-## Things to consider when doing image processing on the driver's station
+## Working on the Driver's Station
+### Things to consider
 * The default URL for a USB camera plugged into the Rio is http://<ipaddress>:1181/stream.mjpg.  (For example, in the the lab using radio C, that's http://10.26.56.31:1181/stream.mjpg.)
 * [Reading network table data on the robot (e.g., data from the DS)](https://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side)
 
-## GRIP documentation
+### Using GRIP to do the work
 * [Specs for data when published by GRIP over HTTP](https://github.com/WPIRoboticsProjects/GRIP/wiki/HTTP)
    * Sample URL for data (assuming table name is "quasicsContoursReport", and you're browsing from the same machine): http://localhost:2084/GRIP/data?quasicsContoursReport
+
+### Other ways to write the code
+* https://www.pyimagesearch.com/
+* http://robotpy.readthedocs.io/en/stable/guide/nt.html
+* [Demo of streaming modified video from a camera (in Python)](https://github.com/robotpy/robotpy-cscore/blob/master/examples/httpcvstream.py)
