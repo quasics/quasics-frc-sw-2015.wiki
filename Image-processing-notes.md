@@ -29,7 +29,7 @@
 * Accessing NetworkTables data on the robot
    * [NetworkTable class documentation (from WPILib)](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classnt_1_1NetworkTable.html)
    * [Reading array values published by NetworkTables](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/479908-reading-array-values-published-by-networktables)
-   * [Using TableViewer to see NetworkTable values](https://wpilib.screenstepslive.com/s/3120/m/7912/l/84115-using-tableviewer-to-see-networktable-values)
+   * [Using TableViewer to see NetworkTable values (for debugging purposes)](https://wpilib.screenstepslive.com/s/3120/m/7912/l/84115-using-tableviewer-to-see-networktable-values)
 
 ### Other ways to write the code
 * https://www.pyimagesearch.com/
