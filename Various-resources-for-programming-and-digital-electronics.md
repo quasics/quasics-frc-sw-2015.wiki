@@ -8,6 +8,7 @@
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
    * The [WPILib project home](https://github.com/wpilibsuite)
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
+   * [Notes from 2018 work](Image-processing-notes)<br />
    * The [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP)
    * [Sample images for the 2018 game](https://github.com/wpilibsuite/roboRIOVisionExamples/tree/master/2018)
    * Some useful FIRST documentation on specific aspects of image processing
