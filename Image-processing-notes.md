@@ -14,10 +14,10 @@
 * [Vision Tracking in FRC — What I’ve Learned this Year](https://medium.com/@christopherariagno/vision-tracking-in-frc-what-ive-learned-this-year-2bbb2e713794)
 * [Another team's sample code, including distance computation using the images](https://github.com/TheGuyWhoCodes/LiftTracker)
 
-## Things to consider when doing image processing on the driver's station:
+## Things to consider when doing image processing on the driver's station
 * The default URL for a USB camera plugged into the Rio is http://<ipaddress>:1181/stream.mjpg.  (For example, in the the lab using radio C, that's http://10.26.56.31:1181/stream.mjpg.)
 * [Reading network table data on the robot (e.g., data from the DS)](https://wpilib.screenstepslive.com/s/3120/m/7912/l/80205-writing-a-simple-networktables-program-in-c-and-java-with-a-java-client-pc-side)
 
 ## GRIP documentation
-* [Specs for data published by GRIP over HTTP](https://github.com/WPIRoboticsProjects/GRIP/wiki/HTTP)
+* [Specs for data when published by GRIP over HTTP](https://github.com/WPIRoboticsProjects/GRIP/wiki/HTTP)
    * Sample URL for data (assuming table name is "quasicsContoursReport"): http://localhost:2084/GRIP/data?quasicsContoursReport
