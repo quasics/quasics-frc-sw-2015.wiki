@@ -20,4 +20,4 @@
 
 ## GRIP documentation
 * [Specs for data when published by GRIP over HTTP](https://github.com/WPIRoboticsProjects/GRIP/wiki/HTTP)
-   * Sample URL for data (assuming table name is "quasicsContoursReport"): http://localhost:2084/GRIP/data?quasicsContoursReport
+   * Sample URL for data (assuming table name is "quasicsContoursReport", and you're browsing from the same machine): http://localhost:2084/GRIP/data?quasicsContoursReport
