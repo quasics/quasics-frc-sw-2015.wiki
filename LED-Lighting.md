@@ -18,6 +18,13 @@ Digital LED strips have tiny microprocessors embedded into the strip along with 
 
 But with this sophistication comes greater complexity of control: you're pretty much going to *have* to use a computer of some sort (e.g., an Arduino, Raspberry Pi, etc.) to drive them, which drives up the cost of materials and programming effort.  It's also likely that it's *not* going to be your Rio that's directly controlling the lights, which means you'll also need to have a way for the Rio to communicate with the co-processor (e.g., via a serial port, SPI, or other interface).
 
-* Adafruit NeoPixels (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/products/1376)) was an option that we used on our 2017 FRC robot ("Nike").  In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an Arduino-powered circuit when writing the code to generate different patterns.
-* Other products from Adafruit include "[Digital RGB LED Weatherproof Strip - LPD8806 32 LED](https://www.adafruit.com/products/306)".
-* Other seller options exist, such as [this one on Amazon](https://www.amazon.com/NooElec-Addressable-Waterproof-Connectors-Pre-Soldered/dp/B008F05N54).
+* Strip lighting
+   * Adafruit NeoPixels (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/products/1376)) was an option that we used on our 2017 FRC robot ("Nike").  In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an Arduino-powered circuit when writing the code to generate different patterns.
+   * Other products from Adafruit include "[Digital RGB LED Weatherproof Strip - LPD8806 32 LED](https://www.adafruit.com/products/306)".
+   * Other seller options exist, such as [this one on Amazon](https://www.amazon.com/NooElec-Addressable-Waterproof-Connectors-Pre-Soldered/dp/B008F05N54).
+* "Christmas tree" style
+   * [ALITOVE WS2811](https://www.amazon.com/gp/product/B01AG923GI/) - 12mm diffused LEDs (NeoPixel compatible), with 50 LEDs per string, each string is about 11.5' long (and can be connected together)
+
+### Bonus points
+
+Want to drive multiple (separate) sets of lights from the same controller?  Check out some different options/approaches [here](https://github.com/FastLED/FastLED/wiki/Multiple-Controller-Examples).
