@@ -20,7 +20,7 @@ To install Eclipse, you'll need to follow a subset of the instructions from [FIR
       * **The tools have been updated for this year: make sure that you install the 2018 tools!!!**
       * Until we determine otherwise, you want to install the "2018 (GCC 5.5)" version of the toolchain.
    3. To get Eclipse, use this process:
-      1. Go to the page for the [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1)" package
+      1. Go to the page for the [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen3)" package <!-- Former link: https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen1 -->
       2. Download the archive package that's appropriate for your computer (e.g., 64-bit Windows in the lab).
       3. Open the downloaded archive (e.g., by double-clicking on the downloaded file) and copy the "Eclipse" folder inside it to someplace reasonable on your machine (e.g., your desktop).  Do **not** copy it to the "Program Files" directory on the machines in the workshop.
    4. [Starting Eclipse for the first time](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145002-installing-eclipse-c-java#starting_eclipse_for_the_first_time)
