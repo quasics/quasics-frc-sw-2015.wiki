@@ -9,5 +9,5 @@
 * "Thinking in C++" by Bruce Eckel ([volume 1](https://www.cs.rit.edu/~mjh/books/TICPP-2nd-ed-Vol-one/html/), [volume 2](https://www.cs.rit.edu/~mjh/books/TICPP-2nd-ed-Vol-two/html/))
    * The bulk of basic C++ stuff that's needed for FRC is in "volume 1", and even there, it's a comparatively small fraction of the content.
 
-# Some problems to try
-**TODO: Add these....**
+# Problems to try
+* [Some little projects that Mr. Healy has been writing up](https://www.cs.rit.edu/~mjh/classes/quasics/problems/)
