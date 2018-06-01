@@ -4,7 +4,9 @@ Before you do anything, plug in a logic translator. One side of it should be on 
 
 Ports are listed with the logic translator port first and the device port second. All ports listed for the roborio are actually found on the NavX in the 4 row "UART".
 
-Wiring is as follows:
+Wiring is as follows.
+
+**WARNING: The following connection set needs to be verified!**
 
 * On the side with a pin labeled "LV" (which has to be connected to the roborio NO EXCEPTIONS):
     * Logic translator port "LV" connects to the NavX port labeled "+"
@@ -16,5 +18,3 @@ Wiring is as follows:
     * wire the logic translator port directly across from the one labeled "GND" to a ground pin on the Arduino
     * wire the logic translator port RXI to the Arduino's TX1 port
     * wire the logic translator port TXO to the Arduino's RX1 port
-
-**WARNING: The above connection set needs to be verified!**
