@@ -46,6 +46,7 @@ Some useful introductory materials:
    * [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
    * [Arduino language reference](https://www.arduino.cc/en/Reference/HomePage)
 * Some tutorials
+   * [One possible pathway for our team](https://github.com/quasics/quasics-frc-sw-2015/wiki/Arduino-and-digital-electronics-pathway)
    * [From the Arduino project](https://www.arduino.cc/en/Tutorial/HomePage)
    * Some commercial kits we've picked up
       * [Sunfounder](https://www.sunfounder.com/learn)
