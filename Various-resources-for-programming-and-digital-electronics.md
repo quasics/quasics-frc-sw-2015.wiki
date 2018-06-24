@@ -9,9 +9,13 @@
    * The [WPILib project home](https://github.com/wpilibsuite)
 * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
    * [Notes from 2018 work](Image-processing-notes)<br />
+* [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 
 ## SysAdmin resources
+* [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
+   * Among other things, this provides documentation for LED status/color codes, etc.
 * [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
+* [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
 
 ## Secondary resources (articles, etc.)
 
@@ -39,6 +43,10 @@ Some useful introductory materials:
 * [Software developers know source control](https://simpleprogrammer.com/2017/01/16/software-developers-know-source-control/)
 
 **TODO(matt): Add more to this section**
+
+## Alternate programming options
+* [Programming robots in Python](https://robotpy.readthedocs.io/en/stable/guide/)
+   * [Using NetworkTables](http://robotpy.readthedocs.io/en/stable/guide/nt.html)
 
 # Arduino programming
 
@@ -75,3 +83,10 @@ Want to get some hardware to play with?  This is the stuff I've been buying for 
 ## Books
 * Bruce Eckel's "Thinking in C++" ([volume 1](https://www.cs.rit.edu/~mjh/books/TICPP-2nd-ed-Vol-one/html/), [volume 2](https://www.cs.rit.edu/~mjh/books/TICPP-2nd-ed-Vol-two/html/)
    * The editions linked to above are a little dated (having been published in 2000), but for what we do with the robots, the basics are all the same.  And this edition of the books were made freely available, which makes it convenient for our use.
+
+<hr />
+
+# General FRC resources
+* [The FRC Survival Guide](http://fernbanklinks.com/wp-content/uploads/2017/08/FRC_Survival_Guide_V2.pdf)
+* [An Idiot's 'Complete' Guide to FRC](https://hcwilson.weebly.com/uploads/3/8/4/6/38463501/frc_guide_-_arpan_rao.pdf)
+
