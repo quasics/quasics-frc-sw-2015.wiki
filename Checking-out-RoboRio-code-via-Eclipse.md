@@ -1,4 +1,4 @@
-**Checking out the code for the robot**
+# Checking out the code for the robot
 
 Note: The following steps assume that you've installed both Eclipse and the Subclipse plugins, and that you've set up a free personal account on GitHub (this site).
 
@@ -6,6 +6,7 @@ Note: The following steps assume that you've installed both Eclipse and the Subc
    2. Right-click on an empty space in the "Project Explorer" pane (often shown on the left by default).
    3. Select "Import..." from the menu that appears.
    4. Select "SVN > Checkout Projects from SVN" as your import wizard, and click on "Next".
+      * **Note: DO NOT use the "Git > Checkout Projects from Git" option.**  (See discussion below.)
    5. If the "Select/Create Location" window has "https://github.com/quasics/quasics-frc-sw-2015.git" listed as an option, click on the "Use existing repository location" radio button, select the Quasics entry in the list below, and click "Next".<br />If it's **not** listed as an option:
       1. Select "Create a new repository location" and click "Next".
       2. Enter "https://github.com/quasics/quasics-frc-sw-2015.git" as the URL, and click "Next".
@@ -18,3 +19,20 @@ Note: The following steps assume that you've installed both Eclipse and the Subc
       * Depth should be "Fully recursive" (to get *all* of the code).
       * "Allow unversioned obstructions" should be selected.
    8. Click "Finish".
+
+
+### So, why are we using Subversion tools instead of Git?
+
+GitHub's servers will allow people to work with a repository via either Git or Subversion tools.  The choice here is open to "religious debate" among software developers, but here's a really quick-and-dirty breakdown.
+
+   * With Subversion tools, when you check in your changes to the code, it's immediately sent to the repository on GitHub's servers, where they are available to other members of the team.
+   * With Git tools, when you check in your changes to the code, they're actually applied to a copy of the repository on your local machine.  You then need to go through some additional steps in order to "push" the changes up to the repository on GitHub's servers, which makes them available to other members of the team.
+
+There are some advantages to either model, depending on the situation.
+   * The "decentralized" model provided by Git means that it's easier to do offline development.
+      * For example, you can have the benefits of checking in your changes (e.g., the ability to undo them if something breaks, look at the differences between versions, etc.) even if you're not connected to the Internet (e.g., at a competition).
+   * The "centralized" model provided by Subversion means that any changes that are submitted are automatically published to a central location.  This means that we don't need to worry about some types of problems, such as:
+      * Changes being unavailable to other users because they were committed to a local repository but not pushed to the main repository (e.g., you fixed a bug in the workshop the night before a competition, but were using the Git model and didn't push it out to the main repository, and so it's not available on the machines at the event)
+      * Changes being lost, due to machine outages (e.g., you had committed some changes locally and were going to push them to the main server at the meeting on Saturday, but the district re-imaged all of the machines in the workshop, which means that your work is gone; etc.).
+
+This will appear to do the same thing, but any changes you subsequently check in on your machine _will stay on_ your machine without additional steps being taken.  (There's also some 
