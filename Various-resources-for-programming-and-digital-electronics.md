@@ -60,6 +60,7 @@ Some useful introductory materials:
    * Some commercial kits we've picked up
       * [Sunfounder](https://www.sunfounder.com/learn)
       * [Elegoo](https://www.elegoo.com/download/)
+   * [Scott's newfangled Extra Credit Program](https://github.com/quasics/quasics-frc-sw-2015/wiki/Scott's-Extra-Credit-Program)
 
 Want to get some hardware to play with?  This is the stuff I've been buying for the team's use, but there's lots of other sellers out there.
 * [Arduino Uno](https://smile.amazon.com/gp/product/B01EWOE0UU/)
