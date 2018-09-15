@@ -63,9 +63,20 @@ Some useful introductory materials:
 
 Want to get some hardware to play with?  This is the stuff I've been buying for the team's use, but there's lots of other sellers out there.
 * [Arduino Uno](https://smile.amazon.com/gp/product/B01EWOE0UU/)
+   * This is a small, single-board unit with a basic set of I/O pins.  It's great for basic experimentation.
 * [Arduino Mega](https://www.amazon.com/gp/product/B01H4ZLZLQ)
-* A couple of kits from SunFounder, available with/without an Arduino: [kit 1](https://www.amazon.com/gp/product/B00CXMMDZI), [kit 2](https://www.amazon.com/gp/product/B00D9M4BQU)
-* A couple of kits from Elegoo: [basic kit](https://www.amazon.com/gp/product/B01DGD2GAO), [super starter kit](https://www.amazon.com/gp/product/B01D8KOZF4)
+   * This is the Uno's bigger sibling, providing a number of additional I/O ports and other pins, as well as more memory (so you can store bigger programs or run longer light strips :-).
+* [Arduino Nano](https://smile.amazon.com/gp/product/B00CJ7EARG/)
+   * This is one of the Uno's _little_ siblings.  It's a single chip (well, OK, technically "a surface mount breadboard embedded version with integrated USB"), generally plugged into a breadboard for use in whipping up a more dedicated circuit.
+   * Please note that:
+      * You may need to set change the "Processor" setting (on the "Tools" menu in the Arduino IDE) to "ATmega328P (Old Bootloader)" in order to program these devices.
+      * A custom serial port driver may need to be installed in order for the Arduino IDE to communicate with them, depending on which version of the Nano you buy: the original version used a chip from FTDI for USB, which is supported by most operating systems, but is more expensive than the CH340 chips used in a lot of clones (and which is _not_ necessarily built into every OS).  These drivers can be found by doing a search for "CH340 drivers <your operating system>".
+* A couple of kits from SunFounder, providing LEDs, motors, wires, etc., and available with/without an Arduino:
+   * [kit 1](https://www.amazon.com/gp/product/B00CXMMDZI)
+   * [kit 2](https://www.amazon.com/gp/product/B00D9M4BQU)
+* A couple of kits from Elegoo:
+   * [basic kit](https://www.amazon.com/gp/product/B01DGD2GAO)
+   * [super starter kit](https://www.amazon.com/gp/product/B01D8KOZF4)
 
 # Digital electronics
 
