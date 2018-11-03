@@ -8,8 +8,9 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
 
    * 2019 pre-season:
       * [Instructions from FIRST for setting up the Alpha version of tools](https://wpilib.screenstepslive.com/s/currentCS/m/79833/c/259485)
-      * Additional notes:
+      * Additional notes from the Alpha:
          * If installing VS Code on a Mac, you may need to run the command "<code>xattr -d com.apple.quarantine <i>/path/to/where/you/installed/</i>Visual\ Studio\ Code.app</code>" in order to allow it to [automatically] update itself.
+         * The documented process for converting Eclipse projects to VS Code appears to not work (at least when attempted on a Mac): clicking on the "Upgrade Project" button doesn't actually *do* anything. :-(
    * Old:
       * 2017-2018 pre-season: [Instructions for setting up the tools and getting the code](Setting-up-(2017)-tools-for-programming-the-RoboRio)
 
