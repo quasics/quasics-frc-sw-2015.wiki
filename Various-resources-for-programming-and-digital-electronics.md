@@ -1,7 +1,10 @@
 # FRC (RoboRio) programming
 
    * 2018 season: [Instructions for setting up the tools and getting the code](Setting-up-2018-RoboRio-tools)
-   * 2017-2018 pre-season: [Instructions for setting up the tools and getting the code](Setting-up-(2017)-tools-for-programming-the-RoboRio)
+   * 2019 pre-season:
+      * [Instructions from FIRST for setting up the Alpha version of tools](https://wpilib.screenstepslive.com/s/currentCS/m/79833/c/259485)
+   * Old:
+      * 2017-2018 pre-season: [Instructions for setting up the tools and getting the code](Setting-up-(2017)-tools-for-programming-the-RoboRio)
 
 ## Primary resources
 
