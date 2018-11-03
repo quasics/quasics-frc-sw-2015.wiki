@@ -1,6 +1,11 @@
 # FRC (RoboRio) programming
 
-   * **(Current) 2018 season: [Instructions for setting up the tools and getting the code](Setting-up-2018-RoboRio-tools)**
+## Current instructions
+   * 2018 season: [Instructions for setting up the tools and getting the code](Setting-up-2018-RoboRio-tools)
+
+## Other versions
+The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2018 CODING** unless you really know what you're doing (and even then, talk to Matt first).
+
    * 2019 pre-season:
       * [Instructions from FIRST for setting up the Alpha version of tools](https://wpilib.screenstepslive.com/s/currentCS/m/79833/c/259485)
    * Old:
