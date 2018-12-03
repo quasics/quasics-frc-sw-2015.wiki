@@ -1,4 +1,4 @@
-# On "Simplified Grace" (2018 training platform)
+# On "[KatherineTrainer](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Quasics2018Code/KatherineTrainer)" (2019 pre-season training platform)
 
 ## Easier
    1. Compass Box: Using the "Navigation" and "DriveBase" sub-systems, create a "TurnToCompassHeading" command.  Then, create a CommandGroup that can move in a small square (first moving North, then East, then South, then West).
