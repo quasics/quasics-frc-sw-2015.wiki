@@ -32,6 +32,8 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
 ## Secondary resources (articles, etc.)
 
 * [Instructable on programming an FRC robot in 2015](http://www.instructables.com/id/Programming-an-FRC-Robot/)
+* [FRC Programming Done Right](https://frc-pdr.readthedocs.io/en/latest/)
+<!-- https://www.chiefdelphi.com/forums/showthread.php?t=166071&page=7 -->
 
 ### NavX support articles
 
