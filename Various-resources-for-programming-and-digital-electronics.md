@@ -1,7 +1,9 @@
 # FRC (RoboRio) programming
 
 ## Current instructions
-   * 2018 season: [Instructions for setting up the tools and getting the code](Setting-up-2018-RoboRio-tools)
+   * 2019 season:
+      * Instructions from FIRST on installing the core tools are available [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc).
+      * A page with the instructions for setting up our build environment will be available soon.
 
 ## Other versions
 The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2018 CODING** unless you really know what you're doing (and even then, talk to Matt first).
@@ -12,6 +14,7 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
          * If installing VS Code on a Mac, you may need to run the command "<code>xattr -d com.apple.quarantine <i>/path/to/where/you/installed/</i>Visual\ Studio\ Code.app</code>" in order to allow it to [automatically] update itself.
          * The documented process for converting Eclipse projects to VS Code appears to not work (at least when attempted on a Mac): clicking on the "Upgrade Project" button doesn't actually *do* anything. :-(
    * Old:
+      * 2018 season: [Instructions for setting up the tools and getting the code](Setting-up-2018-RoboRio-tools)
       * 2017-2018 pre-season: [Instructions for setting up the tools and getting the code](Setting-up-(2017)-tools-for-programming-the-RoboRio)
 
 ## Primary resources
