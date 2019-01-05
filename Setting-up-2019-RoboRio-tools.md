@@ -1,8 +1,9 @@
 
-There's four core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
-   * Get an account set up on GitHub (this site)
-   * Install Visual Studio Code and the FRC development tools
-   * Install Subclipse, which is used to access the team's source code repository
+There's five core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
+   * Get an account set up on GitHub (this site).
+   * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot.
+   * Install Subversion tools, which are used to access the team's source code repository.
+   * Install the Visual Studio Code extensions to allow Subversion to be used within the GUI.
    * Check out an initial copy of the code for the project.
 
 # Phase 1: Getting a GitHub account set up
