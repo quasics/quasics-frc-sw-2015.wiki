@@ -5,6 +5,7 @@ There's five core things that you'll need to do in order to be able to get, modi
    * Install Subversion tools, which are used to access the team's source code repository.
    * Install the Visual Studio Code extensions to allow Subversion to be used within the GUI.
    * Check out an initial copy of the code for the project.
+   * Open up the project in Visual Studio Code.
 
 # Phase 1: Getting a GitHub account set up
 
@@ -28,5 +29,10 @@ There's a couple of different options here, depending on the operating system yo
 Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 # Phase 5: Checking out the code for the robot
+
+   * [Using TortoiseSVN on Windows](Checking-out-RoboRio-code-via-TortoiseSVN)
+   * **TBD: Using command-line tools on Mac/Linux**
+
+# Phase 6: Opening up the project in Visual Studio Code
 
 **TBD**
