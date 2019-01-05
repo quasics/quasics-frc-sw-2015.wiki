@@ -1,0 +1,33 @@
+
+There's four core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
+   * Get an account set up on GitHub (this site)
+   * Install Visual Studio Code and the FRC development tools
+   * Install Subclipse, which is used to access the team's source code repository
+   * Check out an initial copy of the code for the project.
+
+# Phase 1: Getting a GitHub account set up
+
+Instructions are [here](Creating-a-GitHub-account).
+
+# Phase 2: Installing Visual Studio Code and the FRC development tools
+
+Follow the instructions from FIRST [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc) to install the development tools.
+
+# Phase 3: Installing Subversion tools to access the GitHub repository
+
+There's a couple of different options here, depending on the operating system you're using.
+
+   * If you're working on Microsoft Windows, the easiest tool set to use is probably TortoiseSVN; see directions [here](Installing-TortoiseSVN-for-repo-access).
+   * If you're working on a Mac or Linux machine, it may be simplest to install the command-line tools for these environments.  (They're also available for Windows.)  You can largely use them from within the Visual Studio Code via some extensions (covered below).
+      * Mac tools installs are covered in a lot of places, including [here](https://www.wikihow.com/Install-Subversion-on-Mac-OS-X).  If you need help with the part that talks about "edit[ing] your .profile", please talk to Mr. Healy.
+      * Linux tools installs are covered in a lot of places, including [here](https://linuxtechlab.com/simple-guide-to-install-svn-on-linux-apache-subversion/).  (We assume that if you're using Linux, you'll know the basics of using a terminal window; if not, please talk to Mr. Healy.)
+
+Instructions are [here](Installing-Subclipse-for-repo-access).
+
+# Phase 4: Installing Visual Studio Code extensions for Subversion use
+
+**TBD**
+
+# Phase 5: Checking out the code for the robot
+
+**TBD**
