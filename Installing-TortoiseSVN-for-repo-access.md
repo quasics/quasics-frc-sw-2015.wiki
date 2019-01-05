@@ -2,7 +2,7 @@
 
 TortoiseSVN is a tool that integrates directly with the Microsoft Windows File Explorer, allowing you to work with a repository via context menus (e.g., the menus that show up when you right-click on things) and affecting the icons that are shown for files/directories in Windows.  It's one of the most commonly-used Subversion tools in the Windows world.
 
-**Note:** at present, GitHub doesn't work with the very latest version of Subversion tools (1.11.x).  As a result, you'll need to install an older build, based on the Subversion 1.10.x tools.
+**Note:** at present, GitHub doesn't work with the very latest version of Subversion tools (1.11.x). <!-- https://groups.google.com/forum/#!searchin/tortoisesvn/github/tortoisesvn/qaJQ_K9Wbb8/lHM3-fE-AAAJ -->  As a result, you'll need to install an older build, based on the Subversion 1.10.x tools.
 
 To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/subclipse/wiki) -->
    1. Go to the "[Downloads](https://tortoisesvn.net/downloads.html)" page for TortoiseSVN.
