@@ -6,7 +6,7 @@
       * A page with the instructions for setting up our build environment have been started [here](Setting-up-2019-RoboRio-tools), but are not yet finished.
 
 ## Other versions
-The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2018 CODING** unless you really know what you're doing (and even then, talk to Matt first).
+The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2019 CODING** unless you really know what you're doing (and even then, talk to Matt first).
 
    * 2019 pre-season:
       * [Instructions from FIRST for setting up the Alpha version of tools](https://wpilib.screenstepslive.com/s/currentCS/m/79833/c/259485)
