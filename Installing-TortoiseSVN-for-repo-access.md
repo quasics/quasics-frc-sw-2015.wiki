@@ -19,4 +19,5 @@ To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/s
    10. When the "Ready to Install" screen comes up, click the "Install" button.
    11. If prompted by Windows/Windows Defender to approve the installation, go ahead and do so.
    12. If a "Files in Use" warning shows up, select the "Do not close applications" option and click the "OK" button.
+      * Note that this warning screen may be shown more than once.  If so, just repeat this step.
    13. After the install is completed, click on the button to restart your machine.
