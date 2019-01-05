@@ -1,5 +1,5 @@
 
-There's five core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
+There's six core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
    * Get an account set up on GitHub (this site).
    * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot.
    * Install Subversion tools, which are used to access the team's source code repository.
