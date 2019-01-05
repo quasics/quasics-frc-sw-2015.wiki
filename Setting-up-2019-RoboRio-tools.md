@@ -23,8 +23,6 @@ There's a couple of different options here, depending on the operating system yo
       * Mac tools installs are covered in a lot of places, including [here](https://www.wikihow.com/Install-Subversion-on-Mac-OS-X).  If you need help with the part that talks about "edit[ing] your .profile", please talk to Mr. Healy.
       * Linux tools installs are covered in a lot of places, including [here](https://linuxtechlab.com/simple-guide-to-install-svn-on-linux-apache-subversion/).  (We assume that if you're using Linux, you'll know the basics of using a terminal window; if not, please talk to Mr. Healy.)
 
-Instructions are [here](Installing-Subclipse-for-repo-access).
-
 # Phase 4: Installing Visual Studio Code extensions for Subversion use
 
 **TBD**
