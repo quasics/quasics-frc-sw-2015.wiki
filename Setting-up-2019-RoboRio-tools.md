@@ -25,7 +25,7 @@ There's a couple of different options here, depending on the operating system yo
 
 # Phase 4: Installing Visual Studio Code extensions for Subversion use
 
-**TBD**
+Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 # Phase 5: Checking out the code for the robot
 
