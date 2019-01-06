@@ -21,7 +21,9 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
 
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
    * The [WPILib project home](https://github.com/wpilibsuite)
-* [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
+* Video/vision processing
+   * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
+   * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
    * [Notes from 2018 work](Image-processing-notes)<br />
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 
