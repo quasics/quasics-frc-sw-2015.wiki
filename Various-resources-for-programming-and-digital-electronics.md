@@ -77,49 +77,6 @@ Some useful introductory materials:
 * [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
 * [Programming the radio](https://github.com/quasics/quasics-frc-sw-2015/wiki/Programming-the-radios-for-FRC)
 
-# Arduino programming
-
-* [Arduino project site](https://www.arduino.cc)
-   * [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
-   * [Arduino language reference](https://www.arduino.cc/en/Reference/HomePage)
-* Some tutorials
-   * [One possible pathway for our team](https://github.com/quasics/quasics-frc-sw-2015/wiki/Arduino-and-digital-electronics-pathway)
-   * [From the Arduino project](https://www.arduino.cc/en/Tutorial/HomePage)
-   * Some commercial kits we've picked up
-      * [Sunfounder](https://www.sunfounder.com/learn)
-      * [Elegoo](https://www.elegoo.com/download/)
-   * [Scott's newfangled Extra Credit Program](https://github.com/quasics/quasics-frc-sw-2015/wiki/Scott's-Extra-Credit-Program)
-
-Want to get some hardware to play with?  This is the stuff I've been buying for the team's use, but there's lots of other sellers out there.
-* [Arduino Uno](https://smile.amazon.com/gp/product/B01EWOE0UU/)
-   * This is a small, single-board unit with a basic set of I/O pins.  It's great for basic experimentation.
-* [Arduino Mega](https://www.amazon.com/gp/product/B01H4ZLZLQ)
-   * This is the Uno's bigger sibling, providing a number of additional I/O ports and other pins, as well as more memory (so you can store bigger programs or run longer light strips :-).
-* [Arduino Nano](https://smile.amazon.com/gp/product/B00CJ7EARG/)
-   * This is one of the Uno's _little_ siblings.  It's a single chip (well, OK, technically "a surface mount breadboard embedded version with integrated USB"), generally plugged into a breadboard for use in whipping up a more dedicated circuit.
-   * Please note that:
-      * You may need to set change the "Processor" setting (on the "Tools" menu in the Arduino IDE) to "ATmega328P (Old Bootloader)" in order to program these devices.
-      * A custom serial port driver may need to be installed in order for the Arduino IDE to communicate with them, depending on which version of the Nano you buy: the original version used a chip from FTDI for USB, which is supported by most operating systems, but is more expensive than the CH340 chips used in a lot of clones (and which is _not_ necessarily built into every OS).  These drivers can be found by doing a search for "CH340 drivers <your operating system>".
-* A couple of kits from SunFounder, providing LEDs, motors, wires, etc., and available with/without an Arduino:
-   * [kit 1](https://www.amazon.com/gp/product/B00CXMMDZI)
-   * [kit 2](https://www.amazon.com/gp/product/B00D9M4BQU)
-* A couple of kits from Elegoo:
-   * [basic kit](https://www.amazon.com/gp/product/B01DGD2GAO)
-   * [super starter kit](https://www.amazon.com/gp/product/B01D8KOZF4)
-
-# Digital electronics
-
-## Software
-* [Fritzing](http://fritzing.org/home/) - a free tool for drawing circuit diagrams (used a lot in the Arduino world)
-
-## Sample circuits
-* [Basic NeoPixel strip circuit](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/CircuitDiagrams/BasicStrip.pdf)
-
-## Misc. notes
-* [[LED Lighting]]
-* [Bi-Directional Logic Level Converter Hookup Guide](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide)
-   * These converters can be used to (safely) connect the serial port on a Robo Rio to a serial line on an Arduino (e.g., to allow the Rio to send commands for lighting control to an Arduino, or to ask it for information being obtained from a Pixy camera or sensors that are wired to the Arduino).  They allow signals (such as serial port data) that may be running at different voltages between the two devices to be translated cleanly (e.g., between the 5V used by an Arudino, and the 3.3V used by a device such as a RoboRio).
-
 # C++ programming resources
 ## Online compilers
 * [Online GDB](https://www.onlinegdb.com/online_c++_compiler)
@@ -131,6 +88,10 @@ Want to get some hardware to play with?  This is the stuff I've been buying for 
    * The editions linked to above are a little dated (having been published in 2000), but for what we do with the robots, the basics are all the same.  And this edition of each of the books was made freely available, which makes it convenient for our use.
 ## Problems
 * [Some little projects that Mr. Healy has been writing up](https://www.cs.rit.edu/~mjh/classes/quasics/problems/)
+
+# Other stuff
+* [Arduino information](Arduino-information)
+* [Digital electronics](Digital-electronics-resources)
 
 <hr />
 
