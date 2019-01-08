@@ -7,17 +7,17 @@ There's six core things that you'll need to do in order to be able to get, modif
    * Check out an initial copy of the code for the project.
    * Open up the project in Visual Studio Code.
 
-# Phase 1: Getting a GitHub account set up
+## Phase 1: Getting a GitHub account set up
 
 Instructions are [here](Creating-a-GitHub-account).
 
 **Note:** This doesn't actually need to be finished until you're ready to make _changes_ to the code, but it can take time (and people sometimes run into problems), so it's worth starting early.  You can continue on with the rest of what's outlined below while you're waiting to get an "invitation to collaborate" with the team on GitHub.
 
-# Phase 2: Installing Visual Studio Code and the FRC development tools
+## Phase 2: Installing Visual Studio Code and the FRC development tools
 
 Follow the instructions from FIRST [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc) to install the development tools.
 
-# Phase 3: Installing Subversion tools to access the GitHub repository
+## Phase 3: Installing Subversion tools to access the GitHub repository
 
 There's a couple of different options here, depending on the operating system you're using.
 
@@ -26,15 +26,15 @@ There's a couple of different options here, depending on the operating system yo
       * Mac tools installs are covered in a lot of places, including [here](https://www.wikihow.com/Install-Subversion-on-Mac-OS-X).  If you need help with the part that talks about "edit[ing] your .profile", please talk to Mr. Healy.
       * Linux tools installs are covered in a lot of places, including [here](https://linuxtechlab.com/simple-guide-to-install-svn-on-linux-apache-subversion/).  (We assume that if you're using Linux, you'll know the basics of using a terminal window; if not, please talk to Mr. Healy.)
 
-# Phase 4: Installing Visual Studio Code extensions for Subversion use
+## Phase 4: Installing Visual Studio Code extensions for Subversion use
 
 Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
-# Phase 5: Checking out the code for the robot
+## Phase 5: Checking out the code for the robot
 
    * [Using TortoiseSVN on Windows](Checking-out-RoboRio-code-via-TortoiseSVN)
    * **TBD: Using command-line tools on Mac/Linux**
 
-# Phase 6: Opening up the project in Visual Studio Code
+## Phase 6: Opening up the project in Visual Studio Code
 
 **TBD**
