@@ -1,11 +1,12 @@
 # FRC (RoboRio) programming
 
-## Current instructions
+## Setting up tools and getting the code
+### Current instructions
    * 2019 season:
       * Instructions from FIRST on installing the core tools are available [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc).
       * A page with the instructions for setting up our build environment have been started [here](Setting-up-2019-RoboRio-tools), but are not yet finished.
 
-## Other versions
+### Other versions
 The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2019 CODING** unless you really know what you're doing (and even then, talk to Matt first).
 
    * 2019 pre-season:
@@ -66,6 +67,7 @@ Some useful introductory materials:
 * [Version control overview (video)](https://www.youtube.com/watch?v=6_JtvswKzII)
 * [A visual guide to version control](https://betterexplained.com/articles/a-visual-guide-to-version-control/)
 * [Software developers know source control](https://simpleprogrammer.com/2017/01/16/software-developers-know-source-control/)
+* [Quick-start guide to TortoiseSVN (for Microsoft Windows)](https://tortoisesvn.net/docs/nightly/TortoiseSVN_en/tsvn-quick-start.html)
 
 **TODO(matt): Add more to this section**
 
