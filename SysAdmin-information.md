@@ -1,0 +1,7 @@
+# For the robot
+
+* [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
+   * Among other things, this provides documentation for LED status/color codes, etc.
+* [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
+* [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
+* [Programming the radio](https://github.com/quasics/quasics-frc-sw-2015/wiki/Programming-the-radios-for-FRC)
