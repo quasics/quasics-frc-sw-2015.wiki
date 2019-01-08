@@ -38,3 +38,11 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 ## Phase 6: Opening up the project in Visual Studio Code
 
 **TBD**
+
+<!--
+<hr />
+
+## Additional notes
+* [Version control in Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol)
+   * This actually focuses on using the Git version control tools, rather than Subversion, so it's less useful for us
+-->
