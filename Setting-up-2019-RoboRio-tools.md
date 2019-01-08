@@ -11,6 +11,8 @@ There's six core things that you'll need to do in order to be able to get, modif
 
 Instructions are [here](Creating-a-GitHub-account).
 
+**Note:** This doesn't actually need to be finished until you're ready to make _changes_ to the code, but it can take time (and people sometimes run into problems), so it's worth starting early.  You can continue on with the rest of what's outlined below while you're waiting to get an "invitation to collaborate" with the team on GitHub.
+
 # Phase 2: Installing Visual Studio Code and the FRC development tools
 
 Follow the instructions from FIRST [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc) to install the development tools.
