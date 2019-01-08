@@ -34,13 +34,6 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * [Encoders](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241875-encoders-measuring-rotation-of-a-wheel-or-other-shaft)
    * [Operating the robot with feedback from sensors (PID control)](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241879-operating-the-robot-with-feedback-from-sensors-pid-control)
 
-## SysAdmin resources
-* [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
-   * Among other things, this provides documentation for LED status/color codes, etc.
-* [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
-* [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
-* [Programming the radio](https://github.com/quasics/quasics-frc-sw-2015/wiki/Programming-the-radios-for-FRC)
-
 ## Secondary resources (articles, etc.)
 
 * [Instructable on programming an FRC robot in 2015](http://www.instructables.com/id/Programming-an-FRC-Robot/)
@@ -74,6 +67,15 @@ Some useful introductory materials:
 ## Alternate programming options
 * [Programming robots in Python](https://robotpy.readthedocs.io/en/stable/guide/)
    * [Using NetworkTables](http://robotpy.readthedocs.io/en/stable/guide/nt.html)
+
+# SysAdmin resources
+
+<!-- ## For the robot -->
+* [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
+   * Among other things, this provides documentation for LED status/color codes, etc.
+* [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
+* [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
+* [Programming the radio](https://github.com/quasics/quasics-frc-sw-2015/wiki/Programming-the-radios-for-FRC)
 
 # Arduino programming
 
