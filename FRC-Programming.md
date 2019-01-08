@@ -51,3 +51,7 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * [FRC-related product info](https://ez.analog.com/blogs/engineeringmind/2017/01/18/using-the-first-gyro-board-in-frc-labview), including pictures of installation on a Rio
    * [C++ docs for working with a gyro](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classfrc_1_1AnalogGyro.html)
    * [AndyMark product page](http://www.andymark.com/product-p/am-3555.htm)
+
+## Alternate programming options
+* [Programming robots in Python](https://robotpy.readthedocs.io/en/stable/guide/)
+   * [Using NetworkTables](http://robotpy.readthedocs.io/en/stable/guide/nt.html)
