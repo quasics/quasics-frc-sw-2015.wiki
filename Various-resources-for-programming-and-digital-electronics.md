@@ -26,6 +26,12 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
    * [Notes from 2018 work](Image-processing-notes)<br />
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
+* [Sensor handling](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/c/88682), a subset of which includes:
+   * [Limit switches](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241867-switches-using-limit-switches-to-control-behavior)
+   * [Accelerometers](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241870-accelerometers-measuring-acceleration-and-tilt)
+   * [Ultrasonic sensors (for distance measurement)](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241873-ultrasonic-sensors-measuring-robot-distance-to-a-surface)
+   * [Encoders](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241875-encoders-measuring-rotation-of-a-wheel-or-other-shaft)
+   * [Operating the robot with feedback from sensors (PID control)](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241879-operating-the-robot-with-feedback-from-sensors-pid-control)
 
 ## SysAdmin resources
 * [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
