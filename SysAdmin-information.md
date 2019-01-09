@@ -1,5 +1,6 @@
 # For the robot
 
+* [Links to software for offline installs of NI software, Rio/radio updater, etc.](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/480793-offline-installation-preparation)
 * [NI roboRio manual](http://www.ni.com/pdf/manuals/374474a.pdf)
    * Among other things, this provides documentation for LED status/color codes, etc.
 * [Re-imaging the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/144984-imaging-your-roborio)
