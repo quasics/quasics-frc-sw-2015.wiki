@@ -1,0 +1,24 @@
+1. Connect your web browser to the Raspberry Pi.
+   * The documentation from FIRST says to browse to http://frcvision.local/. This doesn't work in the lab, but the Raspberry Pi will show what its IP address is when it boots (if it's connected to a monitor).  During initial testing, this address was http://10.0.22.181/.
+1. Switch to the "Vision Settings" tab in the web page.
+1. The page will appear with the "Client" turned on and a random team number. Change the team number to the appropriate information (2656), then turn the "Client" switch off. 
+1. Click on the "Open Stream" button to the right of the chosen camera. (It will open in a separate tab)
+   * Mess around with preferences of camera vision until satisfied. 
+1. Return to the original tab. Towards the top, select the "**Writable**" option! 
+1. Select the "Copy Source Config From Camera" box in the Camera Settings area. 
+   * You will have to adjust sizes to your preference after clicking the "Copy Source Config From Camera" box because it will fill in default sizes.
+      * The other vision configurations will transfer properly, so don't worry about it but do double check it.
+1. **Save** using the save button at the bottom. 
+1. At the top, return the setting to "**Read-Only**" option!
+1. Switch to the "System Status" tab in the web page.
+1. Select the yellow "Restart System" button.
+   * The system will disconnect. Be patient and allow it to return its connection momentarily. 
+1. One the system has reconnected, return to the "Vision Settings" tab in the web page.
+1. Select the "Open Stream" button. 
+1. You're Done!
+   * If your changes are still present, you succeeded. 
+   * If not, try going through and doing it again. 
+* If you add a camera, you must officially "Add Connected Camera" and save it. Then you follow the same process. 
+   * The same steps apply for new cameras once added correctly. 
+
+* Any other questions, visit the site from FIRST at https://wpilib.screenstepslive.com/s/currentCS/m/85074
