@@ -23,6 +23,7 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
 * Video/vision processing
    * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
    * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
+      * [Configuring a camera on the RasPi server](Configuring-a-camera-on-the-Raspberry-Pi-server)
    * [Notes from 2018 work](Image-processing-notes)<br />
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 * [Sensor handling](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/c/88682), a subset of which includes:
