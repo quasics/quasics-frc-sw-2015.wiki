@@ -1,7 +1,6 @@
 1. Connect your web browser to the Raspberry Pi.
    * The documentation from FIRST says to browse to http://frcvision.local/. This doesn't work in the lab, but the Raspberry Pi will show what its IP address is when it boots (if it's connected to a monitor).  During initial testing, this address was http://10.0.22.181/.
-1. Switch to the "Vision Settings" tab in the web page.
-1. The page will appear with the "Client" turned on and a random team number. Change the team number to the appropriate information (2656), then turn the "Client" switch off. 
+1. (Optional) Switch to the "Vision Settings" tab in the web page. The page will appear with the "Client" turned on and a random team number. Change the team number to the appropriate information (2656), then (if the Rio is not on the network) turn the "Client" switch off. 
 1. Click on the "Open Stream" button to the right of the chosen camera. (It will open in a separate tab)
    * Mess around with preferences of camera vision until satisfied. 
 1. Return to the original tab. Towards the top, select the "**Writable**" option! 
