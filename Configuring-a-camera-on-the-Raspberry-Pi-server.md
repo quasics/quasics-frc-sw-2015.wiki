@@ -8,6 +8,7 @@
    * A new tab to use in configuring the settings for the camera will open in a separate tab.  (You may need to refresh the page before the video stream is actually shown.)
    * Mess around with preferences of camera vision until satisfied. 
 1. Return to the original tab. Towards the top, select the "**Writable**" option! 
+1. Select the camera name. 
 1. Select the "Copy Source Config From Camera" box in the Camera Settings area. 
    * You will have to adjust sizes to your preference after clicking the "Copy Source Config From Camera" box because it will fill in default sizes.
       * The other vision configurations will transfer properly, so don't worry about it but do double check it.
