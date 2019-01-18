@@ -20,7 +20,7 @@
    * If your changes are still present, you succeeded. 
    * If not, try going through and doing it again. 
 
-## To add a new camera to the RasPi:
+## To add a new camera to the RasPi
 1. Connect your web browser to the Raspberry Pi.
 1. Switch to the "Vision Settings" tab in the web page.
 1. Click on the "Add Connected Camera" button towards the bottom of the page.
