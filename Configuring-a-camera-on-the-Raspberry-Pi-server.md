@@ -1,6 +1,8 @@
+## Configuring an existing camera
 1. Connect your web browser to the Raspberry Pi.
    * The documentation from FIRST says to browse to http://frcvision.local/. This doesn't work in the lab, but the Raspberry Pi will show what its IP address is when it boots (if it's connected to a monitor).  During initial testing, this address was http://10.0.22.181/.
-1. (Optional) Switch to the "Vision Settings" tab in the web page. The page will appear with the "Client" turned on and a random team number. Change the team number to the appropriate information (2656), then (if the Rio is not on the network) turn the "Client" switch off. 
+1. Switch to the "Vision Settings" tab in the web page.
+1. (Optional) The page will appear with the "Client" turned on and a random team number. Change the team number to the appropriate information (2656), then (if the Rio is not on the network) turn the "Client" switch off. 
 1. Click on the "Open Stream" button to the right of the chosen camera. (It will open in a separate tab)
    * Mess around with preferences of camera vision until satisfied. 
 1. Return to the original tab. Towards the top, select the "**Writable**" option! 
@@ -17,7 +19,15 @@
 1. You're Done!
    * If your changes are still present, you succeeded. 
    * If not, try going through and doing it again. 
-* If you add a camera, you must officially "Add Connected Camera" and save it. Then you follow the same process. 
-   * The same steps apply for new cameras once added correctly. 
+
+## To add a new camera to the RasPi:
+1. Connect your web browser to the Raspberry Pi.
+1. Switch to the "Vision Settings" tab in the web page.
+1. Click on the "Add Connected Camera" button towards the bottom of the page.
+1. Select the path to the camera being added (e.g., "/dev/video1").
+1. Click on the "Writeable" button at the top.
+1. Click on the "Save" button at the bottom to make sure that the Rio "knows" that there's a new camera on board.
+1. Click on the "Read-Only" button at the top.
+1. Configure the new camera, following the process outlined above.
 
 * Any other questions, visit the site from FIRST at https://wpilib.screenstepslive.com/s/currentCS/m/85074
