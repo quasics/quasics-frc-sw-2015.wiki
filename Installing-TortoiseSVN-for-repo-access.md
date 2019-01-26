@@ -23,3 +23,7 @@ To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/s
       * Note that this warning screen may be shown more than once.  If so, just repeat this step.
    14. After the install completes, click on the "Finish" button.
    15. If you were shown the "Files in Use" warning during the install, restart your machine.
+   16. Right-click on an empty area of your desktop, and select "TortoiseSVN | Settings" from the menu that pops up.
+   17. In the "Settings" dialog, click in the "Global Ignore Settings" field on the right-hand side, and add "`.gradle build`" (without the quotes, but with the space between them) to the list of stuff shown.
+      * This is telling TortoiseSVN that the folders named ".gradle" and "build" aren't part of what should be stored in the repository.  This is OK (and in fact is _required_), since these are created uniquely on each machine, and **MUST NOT** be checked into the repository.
+   18. Click on the "OK" button to save the changes.
