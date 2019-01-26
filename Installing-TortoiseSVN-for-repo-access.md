@@ -22,7 +22,8 @@ To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/s
    1. Run the downloaded installer.
    1. When the "Welcome" screen comes up, click the "Next" button.
    1. When the license screen comes up, click the "Next" button.
-   1. (**IMPORTANT**) Make sure that the option to install the "Command-line tools" is enabled (along with the other default settings).
+   1. (**IMPORTANT**) Make sure that the option to install the "Command-line tools" is enabled (i.e., doesn't have a red "X" next to it), along with the other default settings.
+      * This is telling the installer to not just install the GUI/point-and-click tools, but also the ones that Visual Studio Code will be able to use.
    1. When the "Custom setup" screen comes up, click the "Next" button.
    1. When the "Ready to Install" screen comes up, click the "Install" button.
    1. If prompted by Windows/Windows Defender to approve the installation, go ahead and do so.
