@@ -15,7 +15,7 @@ To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/s
    6. Run the downloaded installer.
    7. When the "Welcome" screen comes up, click the "Next" button.
    8. When the license screen comes up, click the "Next" button.
-   9. Make sure that the option to install the "Command-line tools" is enabled (along with the other default settings).
+   9. (**IMPORTANT**) Make sure that the option to install the "Command-line tools" is enabled (along with the other default settings).
    10. When the "Custom setup" screen comes up, click the "Next" button.
    11. When the "Ready to Install" screen comes up, click the "Install" button.
    12. If prompted by Windows/Windows Defender to approve the installation, go ahead and do so.
