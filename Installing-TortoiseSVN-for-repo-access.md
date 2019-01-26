@@ -2,13 +2,16 @@
 
 TortoiseSVN is a tool that integrates directly with the Microsoft Windows File Explorer, allowing you to work with a repository via context menus (e.g., the menus that show up when you right-click on things) and affecting the icons that are shown for files/directories in Windows.  It's one of the most commonly-used Subversion tools in the Windows world.
 
-**Note:** at present, GitHub doesn't work with the very latest version of Subversion tools (1.11.x). <!-- https://groups.google.com/forum/#!searchin/tortoisesvn/github/tortoisesvn/qaJQ_K9Wbb8/lHM3-fE-AAAJ -->  As a result, you'll need to install an older build, based on the Subversion 1.10.x tools.
+**THIS IS VERY IMPORTANT: PLEASE READ AND FOLLOW THE FOLLOWING INSTRUCTIONS _CAREFULLY_.  IF YOU JUST DO WHAT SEEMS OBVIOUS, THE INSTALL WILL COMPLETE, BUT YOU WILL WIND UP WITH SOMETHING THAT EITHER (A) WON'T WORK WITH GITHUB, OR (B) WON'T WORK WITH VISUAL STUDIO CODE, OR (MORE LIKELY) (C) BOTH.**
+
+<!-- **Note:** at present, GitHub doesn't work with the very latest version of Subversion tools (1.11.x).  As a result, you'll need to install an older build, based on the Subversion 1.10.x tools. -->
+<!-- https://groups.google.com/forum/#!searchin/tortoisesvn/github/tortoisesvn/qaJQ_K9Wbb8/lHM3-fE-AAAJ -->
 
 To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/subclipse/wiki) -->
    1. Go to the "[Downloads](https://tortoisesvn.net/downloads.html)" page for TortoiseSVN.
-   1. Scroll down to the "Older Releases" section of the page, and click on the link to get to older versions.
+   1. Scroll down to the "**Older Releases**" section of the page, and click on the link to get to older versions.
       * Alternatively, just click [here](https://osdn.net/projects/tortoisesvn/storage/).
-   1. Click on the folder link for the latest version of the 1.10.x line (e.g., "1.10.2").
+   1. Click on the folder link for the latest version of the 1.10.x line (e.g., "1.10.3").
    1. Click on the folder link for the "Application".
    1. Click on the link for the version of the TortoiseSVN installer that's right for your machine (win32 for 32-bit machines, x64 for 64-bit machines).
       * The download should begin automatically.
