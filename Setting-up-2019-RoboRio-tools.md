@@ -39,6 +39,33 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 **TBD**
 
+### Building code for the robot
+
+   1. Start Visual Studio Code (VSC).
+      * If you're on Windows, the installer will typically have put a shortcut to this on your desktop, and you can just double-click that.
+   1. Select "Open Folder..." from the "File" menu, browse into the project folder that you checked out and want to work in (e.g., the "Quasics2019Code/HedyLamarr" folder), and click on the "Select Folder" button.
+      * VSC will update the UI to show the folder's contents, and will building its idea of how everything works.  Be patient, as this can take a little while.
+      * Among other things, a panel will open up, showing that it's "Executing task: gradlew generateVsCodeConfig" and other stuff (such as "Starting Daemon").
+      * Keep being patient.
+   1. A number of warnings and other indications may pop up periodically, such as "Intellisense configurations might have been updated.  Refresh them now?"  Feel free to say "Yes" when these appear.  (You may then be prompted to restart something: feel free to say "Yes" to this, too.)
+      * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSC uses to do that.  But it's a good sign.
+      * If you see an error message that you don't understand, come find Mr. Healy or a more experienced coder, and they'll help you out.
+   1. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
+   1. Pick the "WPILib: Build Robot Code" command to compile the robot code.
+      * Be patient while the code builds.
+      * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
+
+### Deploying code on the robot
+
+   1. Turn on the robot.
+   1. Connect the laptop to the robot, either via an Ethernet cable or by switching the laptop's WiFi over to the network provided by the robot's radio.
+   1. Within Visual Studio Code (VSC), open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
+   1. Pick the "WPILib: Deploy Robot Code" command.
+      * You can also just hit <Shift+F5> to run the "Deploy code" process, without going through the command window.
+
+
+
+
 <!--
 <hr />
 
