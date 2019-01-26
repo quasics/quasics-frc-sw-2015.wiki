@@ -37,7 +37,7 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 ## Phase 6: Opening up the project in Visual Studio Code
 
-**TBD**
+**NOTE: This section is still under construction.  Please feel free to update it as needed!!!**
 
 ### Building code for the robot
 
