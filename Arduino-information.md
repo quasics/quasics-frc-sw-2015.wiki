@@ -29,3 +29,8 @@ Want to get some hardware to play with?  This is the stuff that Matt has been bu
 * A couple of kits from Elegoo:
    * [basic kit](https://www.amazon.com/gp/product/B01DGD2GAO)
    * [super starter kit](https://www.amazon.com/gp/product/B01D8KOZF4)
+
+# Sample code
+* [Code developed by/for Quasics](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino)
+* Network communications (e.g., for controlling an Arduino from a RoboRio)
+   * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands from another device on the network
