@@ -34,3 +34,4 @@ Want to get some hardware to play with?  This is the stuff that Matt has been bu
 * [Code developed by/for Quasics](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino)
 * Network communications (e.g., for controlling an Arduino from a RoboRio)
    * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands from another device on the network
+   * [Linux UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Linux/Samples/UdpControl/controller.c) - demonstrates how to send commands via UDP from Linux devices (e.g., a RoboRio)
