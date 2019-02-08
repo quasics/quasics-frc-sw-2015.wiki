@@ -1,4 +1,4 @@
-There's NNN core things that you should do in order to get set up to write Arduino code for the robot (e.g., for lighting control):
+There's four core things that you should do in order to get set up to write Arduino code for the robot (e.g., for lighting control):
    * Get an account set up on GitHub (this site).
    * Install Subversion tools, which are used to access the team's source code repository.
    * Install the Arduino tools.
