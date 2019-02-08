@@ -1,6 +1,7 @@
 # Important stuff during build season
 * [FRC (RoboRio) programming](FRC-Programming)
-* [SysAdmin information](SysAdmin-information)
+* [Arduino programmg set-up](Setting-up-for-competition-oriented-Arduino-programming)
+* [Robot SysAdmin information](SysAdmin-information)
 
 # Learning!
 * [Version control (Subversion)](Version-control)
