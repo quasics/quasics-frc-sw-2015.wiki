@@ -15,12 +15,14 @@
 
 # What the heck *is* an Arduino?
 
-To quote from the site for the Arduino project:
+To quote from the site for the [Arduino project](https://www.arduino.cc/):
 > Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board.
 
 Putting it more simply?  It's an inexpensive little computer on a circuit board the size of your hand, that you can easily write code on to interact with the Real World.  But it doesn't run Windows, Linux, or any other operating system: anything that it does is something that _you've_ written code to teach it to do.  And there's an awful lot of folks who have written tutorials to help you learn to do this, and to design/wire circuits to control things.
 
-The basic boards are pretty minimal in terms of what they can do, but there are a lot of accessory boards (called "Shields", because they usually cover to top of an Arduino board) that you can buy and plug directly into an Arduino to make it do other stuff: communicate with other computers via Ethernet/WiFi, control DC motors, etc.
+The design for the hardware is "open source", meaning that it's OK for other people to use in designing, building, and selling boards of their own.
+
+The basic Arduino boards are often pretty minimal in terms of what they can do, but there are a lot of accessory boards (called "Shields", because they usually cover to top of an Arduino board) that you can buy and plug directly into an Arduino to make it do other stuff: communicate with other computers via Ethernet/WiFi, control DC motors, etc.
 
 # How to get the hardware
 
@@ -46,5 +48,6 @@ There's also "Arduino MKR" boards that are newer, smaller, and often have more f
 # Sample code
 * [Code developed by/for Quasics](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino)
 * Network communications (e.g., for controlling an Arduino from a RoboRio)
-   * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands from another device on the network
-   * [Linux UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Linux/Samples/UdpControl/controller.c) - demonstrates how to send commands via UDP from Linux devices (e.g., a RoboRio)
+   * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands that are broadcast to it from other devices on the network
+   * [Linux UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Linux/Samples/UdpControl/controller.c) - demonstrates how to broadcast commands via UDP from Linux devices (e.g., a RoboRio)
+   * [Java UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Experimental/JavaSamples/Networking/BroadcastGUI.java) - simple program for interactively testing code running on an Arduino
