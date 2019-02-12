@@ -48,7 +48,10 @@ There's also "Arduino MKR" boards that are newer, smaller, and often have more f
 # Sample code
 * [Code developed by/for Quasics](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino)
 * Network communications (e.g., for controlling an Arduino from a RoboRio)
-   * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands that are broadcast to it from other devices on the network (and use that to turn an LED on/off)
-   * [Arduino networked NeoPixel sample program](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino/Samples/UdpNeoPixelSample) - more sophisticated example, listening for broadcast commands to control a NeoPixel strip.
-   * [Linux UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Linux/Samples/UdpControl/controller.c) - demonstrates how to broadcast commands via UDP from Linux devices (e.g., a RoboRio)
-   * [Java UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Experimental/JavaSamples/Networking/BroadcastGUI.java) - simple program for interactively testing code running on an Arduino
+   * Initial examples:
+      * [Arduino UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Arduino/Samples/UdpClient/UdpClient.ino) - demonstrates how an Arduino can listen for commands that are broadcast to it from other devices on the network (and use that to turn an LED on/off)
+      * [Linux UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Linux/Samples/UdpControl/controller.c) - demonstrates how to broadcast commands via UDP from Linux devices (e.g., a RoboRio)
+      * [Java UDP sample program](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Experimental/JavaSamples/Networking/BroadcastGUI.java) - simple program for interactively testing code running on an Arduino
+   * More complete examples:
+      * [Simple lighting subsystem and command](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Experimental/Matts%20Toy%202019/SallyRide) - look at the "LightingSubsystem" and "AutoLighting" classes.
+      * [Arduino networked NeoPixel sample program](https://github.com/quasics/quasics-frc-sw-2015/tree/master/Arduino/Samples/UdpNeoPixelSample) - more sophisticated example, listening for broadcast commands to control a NeoPixel strip.
