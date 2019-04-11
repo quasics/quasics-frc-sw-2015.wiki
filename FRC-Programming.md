@@ -25,7 +25,7 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
       * [Configuring a camera on the RasPi server](Configuring-a-camera-on-the-Raspberry-Pi-server)
       * [Backing up a RasPi image](https://pimylifeup.com/backup-raspberry-pi/)
-   * [Notes from 2018 work](Image-processing-notes)<br />
+   * [Notes from previous Quasics work (mostly 2018+)](Image-processing-notes)<br />
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 * [Sensor handling](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/c/88682), a subset of which includes:
    * [Limit switches](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241867-switches-using-limit-switches-to-control-behavior)
