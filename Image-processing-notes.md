@@ -21,7 +21,7 @@
 
 ## Required hardware
 * [LED rings](https://www.superbrightleds.com/search/led-products/led+ring/)
-   * You're generally going to want something really bright, and tuned to a color that's unlikely to show up on the field (so red&blue are bad, but green is pretty popular).
+   * You're generally going to want something really bright, and tuned to a color that's unlikely to show up on the field (so red&blue are bad, but green is pretty popular).  You'll also want a ring that will fit well around the camera/lens (60mm is pretty popular).
 
 ## Working on the Driver's Station
 ### Things to consider
