@@ -19,6 +19,10 @@
 * [Tower Tracker 1.0](https://www.chiefdelphi.com/forums/showthread.php?t=142173&highlight=towertracker)
 * ["What did you use?" thread on CD](https://www.chiefdelphi.com/forums/showthread.php?t=147984)
 
+## Required hardware
+* [LED rings](https://www.superbrightleds.com/search/led-products/led+ring/)
+   * You're generally going to want something really bright, and tuned to a color that's unlikely to show up on the field (so red&blue are bad, but green is pretty popular).
+
 ## Working on the Driver's Station
 ### Things to consider
 * The default URL for a USB camera plugged into the Rio is http://<ipaddress>:1181/stream.mjpg.  (For example, in the the lab using radio C, that's http://10.26.56.31:1181/stream.mjpg.)
