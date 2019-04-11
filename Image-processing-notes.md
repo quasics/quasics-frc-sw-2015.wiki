@@ -5,6 +5,8 @@
 * [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
 
 ### Sample images and code
+* For the 2019 game:
+   * [Pre-made Vision System for 2019 Season: Chicken Vision](https://www.chiefdelphi.com/t/pre-made-vision-system-for-2019-season-chicken-vision/340583)
 * [For the 2018 game](https://github.com/wpilibsuite/roboRIOVisionExamples/tree/master/2018)
 
 ## OpenCV documentation of interest
