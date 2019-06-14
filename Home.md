@@ -4,5 +4,5 @@ The purpose of a wiki is to provide a website that "allows collaborative editing
 
 ## Useful Internal Links:
 * [[Robot Systems Main Page| Robot Systems]]
-* [[Robot Wiring Table|Nike Wiring Diagram]]
+* [[Robot List]]
 * [[Programming / Digital Electronics resources|Various resources for programming and digital electronics]]
