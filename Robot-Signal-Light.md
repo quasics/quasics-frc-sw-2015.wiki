@@ -1,6 +1,4 @@
-#Robot Signal Light (RSL)
-
-![motherfuckers](http://roboaztechs.org/wp-content/uploads/2015/01/robot-signal-light-225x300.jpg)
+# Robot Signal Light (RSL)
 
 ![wiring Diagram](http://www.team358.org/files/programming/ControlSystem2015-2019/images/RSL-wiring.jpg)
 
