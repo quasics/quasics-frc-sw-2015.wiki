@@ -13,7 +13,7 @@ Generate and use compressed air to generate powerful and fast, binary state actu
 
 ## Actuators
 * [[Pistons]]
-      * Linear Pneumatic Actuators. The bread and butter of your pneumatic toolkit
+  * Linear Pneumatic Actuators. The bread and butter of your pneumatic toolkit
 
 ## "Plumbing"
 * [[Pressure Gage]]
