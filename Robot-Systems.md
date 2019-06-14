@@ -32,7 +32,7 @@
       * 9-Axis, MXP compatible [AHRS](https://en.wikipedia.org/wiki/Attitude_and_heading_reference_system)
 
 ## *Pneumatics system*
-   [[See main page|Pneumatics Subsystem]]
+   [[See main page|Pneumatic Subsystem]]
 
 ## *Extra stuff*
 
