@@ -7,7 +7,7 @@ Generate and use compressed air to generate powerful and fast, binary state actu
 * [[Air Compressor]]
   * Compresses air for use in the pneumatic sub-system
 * [[Analog Pressure Sensor]]
-      * Allows for the code to monitor tank Pressure
+  * Allows for the code to monitor tank Pressure
 * [[Solenoids]]
   * Come in single and double varieties, electronically controls airflow downstream
 
