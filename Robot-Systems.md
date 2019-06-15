@@ -11,7 +11,7 @@ These devices either generate (e.g. Servos) or control devices which generate (e
 The eyes and ears of your robot. These allow the robot to self-report on its state.
 
 ## [[Pneumatics System | Pneumatic Subsystem]]
-Are linear actuators too slow for you? Do you just want a kind of power and speed that electrical motors can't provide? Are you willing to strap a [bomb](https://youtu.be/Dg7ohbT9O2o?t=33) to your robot? Then Pneumatics may be the answer to you. This system utilizes the energy in compressed air as opposed to electrical energy to get work done.
+Are linear actuators too slow for you? Do you just want a kind of power and speed that electrical motors can't provide?  Then pneumatics may be the answer for you. This system utilizes the energy in compressed air as opposed to electrical energy to get work done.
 
 ## [[Extra stuff | Misc FRC Systems]]
 Beyond the above categories, some other common components and small systems (e.g. LED Lighting) fall through the cracks. If you can't find what you're looking for elsewhere, try this page.
