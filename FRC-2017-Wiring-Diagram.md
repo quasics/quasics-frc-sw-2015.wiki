@@ -81,8 +81,8 @@
 		</tr>
 	</table>
            	                                         
-	<h2>Other Devices</h2>
-	<table>
+    <h2>Other Devices</h2>
+        <table>
 		<tr> 
     		<th>Name</th>
     		<th>Comms Port</th>
@@ -99,4 +99,3 @@
 			<td>0</td>
 		</tr>
 	</table>            	                                         
-</body>
