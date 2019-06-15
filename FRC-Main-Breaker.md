@@ -1,0 +1,3 @@
+![Main breaker image](https://andymark-weblinc.netdna-ssl.com/product_images/120-amp-breaker/am_0282/5bd3e2f661a10d27d2433225/detail.jpg?c=1540612854)
+
+This simple device mostly functions as the main power switch for the robot. This must break the positive line from the battery lead into the [[PDP | Power Distribution Panel]]. However if the robot draws 1440 watts for a bit it will turn itself off... and probably catch fire... and maybe explode. Yeah... it's mostly just a switch.
