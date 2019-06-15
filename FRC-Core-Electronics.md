@@ -11,6 +11,8 @@ If the RIO is the brain of the robot, then the power system is its heart and lun
   * This brick provides lower levels of power than the PDB. This module provides the power to the Radio, and also offers various other ports for low power components (e.g. LED Lights)
 * [[Battery | FRC Batteries]]
   * Exactly what it looks like. A golf cart battery which provides the power that the other components regulate and use.
+* [[Breaker | FRC Main Breaker]]
+  * The power switch of the robot. Controls access to the battery's positive lead. 
 
 ## [[Robot Signal Light (RSL) | Robot Signal Light]]
 The most notable safety device on the robot, this amber light serves to indicate the status of the robot (disabled, enabled, and off). Programmers can largely ignore this, as it is controlled directly by the RIO
