@@ -1,9 +1,7 @@
 # Robot Batteries
 
-![Obligatory Image](http://cdn3.volusion.com/vyfsn.knvgw/v/vspfiles/photos/am-0844-2.jpg?1442240393)
+All FRC robots are powered from 12V golf cart batteries. The battery feeds into the [[PDP | Power Distribution Panel]] through a standard push connector. On the robot side, the connector feeds into the PDP directly with the negative (black) lead and through the [[breaker | FRC Main Breaker]] with the positive (red) lead.
 
-The entire FRC system is powered from a single, 12V/17Ah Battery. The negative terminal of the battery connects directly to the [[Power Distribution Panel]]'s negative power lead, and the positive connects to it through the main breaker. To ensure good performance, it is advisable to keep batteries at or above 12 volts during competition-style events, switching them out as needed.
+To ensure good performance from your robot, it is advised that you keep your batteries at or above 12 volts, and change them out to recharge. A low battery can lead to reduced speeds and, in extreme cases, brownouts. Ask your doctor if low level batteries are right for you.
 
-In the shop, batteries are stored and charged beneath the bottom right shelf when facing away from the closet door. Unless Sean gives the go-ahead, do not leave batteries charging without anyone in the shop and always disconnect batteries from the robot when cleaning up after a meeting. To conserve power, and because the batteries take a while to charge, keep the robot off when you can.
-
-If the batteries should start leaking, inform the safety officer and coaches, and attempt to find the battery spill kit.
+In all seriousness, if the batteries should start leaking, inform the safety officer and coaches, and attempt to find the battery spill kit.
