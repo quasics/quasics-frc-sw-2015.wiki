@@ -7,3 +7,4 @@
 * [[Limit Switches]]
 * [[Hall Effect Sensors]]
 * [[Ultrasonic Sensors]]
+* [[Potentiometers]]
