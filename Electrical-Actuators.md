@@ -8,7 +8,8 @@
 * [[Servo]]
 * [[L-16 Linear Actuator]]
 
-## *Motors*
+## Motor Controllers
+## Motors
    The actual electrical motors driving robot motion (links are to supplier websites)
    * [CIM motor](http://www.andymark.com/CIM-Motor-p/am-0255.htm)
       * Motor of choice for the drive base.
