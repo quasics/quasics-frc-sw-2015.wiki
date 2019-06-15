@@ -1,5 +1,4 @@
-# Robot Systems   
-  This Page is designed as a breakout for the various system pages, giving short descriptions of what falls under each category.
+This Page is designed as a breakout for the various system pages, giving short descriptions of what falls under each category.
 
 ## [[Core Electronics | FRC Core Electronics]]
    The core electrical systems of the Robot; these handle robot control (RoboRio), power distribution (e.g. VRM), and communication (radio). All of these components are required on a legal FRC robot.
