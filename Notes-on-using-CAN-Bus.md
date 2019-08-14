@@ -2,6 +2,7 @@ Resources:
 * WPIlib
    * [Using the CAN subsystem with the RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599694-using-the-can-subsystem-with-the-roborio)
    * [Wiring the FRC Control System](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/144971-wiring-the-frc-control-system)
+      * Important piece from this doc: "Note: The PDP ships with the CAN bus terminating resistor jumper in the "ON" position. It is recommended to leave the jumper in this position and place any additional CAN nodes between the roboRIO and the PDP (leaving the PDP as the end of the bus)."
 
 * CTRE Phoenix software
    * [Software documentation](https://phoenix-documentation.readthedocs.io/en/latest/ch03_PrimerPhoenixSoft.html) - libraries, etc., to write code targeting CAN devices from CTRE (e.g., Talon SRX, etc.)
