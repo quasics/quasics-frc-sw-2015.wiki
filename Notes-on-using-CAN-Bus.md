@@ -5,7 +5,7 @@ Resources:
       * Important piece from this doc: "Note: The PDP ships with the CAN bus terminating resistor jumper in the "ON" position. It is recommended to leave the jumper in this position and place any additional CAN nodes between the roboRIO and the PDP (leaving the PDP as the end of the bus)."
 
 * CTRE Phoenix software
-   * [Software documentation](https://phoenix-documentation.readthedocs.io/en/latest/ch03_PrimerPhoenixSoft.html) - libraries, etc., to write code targeting CAN devices from CTRE (e.g., Talon SRX, etc.)
+   * [Software documentation](https://phoenix-documentation.readthedocs.io/en/latest/ch03_PrimerPhoenixSoft.html) - libraries, etc., to write code targeting CAN devices from CTRE (e.g., Talon SRX, Victor SPX, etc.)
    * [Framework installers](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources)
 
 * FRC Electrical Bible
