@@ -11,3 +11,6 @@ Resources:
 * FRC Electrical Bible
    * [The CAN Bus](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/roboRIO/the_can_bus.html)
    * [Talon SRX](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/Motor_Controllers/talon_srx.html)
+
+* Useful threads on Chief Delphi
+   * [Configuring CAN Bus devices](https://www.chiefdelphi.com/t/configuring-the-can-bus-devices/139531/2)
