@@ -25,4 +25,5 @@ As a result, the Pi can be used as a very powerful co-processor on a robot, able
 
 Quasics has used Raspberry Pi hardware to run digital signage in the pits at competition, displaying photos from outreach events, etc.  In the 2019 challenge, we used one for the first time on board a robot, where we used it to provide camera streaming support to the driver's station.
 
-* [Home page](https://www.raspberrypi.org/)
+* [Raspberry Pi Home page](https://www.raspberrypi.org/)
+* [WpiLib instructions for setting up a Raspberry Pi vision server](https://wpilib.screenstepslive.com/s/currentCS/m/85074/l/1027253-what-you-need-to-get-the-pi-image-running)
