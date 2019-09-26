@@ -23,6 +23,6 @@ Where the Arduino is more or less a microcontroller, the Raspberry Pi is effecti
 
 As a result, the Pi can be used as a very powerful co-processor on a robot, able to handle much more complicated tasks than can an Arduino, including fairly sophisticated image/sensor processing.  Writing programs for the Pi can be done on a desktop/laptop computer and turned into executable code using a cross-compiler, or by writing/compiling them directly on the Pi, itself.
 
-To date, Quasics has not used a Raspberry Pi on-board a robot, but we have used one to run digital signage in the pits at competition, displaying photos from outreach events, etc.
+Quasics has used Raspberry Pi hardware to run digital signage in the pits at competition, displaying photos from outreach events, etc.  In the 2019 challenge, we used one for the first time on board a robot, where we used it to provide camera streaming support to the driver's station.
 
 * [Home page](https://www.raspberrypi.org/)
