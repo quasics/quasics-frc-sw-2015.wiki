@@ -1,4 +1,7 @@
 Generate and use compressed air to generate powerful and fast, binary state actuation
+
+# Components
+
 ## Electronics
 * [[Pneumatic Control Module (PCM)| Pneumatic Control Module]]
   * Required central controller for all things pneumatic and FRC
@@ -24,3 +27,8 @@ Generate and use compressed air to generate powerful and fast, binary state actu
   * Limits air to actuators, allows rationing of air power (this is a good thing), and prevents the actuators from self-destructing ([this is a bad thing](https://youtu.be/jbreKn4PoAc?t=77))
 * [[Pneumatic Fittings and Tubing]] 
   * The veins of the pneumatic system, hold in the compressed air (this is a good thing)
+
+# Additional resources
+* http://team358.org/files/pneumatic/
+* https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf
+* [WPILib docs](https://github.com/wpilibsuite/frc-docs/blob/master/source/docs/software/actuators/pneumatics.rst)
