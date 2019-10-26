@@ -1,5 +1,19 @@
 Generate and use compressed air to generate powerful and fast, binary state actuation
 
+# Sample pneumatic layout
+<table><tr>
+<td>
+Sample on-board pneumatic layout
+<br>
+<img width="500" alt="Sample on-board pneumatic layout" src="https://user-images.githubusercontent.com/5693091/67623887-8d889780-f7f8-11e9-94e7-27b5d8776f81.png">
+</td>
+<td>
+Sample Pneumatic Layout
+<br>
+<img alt="Sample Pneumatic Layout" src="https://user-images.githubusercontent.com/5693091/67623841-fae7f880-f7f7-11e9-82e0-df149699ed5c.jpg">
+</td>
+</tr></table>
+
 # Components
 
 ## Electronics
