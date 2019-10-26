@@ -22,9 +22,11 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * The [WPILib project home](https://github.com/wpilibsuite)
 * Video/vision processing
    * [FRC Vision Processing resources](https://wpilib.screenstepslive.com/s/currentCS/m/vision)
+   * [Vision Processing Guide from FIRST (2017)](http://firstinspires-shanghai.org/guide/technical-guide/Vision_Processing.pdf)
    * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
       * [Configuring a camera on the RasPi server](Configuring-a-camera-on-the-Raspberry-Pi-server)
       * [Backing up a RasPi image](https://pimylifeup.com/backup-raspberry-pi/)
+      * [Running GRIP on a Raspberry Pi 2](https://github.com/WPIRoboticsProjects/GRIP/wiki/Running-GRIP-on-a-Raspberry-Pi-2)
    * [Notes from previous Quasics work (mostly 2018+)](Image-processing-notes)<br />
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 * [Sensor handling](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/c/88682), a subset of which includes:
