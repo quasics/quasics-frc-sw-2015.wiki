@@ -19,8 +19,8 @@ Generate and use compressed air to generate powerful and fast, binary state actu
   * Linear Pneumatic Actuators. The bread and butter of your pneumatic toolkit
 
 ## "Plumbing"
-* [[Pressure Gage]]
-  * Allows anyone to check robot pressure without powering up the 
+* [[Pressure Gauge]]
+  * Provides a way to easily (visually) check robot pressure without powering up the system
 * [[Pneumatic Tanks]]
   * Store air, allowing working pressure to be maintained even while the [[Air Compressor]] is recharging the 
 * [[Downstream Flow Regulator]]
