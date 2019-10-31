@@ -1,4 +1,4 @@
-Generate and use compressed air to generate powerful and fast, binary state actuation
+Generate and use compressed air to generate powerful and fast, binary state actuation.
 
 # Sample pneumatic layout
 <table><tr>
