@@ -26,7 +26,7 @@ But with this sophistication comes greater complexity of control: you're pretty 
       * This was an option that we began using with our 2017 FRC robot ("Nike"), and have continued using through 2019.
       * In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an Arduino-powered circuit when writing the code to generate different patterns.
       * These lights use a single wire for control, and require very precise timing, which means using a microcontroller like an Arduino.  They cannot be reliably driven by a Raspberry Pi, etc.
-   * Adafruit DotStar (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/product/2237?length=1). 
+   * Adafruit DotStar (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/product/2237?length=1))
       * In addition to flexible LED strips (RGB or pure white, and in varying densities), NeoPixels are also available as matrixes and individual elements.
       * These lights use 2 lines for control (command and clock), and thus have lower timing requirements.  They can be driven by an Arduino, Raspberry Pi, or other controllers (possibly including the Rio, though I wouldn't recommend it).
    * Other products from Adafruit include "[Digital RGB LED Weatherproof Strip - LPD8806 32 LED](https://www.adafruit.com/products/306)".
