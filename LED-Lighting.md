@@ -2,7 +2,7 @@ If you want to add lighting effects to your robot, LED strips are a great way to
 
 And if you need to document your circuits (and you *will*), I'd suggest looking at [Fritzing](http://fritzing.org/home/), which is a great open-source tool for just this task.
 
-Note: estimating power consumption can be a little tricky, but is important.  A sample spreadsheet for looking at a couple of different options for a given linear run can be found [here](https://docs.google.com/spreadsheets/d/1NYe6kLQGvaLrLeXIimVOaCKOM4xj-GBVFFgkIircEuc/edit#gid=0).
+Note: estimating power consumption can be a little tricky, but is important.  A sample spreadsheet for looking at a couple of different options for a given linear run can be found [here](https://docs.google.com/spreadsheets/d/1NZ1kZ1i7wp7nxUAZJfW5RwaV0OCxfxfkjialidJgkkE).
 
 
 ## Analog LED strips
