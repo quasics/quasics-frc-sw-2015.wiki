@@ -9,6 +9,7 @@
 [Band saw](https://github.com/quasics/quasics-frc-sw-2015/wiki/Band-saw)
 * My least favorite (From Deon Harper)
 ***
+[Diagonal cutters](https://github.com/quasics/quasics-frc-sw-2015/wiki/Diagonal-cutters)
 
 
 
