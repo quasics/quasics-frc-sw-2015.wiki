@@ -13,7 +13,7 @@
 * Cuts stuff
 ***
 [Battery Beak](https://github.com/quasics/quasics-frc-sw-2015/wiki/Battery-Beak/_edit)
-* The Pokidex!!
+* The Pokedex!!
 
 
 
