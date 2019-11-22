@@ -3,7 +3,7 @@
 ***
 
 [Miter Saw](https://github.com/quasics/quasics-frc-sw-2015/wiki/Miter-Saw)
-* My favorite =)
+* My favorite =) (From Deon Harper)
 ***
 
 **Band Saw**
