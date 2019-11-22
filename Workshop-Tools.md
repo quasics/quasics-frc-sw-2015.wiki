@@ -2,7 +2,7 @@
 * Crucial tool for the workshop
 ***
 
-**Miter Saw**
+[Miter Saw](https://github.com/quasics/quasics-frc-sw-2015/wiki/Miter-Saw)
 ***
 
 **Band Saw**
