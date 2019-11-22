@@ -17,6 +17,10 @@
 ***
 [The Rubber mallet](https://github.com/quasics/quasics-frc-sw-2015/wiki/Rubber-mallet)
 * My SUPER favorite! =) (From Deon Harper)
+***
+[Hammer](https://github.com/quasics/quasics-frc-sw-2015/wiki/Hammer)
+* It's Hammer Time!!
+
 
 
 
