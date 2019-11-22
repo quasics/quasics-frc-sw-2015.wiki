@@ -1,0 +1,2 @@
+![](https://images-na.ssl-images-amazon.com/images/I/71oGnOGJbPL._AC_SL1500_.jpghttps://images-na.ssl-images-amazon.com/images/I/71oGnOGJbPL._AC_SL1500_.jpg)
+T-handles are used to tighten or loosen hex bolts
