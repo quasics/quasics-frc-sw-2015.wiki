@@ -1,11 +1,13 @@
 
-There's six core things that you'll need to do in order to be able to get, modify, and build the code for the team's robot:
+There's a series of things that need to be done in order to be able to get, modify, build, and deploy the code for the team's robot:
    * Get an account set up on GitHub (this site).
    * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot.
    * Install Subversion tools, which are used to access the team's source code repository.
    * Install the Visual Studio Code extensions to allow Subversion to be used within the GUI.
    * Check out an initial copy of the code for the project.
    * Open up the project in Visual Studio Code.
+   * Build the code for the robot (e.g., after making changes).
+   * Deploy the code to the robot.
 
 ## Phase 1: Getting a GitHub account set up
 
@@ -37,10 +39,6 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 ## Phase 6: Opening up the project in Visual Studio Code
 
-**NOTE: This section is still under construction.  Please feel free to update it as needed!!!**
-
-### Building code for the robot
-
    1. Start Visual Studio Code (VSC).
       * If you're on Windows, the installer will typically have put a shortcut to this on your desktop, and you can just double-click that.
    1. Select "Open Folder..." from the "File" menu, browse into the project folder that you checked out and want to work in (e.g., the "Quasics2019Code/HedyLamarr" folder), and click on the "Select Folder" button.
@@ -50,18 +48,18 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
    1. A number of warnings and other indications may pop up periodically, such as "Intellisense configurations might have been updated.  Refresh them now?"  Feel free to say "Yes" when these appear.  (You may then be prompted to restart something: feel free to say "Yes" to this, too.)
       * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSC uses to do that.  But it's a good sign.
       * If you see an error message that you don't understand, come find Mr. Healy or a more experienced coder, and they'll help you out.
-   1. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
-   1. Pick the "WPILib: Build Robot Code" command to compile the robot code.
-      * Be patient while the code builds.
-      * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
 
-### Deploying code on the robot
+### Phase 7: Building code for the robot
 
-   1. Turn on the robot.
-   1. Connect the laptop to the robot, either via an Ethernet cable or by switching the laptop's WiFi over to the network provided by the robot's radio.
-   1. Within Visual Studio Code (VSC), open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
-   1. Pick the "WPILib: Deploy Robot Code" command.
-      * You can also just hit <Shift+F5> to run the "Deploy code" process, without going through the command window.
+1. Start Visual Studio Code (VSC) and open the desired project for the robot.
+2. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
+3. Pick the "WPILib: Build Robot Code" command to compile the robot code.
+   * Be patient while the code builds.
+   * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
+
+### Phase 8: Deploying code on the robot
+
+Instructions are [here]((Programming)-Deploying-code-to-the-RoboRio)
 
 
 
