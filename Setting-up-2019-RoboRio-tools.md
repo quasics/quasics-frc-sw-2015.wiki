@@ -59,7 +59,7 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 ### Phase 8: Deploying code on the robot
 
-Instructions are [here]((Programming)-Deploying-code-to-the-RoboRio)
+Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
 
 
 
