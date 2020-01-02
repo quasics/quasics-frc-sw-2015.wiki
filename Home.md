@@ -7,3 +7,4 @@ The purpose of a wiki is to provide a website that "allows collaborative editing
 * [[Robot List]], which provides a brief list of some of the robots built by the team
 * Software Team: [[Programming / Digital Electronics resources|Various resources for programming and digital electronics]]
 * [[Useful Facts and Figures]]
+* [[Project Log for 2020 Build Season]]
