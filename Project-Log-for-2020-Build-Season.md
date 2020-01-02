@@ -4,7 +4,7 @@
 ### General
 
 * Review of plans for kickoff (attendance, location, timing, etc.) and post-kickoff planning
-* Review of plans for Sunday brainstorming (including requirement to wear uniforms)
+* Review of plans for Sunday cross-team brainstorming (including requirement to wear uniforms)
 
 ### Software sub-team
 
