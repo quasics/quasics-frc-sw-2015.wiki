@@ -1,12 +1,15 @@
 # Setting up tools and getting the code
 ## Current instructions
-   * 2019 season:
-      * Instructions from FIRST on installing the core tools are available [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc).
-      * A page with the instructions for setting up our build environment have been started [here](Setting-up-2019-RoboRio-tools), but are not yet finished.
+   * 2020 season:
+      * In-team instructions may be found [here](Setting-up-2020-RoboRio-tools).
+      * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/offline-installation-preparations.html).
 
 ## Other versions
 The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2019 CODING** unless you really know what you're doing (and even then, talk to Matt first).
 
+   * 2019 season:
+      * Instructions from FIRST on installing the core tools are available [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc).
+      * A page with the instructions for setting up our build environment have been started [here](Setting-up-2019-RoboRio-tools), but are not yet finished.
    * 2019 pre-season:
       * [Instructions from FIRST for setting up the Alpha version of tools](https://wpilib.screenstepslive.com/s/currentCS/m/79833/c/259485)
       * Additional notes from the Alpha:
