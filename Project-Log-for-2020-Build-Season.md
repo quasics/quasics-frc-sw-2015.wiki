@@ -12,5 +12,5 @@
 
 ### CAD sub-team
 
-*Trained on developing assembly files in Inventor
-*Worked on creating standard part file library for the upcoming season
+* Trained on developing assembly files in Inventor
+* Worked on creating standard part file library for the upcoming season
