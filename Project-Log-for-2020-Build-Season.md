@@ -10,6 +10,7 @@
 
 **OK, folks: content goes here.... :-)**
 
-### XXXXXX
+### CAD sub-team
 
-**OK, folks: content goes here.... :-)**
+*Trained on developing assembly files in Inventor
+*Worked on creating standard part file library for the upcoming season
