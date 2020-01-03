@@ -18,16 +18,12 @@ Instructions are [here](Creating-a-GitHub-account).
 
 ## Phase 2: Installing Visual Studio Code and the FRC development tools
 
-**This section is under development....**
+To install the FRC development tools, follow the instructions [here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html) as appropriate for your platform (Windows, macOS, or Linux).
 
-Follow the directions for offline installation [here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/offline-installation-preparations.html).
+Depending on the parts being used on the robot (e.g., Spark controllers, Nav-X hardware, etc.), additional software components may be required and can be obtained from [here](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/3rd-party-libraries.html#rd-party-libraries).
 
 Note:
-* For "programming-only" machines, you will need to follow the directions under "C++/Java Teams".
-   * Depending on the parts being used on the robot (e.g., Spark controllers, Nav-X hardware, etc.), additional software components may be required and can be obtained from [here].(https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/3rd-party-libraries.html#rd-party-libraries).
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines and also follow the directions under "All Teams".
-
-
 
 <!--
 Follow the instructions from FIRST [here](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027500-installing-c-and-java-development-tools-for-frc) to install the development tools.
