@@ -8,7 +8,14 @@
 
 ### Software sub-team
 
-**OK, folks: content goes here.... :-)**
+* Cleaned up CAN code to allow control of all motors
+* Cleaned up Tank Drive Code to allow for, well, tank drive
+* Added a dead band to up minimum input for drive base control
+* Cleanup of Ada's code (WIP)
+
+### Electrical
+
+* Made a male to male connection between the Spark on Port 6 to the PWM
 
 ### CAD sub-team
 
