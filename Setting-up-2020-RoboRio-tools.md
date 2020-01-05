@@ -20,10 +20,10 @@ Instructions are [here](Creating-a-GitHub-account).
 
 To install the FRC development tools, follow the instructions [here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html) as appropriate for your platform (Windows, macOS, or Linux). 
 
-**Notes:
+**Important notes to supplement the directions from FIRST:**
 * **You may need to upgrade to the current version of Visual Studio Code in order for the install to work properly.**  If you're installing for Windows, this can be done from the WPI installer by selecting the checkbox for "Visual Studio Code" in the list of components; if you're installing for Mac or Linux, you'll need to do this separately, following the directions provided by FIRST.)
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions under "All Teams".**
-* Depending on the parts being used on the robot, additional software components may be required and can be obtained from [here](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/3rd-party-libraries.html#rd-party-libraries).  As of Kickoff, it looks like you'll need to install the C++ API for the Spark controllers as a minimum.
+* Depending on the parts being used on the robot, additional software components may be required and can be obtained from [here](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/3rd-party-libraries.html#rd-party-libraries).  **As of Kickoff, it looks like you'll need to install the C++ API for the Spark controllers as a minimum.**
 
 ## Phase 3: Installing Subversion tools to access the GitHub repository
 
