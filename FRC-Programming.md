@@ -59,6 +59,9 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
    * [C++ docs for working with a gyro](http://first.wpi.edu/FRC/roborio/release/docs/cpp/classfrc_1_1AnalogGyro.html)
    * [AndyMark product page](http://www.andymark.com/product-p/am-3555.htm)
 
+## Color sensors
+* [Rev Robotics Color Sensor v3](http://www.revrobotics.com/rev-31-1557/)
+
 ## Alternate programming options
 * [Programming robots in Python](https://robotpy.readthedocs.io/en/stable/guide/)
    * [Using NetworkTables](http://robotpy.readthedocs.io/en/stable/guide/nt.html)
