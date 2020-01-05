@@ -1,3 +1,6 @@
+## 04-Jan-2020 (Kickoff brainstorming)
+
+See notes in [Google Doc](https://docs.google.com/document/d/10y-yqeVYi5fjZDlins7-s6A-uv9DeJsCySoMyjB_t5g/).
 
 ## 02-Jan-2020 (last meeting before Kickoff)
 
