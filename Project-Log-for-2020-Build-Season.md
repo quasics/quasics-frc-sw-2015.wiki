@@ -1,3 +1,7 @@
+## 07-Jan-2020 (Day 4)
+
+Agenda: https://docs.google.com/document/d/12hvjh1TqEBHc7SktOXW2h0fLCXGsAsTZSRA9hWj6Y68/
+
 ## 04-Jan-2020 (Kickoff brainstorming)
 
 See notes in [Google Doc](https://docs.google.com/document/d/10y-yqeVYi5fjZDlins7-s6A-uv9DeJsCySoMyjB_t5g/).
