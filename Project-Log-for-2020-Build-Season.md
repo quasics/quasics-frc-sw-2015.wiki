@@ -3,8 +3,7 @@
 ### General
 
 [Agenda](https://docs.google.com/document/d/12hvjh1TqEBHc7SktOXW2h0fLCXGsAsTZSRA9hWj6Y68/)
-
-_**Additional content TBD**_
+Started design cost benefit analysis for design options in Infinite Recharge. Link [here](https://docs.google.com/document/d/1RgdFjAbz5BxKLq7B0zuV_D9qm8tG8dL6BXSq-awMX9Q/edit?usp=sharing).
 
 ## 05-Jan-2020 (Day 2)
 
