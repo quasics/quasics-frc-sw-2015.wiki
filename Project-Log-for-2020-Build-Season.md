@@ -16,7 +16,7 @@
    * Dumping
       * Dump 3 balls at a time
       * Dump 2 balls at a time
-***Note: The balls stick to anything and everything, including themselves. 
+* **Note:** The balls stick to anything and everything, including themselves. 
 
 ## 10-Jan-2020 (Day 7)
 
