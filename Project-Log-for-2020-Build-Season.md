@@ -7,7 +7,6 @@
       * Bilal, Emmett, Gavin, Kat 
    * Dumping
       * Alice, McKenzie, R.J., Ruth
-
 * Sub-teams broke into groups to start researching and prototyping.
    * Climbing
       * Pneumatic Air cylinders (**RULED OUT**)
@@ -17,14 +16,13 @@
    * Dumping
       * Dump 3 balls at a time
       * Dump 2 balls at a time
-
 * **Note:** The balls stick to anything and everything, including themselves. 
 
 ## 10-Jan-2020 (Day 7)
 
 * Team went through an exercise to assign weights to the options that we felt were important on the 'bot.
    * Each person ranked the options from 1-10, with 10 being the highest.
-   * Based on the [compiuled results](https://docs.google.com/spreadsheets/d/1BsJWMwj8RFE2S4I_i7zLECBSMspbHX-MFdlaWgQ_iH4), and follow-up discussions about comparative risks, KISS Theory, low-fidelity/"cardboard" prototyping, etc., we wound up deciding that we want to be able to:
+   * Based on the [compiled results](https://docs.google.com/spreadsheets/d/1BsJWMwj8RFE2S4I_i7zLECBSMspbHX-MFdlaWgQ_iH4), and follow-up discussions about comparative risks, KISS Theory, low-fidelity/"cardboard" prototyping, etc., we wound up deciding that we want to be able to:
       1. climb
       2. manipulate the wheel
       3. deliver (not shoot) to the low goal
