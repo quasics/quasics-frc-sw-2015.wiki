@@ -19,6 +19,8 @@
 
 Today we had a poll to see who wanted a climber and got a stunning 100%. Then we made a pros and cons of making a shooter. Discussed various points for, and against it and we haven't really decided yet.
 
+One key takeaway: one of the software team members pointed out that there's a lot of specialization in that team, which limits what tasks they can easily cover.  (The point was also made that we wound up investing a lot of time over the summer on stuff that didn't help to fill in these gaps, or to increase learning in new directions like vision: this is something that Mr. Healy will work on fixing in the future.)
+
 ## 07-Jan-2020 (Day 4)
 
 ### General
