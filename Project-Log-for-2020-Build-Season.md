@@ -1,12 +1,19 @@
+[Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+
+## 11-Jan-2020 (Day 8)
+
+**Summary to be added here**
+
 ## 10-Jan-2020 (Day 7)
 
 * Team went through an exercise to assign weights to the options that we felt were important on the 'bot.
    * Each person ranked the options from 1-10, with 10 being the highest.
-   * Based on the [results](https://docs.google.com/spreadsheets/d/1BsJWMwj8RFE2S4I_i7zLECBSMspbHX-MFdlaWgQ_iH4), and follow-up discussions about comparative risks, KISS Theory, low-fidelity/"cardboard" prototyping, etc., we wound up deciding that we want to be able to:
+   * Based on the [compiuled results](https://docs.google.com/spreadsheets/d/1BsJWMwj8RFE2S4I_i7zLECBSMspbHX-MFdlaWgQ_iH4), and follow-up discussions about comparative risks, KISS Theory, low-fidelity/"cardboard" prototyping, etc., we wound up deciding that we want to be able to:
       1. climb
       2. manipulate the wheel
       3. deliver (not shoot) to the low goal
       4. scoring balls during autonomous mode also being a [very] high want.
+   * The last 20-30 minutes were spent in small groups (2-3 people each), brainstorming on approaches for ball delivery and climbing, including reviewing prior art from other teams on previous games.
 
 ## 09-Jan-2020 (Day 6)
 
