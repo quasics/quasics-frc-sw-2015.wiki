@@ -1,3 +1,17 @@
+## 10-Jan-2020 (Day 7)
+
+* Team went through an exercise to assign weights to the options that we felt were important on the 'bot.
+   * Each person ranked the options from 1-10, with 10 being the highest.
+   * Based on the [results](https://docs.google.com/spreadsheets/d/1BsJWMwj8RFE2S4I_i7zLECBSMspbHX-MFdlaWgQ_iH4), and follow-up discussions about comparative risks, KISS Theory, low-fidelity/"cardboard" prototyping, etc., we wound up deciding that we want to be able to:
+      1. climb
+      2. manipulate the wheel
+      3. deliver (not shoot) to the low goal
+      4. scoring balls during autonomous mode also being a [very] high want.
+
+## 09-Jan-2020 (Day 6)
+
+Today we had a poll to see who wanted a climber and got a stunning 100%. Then we made a pros and cons of making a shooter. Discussed various points for, and against it and we haven't really decided yet.
+
 ## 07-Jan-2020 (Day 4)
 
 ### General
