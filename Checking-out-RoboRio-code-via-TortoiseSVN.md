@@ -6,6 +6,7 @@
    4. In the "Repository browser" window, navigate to the folder containing the project you want to work with.
       * For example:
          * The code for a simple demo program that Mr. Healy is working on for 2019 is in "trunk > Experimental > Matt's Toy 2019 > SallyRide".
+         * Or you can just check out everything underneath the "trunk" (i.e., code for all years, all of the experimental/demo code, etc.)
    5. Click on the "OK" button to return to the "Checkout" window.
    6. Make sure that the "Checkout directory" field shows the directory in which you want the code to appear.
       * This will generally have been updated after the preceding step to include a (new) subdirectory with the same name as the repository folder selected in that step.
