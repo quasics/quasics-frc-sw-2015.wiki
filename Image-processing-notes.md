@@ -1,8 +1,15 @@
 
 ## Some useful FIRST documentation
-* [Some advice on using code produced by GRIP on your robot](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/using-generated-code-in-a-robot-program.html)
 * [FIRST docs on image processing, including distance computation](https://github.com/wpilibsuite/frc-docs/blob/master/source/docs/software/vision-processing/introduction/identifying-and-processing-the-targets.rst)
 * [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
+
+### GRIP
+* [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP/)
+   * [Wiki](https://github.com/WPIRoboticsProjects/GRIP/wiki)
+* [Intro to GRIP from FIRST](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/introduction-to-grip.html)
+* [Generating code from GRIP](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/generating-code-from-grip.html)
+* [Some advice on using code produced by GRIP on your robot](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/using-generated-code-in-a-robot-program.html)
+
 
 ### Sample images and code
 * For the 2019 game:
