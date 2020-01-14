@@ -1,7 +1,7 @@
 
 ## Some useful FIRST documentation
 * [FIRST docs on image processing, including distance computation](https://github.com/wpilibsuite/frc-docs/blob/master/source/docs/software/vision-processing/introduction/identifying-and-processing-the-targets.rst)
-* [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
+* [Discussion of identifying the likely target, and performing distance computation from 2017 game](https://docs.wpilib.org/en/latest/docs/software/vision-processing/introduction/2017-vision-examples.html)
 
 ### GRIP
 * [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP/)
