@@ -9,10 +9,13 @@
       * Alice, McKenzie, R.J., Ruth
 * Sub-teams broke into groups to start researching and prototyping.
    * Climbing
-      * Pneumatic Air cylinders (**RULED OUT**)
       * Lifts (Continuous Forward/Inward) 
-      * Tape measure (Ex. 1986's Stronghold robot- **RULED OUT**) 
-      * Winch (**RULED OUT**)
+      * Pneumatic Air cylinders (_RULED OUT_)
+         * **TODO: INDICATE WHY THIS WAS RULED OUT**
+      * Tape measure (Ex. 1986's Stronghold robot  (_RULED OUT_)
+         * **TODO: INDICATE WHY THIS WAS RULED OUT**
+      * Winch (_RULED OUT_)
+         * **TODO: INDICATE WHY THIS WAS RULED OUT**
    * Dumping
       * Dump 3 balls at a time
       * Dump 2 balls at a time
