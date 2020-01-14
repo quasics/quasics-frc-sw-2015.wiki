@@ -10,11 +10,11 @@
 * Sub-teams broke into groups to start researching and prototyping.
    * Climbing
       * Lifts (Continuous Forward/Inward) 
-      * Pneumatic Air cylinders (_RULED OUT_)
+      * Pneumatic Air cylinders (_RULED OUT due to high weight and length of cylinders_)
          * **TODO: INDICATE WHY THIS WAS RULED OUT**
-      * Tape measure (Ex. 1986's Stronghold robot  (_RULED OUT_)
+      * Tape measure (Ex. 1986's Stronghold robot  (_RULED OUT due to extra points of failure_)
          * **TODO: INDICATE WHY THIS WAS RULED OUT**
-      * Winch (_RULED OUT_)
+      * Winch (_RULED OUT because it will need another mechanism with it which would basically cause the winch to seem unnecessary in the sense of not needing 2 parts when you can make something more simplistic with only 1_)
          * **TODO: INDICATE WHY THIS WAS RULED OUT**
    * Dumping
       * Dump 3 balls at a time
