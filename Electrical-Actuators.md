@@ -4,6 +4,7 @@ Create and control motion... WITH ELECTRICITY and magnets<sub>how do they work</
 ### Motor Controllers
 These control the power flow from the [[PDP | Power Distribution Panel]] to the motors, allowing control of the speed/torque applied.
 
+* [[Spark Max | Spark Max (Motor Controller)]]
 * [[Spark | Spark (Motor Controller)]]
 * [[Talon SRX | Talon SRX (Motor Controller)]]
 * [[Victor SPX | Talon SPX (Motor Controller)]]
