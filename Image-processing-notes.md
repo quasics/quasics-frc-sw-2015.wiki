@@ -1,7 +1,7 @@
 
 ## Some useful FIRST documentation
-* [Some advice on using code produced by GRIP on your robot](https://wpilib.screenstepslive.com/s/currentCS/m/24194/l/674733-using-generated-code-in-a-robot-program)
-* [FIRST docs on image processing, including distance computation](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/288985-identifying-and-processing-the-targets)
+* [Some advice on using code produced by GRIP on your robot](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/using-generated-code-in-a-robot-program.html)
+* [FIRST docs on image processing, including distance computation](https://github.com/wpilibsuite/frc-docs/blob/master/source/docs/software/vision-processing/introduction/identifying-and-processing-the-targets.rst)
 * [Discussion of distance computation from 2017 game](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/683625-processing-images-from-the-2017-frc-game)
 
 ### Sample images and code
@@ -18,6 +18,7 @@
 * [GarnetSquadron4901/rpi-vision-processing](https://github.com/GarnetSquadron4901/rpi-vision-processing)
 * [Tower Tracker 1.0](https://www.chiefdelphi.com/forums/showthread.php?t=142173&highlight=towertracker)
 * ["What did you use?" thread on CD](https://www.chiefdelphi.com/forums/showthread.php?t=147984)
+* [Notes from GoS on creating a GRIP pipeline](https://github.com/GirlsOfSteelRobotics/GRIPonGalileo/wiki/Creating-the-GRIP-pipeline)
 
 ## Required hardware
 * [LED rings](https://www.superbrightleds.com/search/led-products/led+ring/)
