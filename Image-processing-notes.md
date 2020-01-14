@@ -5,6 +5,7 @@
 
 ### GRIP
 * [GRIP project home](https://github.com/WPIRoboticsProjects/GRIP/)
+   * [Link to Installer](https://wpiroboticsprojects.github.io/GRIP/#/)
    * [Wiki](https://github.com/WPIRoboticsProjects/GRIP/wiki)
 * [Intro to GRIP from FIRST](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/introduction-to-grip.html)
 * [Generating code from GRIP](https://docs.wpilib.org/en/latest/docs/software/vision-processing/grip/generating-code-from-grip.html)
