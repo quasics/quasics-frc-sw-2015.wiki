@@ -3,7 +3,18 @@
 
 * Mechanical
    * Climber
-   * Dumper
+      * Deon joined the Climbing Sub-team. 
+      * Continued research and seemingly came to the same conclusions. 
+   * Power Cell
+      * Vertical intake/outtake (Taking up less than one-half of robot chassis)
+      * Timing belt(s)
+      * Top roller/wheels inside
+      * Arm reach/resistance from bumper intake
+      * Materials? 
+         * Avoid STICKY
+         * Free-rollers vs. moving parts (effective??)
+         * Containment/ramps within (balls can’t escape unless we want them to)
+
 * Programming
    * Had remaining members of the software team install 2020 tools.
 * Awards
@@ -19,7 +30,7 @@
 * Team decided what sub-teams we need (non-driving) and who belongs to which sub-team. 
    * Climbing 
       * Bilal, Emmett, Gavin, Kat 
-   * Dumping
+   * Power Cell
       * Alice, McKenzie, R.J., Ruth
 * Sub-teams broke into groups to start researching and prototyping.
    * Climbing
@@ -27,7 +38,7 @@
       * Pneumatic Air cylinders (_RULED OUT due to high weight and length of cylinders_)
       * Tape measure (Ex. 1986's Stronghold robot  (_RULED OUT due to extra points of failure_)
       * Winch (_RULED OUT because it will need another mechanism with it which would basically cause the winch to seem unnecessary in the sense of not needing 2 parts when you can make something more simplistic with only 1_)
-   * Dumping
+   * Power Cell
       * Dump 3 balls at a time
       * Dump 2 balls at a time
 * **Note:** The balls stick to anything and everything, including themselves. 
