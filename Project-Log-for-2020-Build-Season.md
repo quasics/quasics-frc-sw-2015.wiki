@@ -4,7 +4,7 @@
 * Mechanical
    * Climber
       * Deon joined the Climbing Sub-team. 
-      * Continued research and seemingly came to the same conclusions. 
+      * Continued research and seemingly came to the same conclusions. (**TODO: THESE WERE WHAT?**)
    * Power Cell
       * Vertical intake/outtake (Taking up less than one-half of robot chassis)
       * Timing belt(s)
@@ -17,6 +17,7 @@
 
 * Programming
    * Had remaining members of the software team install 2020 tools.
+
 * Awards
    * Chairman's Award
       * Discussed executive essay questions/ edited executive essays already written. Also started discussion concerning the large essay and how we want to start creating it. 
