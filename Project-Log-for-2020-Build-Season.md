@@ -3,7 +3,7 @@
 
 * Mechanical
    * Climber
-   *Dumper
+   * Dumper
 * Programming
 * Awards
 
