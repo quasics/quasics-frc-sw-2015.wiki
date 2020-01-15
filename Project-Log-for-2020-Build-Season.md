@@ -1,6 +1,12 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 11-Jan-2020 (Day 8)
-***content***
+
+* Mechanical
+   * Climber
+   *Dumper
+* Programming
+* Awards
+
 
 ## 11-Jan-2020 (Day 8)
 
