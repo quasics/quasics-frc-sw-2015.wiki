@@ -1,10 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
-## 11-Jan-2020 (Day 8)
+## 14-Jan-2020 (Day 11)
 
 * Mechanical
    * Climber
    * Dumper
 * Programming
+   * Had remaining members of the software team install 2020 tools.
 * Awards
 
 
