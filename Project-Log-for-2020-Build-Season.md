@@ -12,7 +12,7 @@
    * Woodie Flowers Award
       * Our team voted to decide who we wanted to nominate for the award. A nominee was decided and will be announced at a later date. 
    * EI Award
-      *Discussed that we need to work on it. 
+      * Discussed that we need to work on it. 
 
 ## 11-Jan-2020 (Day 8)
 
