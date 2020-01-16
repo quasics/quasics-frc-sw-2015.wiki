@@ -1,4 +1,9 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+
+## 16-Jan-2020 (Day 13)
+
+_**TODO: Add meeting notes**_
+
 ## 14-Jan-2020 (Day 11)
 
 * Mechanical
