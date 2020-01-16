@@ -9,7 +9,10 @@ _**TODO: Add meeting notes**_
 * Mechanical
    * Climber
       * Deon joined the Climbing Sub-team. 
-      * Continued research and seemingly came to the same conclusions. (**TODO: THESE WERE WHAT?**)
+      * Continued research and seemingly came to the same conclusions.
+      * Came to conclusion of building a linear climber.
+      * Need to determine measurements next meeting
+
    * Power Cell
       * Vertical intake/outtake (Taking up less than one-half of robot chassis)
       * Timing belt(s)
