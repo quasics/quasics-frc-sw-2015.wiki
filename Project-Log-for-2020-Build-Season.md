@@ -3,6 +3,11 @@
 ## 16-Jan-2020 (Day 13)
 
 _**TODO: Add meeting notes**_
+* Mechanical
+   * Climber
+      * Researched more CAD designs
+      * Decided to attempt using belts instead of chain for lift
+      * Started prototype
 
 ## 14-Jan-2020 (Day 11)
 
