@@ -6,8 +6,9 @@ _**TODO: Add meeting notes**_
 * Mechanical
    * Climber
       * Researched more CAD designs
-      * Decided to attempt using belts instead of chain for lift
+      * Decided to attempt using belts instead of chain for lift (somewhat)
       * Started prototype
+      * Talked about placement of motors (Neo)
 
 ## 14-Jan-2020 (Day 11)
 
