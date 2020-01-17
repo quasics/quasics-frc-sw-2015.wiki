@@ -17,7 +17,10 @@ _**TODO: Add meeting notes**_
       * Lexane
       * Belts?
       * 23 x (15 and 17) x 7.5 Inches
-
+* Programming
+   * Vision
+      * Downloaded GRIP and set up a pipeline for tracking yellow e-tape and one for reflective tape.
+   * The skeleton of the robot was looked at/ started getting an idea about how to compose it. 
 
 ## 14-Jan-2020 (Day 11)
 
