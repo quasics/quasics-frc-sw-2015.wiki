@@ -16,7 +16,7 @@ _**TODO: Add meeting notes**_
       * Rollers - free spinning
       * Lexane
       * Belts?
-      *23 x (15 and 17) x 7.5 Inches
+      * 23 x (15 and 17) x 7.5 Inches
 
 
 ## 14-Jan-2020 (Day 11)
