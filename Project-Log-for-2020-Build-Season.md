@@ -9,6 +9,15 @@ _**TODO: Add meeting notes**_
       * Decided to attempt using belts instead of chain for lift (somewhat)
       * Started prototype
       * Talked about placement of motors (Neo)
+   * Power Cell
+      * Attempts at CAD model of possible prototype 
+      * (trapezoidal containment/intake/outtake)
+      * We want angled intake/outtake in the containment 
+      * Rollers - free spinning
+      * Lexane
+      * Belts?
+      *23 x (15 and 17) x 7.5 Inches
+
 
 ## 14-Jan-2020 (Day 11)
 
