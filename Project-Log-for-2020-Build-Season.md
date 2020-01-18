@@ -4,7 +4,10 @@
 
 * Mechanical
    * Power Cell 
-      *
+      * Made sure entire sub-team was up to date
+      * Adjusted design for improvement
+      * Did some general prototype testing
+      * Determine dimensions (20" X 7.5" X 23") (~8" from ground) 
    * Climber
       * Started to prototype the climber. 
       * Machining a mounting plate. 
@@ -14,13 +17,13 @@
 
 * 3-D Modeling/ CAD
    * Power Cell
-      * 
+      * Slightly adjusted CAD model
    * Climber
       * CAD was finished for the mounting plate. 
       * Clamping block for belt finished. 
    * Drive Base
-      * Drive base CAD was started and finished.
-      * Drive assembly finished.  
+      * Drive base CAD was started and finished.- Put on GrabCAD
+      * Drive assembly finished.- Put on GrabCAD
 
 * Programming
    * Vision 
