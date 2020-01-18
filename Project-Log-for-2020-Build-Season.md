@@ -44,6 +44,13 @@ _**TODO: Add meeting notes**_
    * Vision
       * Downloaded GRIP and set up a pipeline for tracking yellow e-tape and one for reflective tape.
    * The skeleton of the robot was looked at/ started getting an idea about how to compose it. 
+* Awards
+   * Chairman's Award
+      * No further progress 
+   * Woodie Flowers Award
+      * No further progress
+   * EI Award
+      * No further progress
 
 ## 14-Jan-2020 (Day 11)
 
