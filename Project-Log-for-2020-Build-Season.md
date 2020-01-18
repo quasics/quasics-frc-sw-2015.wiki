@@ -14,7 +14,7 @@
       * Identification of the 4 panel color blobs was done more consistently. 
          * Red, Green, Blue, Yellow
          * Yellow is the least inconsistent but all are fairly consistent. 
-      * Started to work with reflective tape again. Used actual ring light instead of phone flashlight we were originally using to first test. The reflective tape was isolated better; however, GRIP seemed unable to actually identify it. 
+      * Started to work with reflective tape again. Used actual ring light (hooked up to Nike) instead of phone flashlight we were originally using to first test. The reflective tape was isolated better; however, GRIP seemed unable to actually identify it. 
 
 
 ## 16-Jan-2020 (Day 13)
