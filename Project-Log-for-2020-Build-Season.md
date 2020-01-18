@@ -1,20 +1,64 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 18-Jan-2020 (Day 15)
+
+* Mechanical
+   * Power Cell 
+      *
+   * Climber
+      * Started to prototype the climber. 
+      * Machining a mounting plate. 
+      * Drilled hole in belt--- FAILURE
+   * Drive Base
+      * Drive base size was decided. (32" X 28") 
+
+* 3-D Modeling/ CAD
+   * Power Cell
+      * 
+   * Climber
+      * CAD was finished for the mounting plate. 
+      * Clamping block for belt finished. 
+   * Drive Base
+      * Drive base CAD was started and finished.
+      * Drive assembly finished.  
+
+* Programming
+   * Vision 
+      * Worked with Reflective tape vision tracking. Isolating the reflective tape using the GRIP software is done; however, the program is having trouble actually identifying it. Currently confused and unsure why it is not being identified. Looked on Chief Delphi and GitHub, but nothing helpful was found. 
+
+* Awards
+   * Chairman's Award
+      * No further progress 
+   * Woodie Flowers Award
+      * No further progress
+   * EI Award
+      * No further progress
+
 ## 17-Jan-2020 (Day 14)
 
 * Mechanical
    * Power Cell 
-      * More detailed CAD assembly
       * Must determine materials required 
       * Hope to start physical prototyping tomorrow 
       * Make adjustments to sizing (leave room for rollers)
       * Aim to become more EFFICIENT in planning 
+   * Climbing
+      * Decided on a hook design to grab onto bar. 
+
+* 3-D Modeling/ CAD
+   * Power Cell
+      * More detailed CAD assembly
+   * Climber
+      * Started and finished CAD for the hook.
+      * Started to CAD melting plate for motors/gears. 
+
 * Programming
    * Vision
       * Identification of the 4 panel color blobs was done more consistently. 
          * Red, Green, Blue, Yellow
          * Yellow is the least inconsistent but all are fairly consistent. 
       * Started to work with reflective tape again. Used actual ring light (hooked up to Nike) instead of phone flashlight we were originally using to first test. The reflective tape was isolated better; however, GRIP seemed unable to actually identify it. 
+
 * Awards
    * Chairman's Award
       * Wrote 1 of the last 2 executive summaries. Discussed how to approach the last unwritten 1. 
@@ -33,17 +77,24 @@ _**TODO: Add meeting notes**_
       * Started prototype
       * Talked about placement of motors (Neo)
    * Power Cell
-      * Attempts at CAD model of possible prototype 
-      * (trapezoidal containment/intake/outtake)
+      * trapezoidal containment/intake/outtake
       * We want angled intake/outtake in the containment 
       * Rollers - free spinning
       * Lexane
       * Belts?
       * 23 x (15 and 17) x 7.5 Inches
+
+* 3-D Modeling/ CAD
+   *Power Cell
+      * Attempts at CAD model of possible prototype
+   * Climber
+      * No CAD made
+
 * Programming
    * Vision
       * Downloaded GRIP and set up a pipeline for tracking yellow e-tape and one for reflective tape.
    * The skeleton of the robot was looked at/ started getting an idea about how to compose it. 
+
 * Awards
    * Chairman's Award
       * No further progress 
@@ -89,6 +140,7 @@ _**TODO: Add meeting notes**_
       * Bilal, Emmett, Gavin, Kat 
    * Power Cell
       * Alice, McKenzie, R.J., Ruth
+
 * Sub-teams broke into groups to start researching and prototyping.
    * Climbing
       * Lifts (Continuous Forward/Inward) 
