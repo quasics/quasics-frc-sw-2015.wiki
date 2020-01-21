@@ -24,6 +24,8 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
 * [WPI Library C++ documentation](http://first.wpi.edu/FRC/roborio/release/docs/cpp/)
    * The [WPILib project home](https://github.com/wpilibsuite)
 * Video/vision processing
+   * Using "machine learning" to process video streams/images
+      * [WPILib documentation](https://docs.wpilib.org/en/latest/docs/software/examples-tutorials/machine-learning/index.html)
    * [FRC Vision Processing resources](https://docs.wpilib.org/en/latest/docs/software/vision-processing/index.html)
    * [Vision Processing Guide from FIRST (2017)](http://firstinspires-shanghai.org/guide/technical-guide/Vision_Processing.pdf)
    * [Using a Raspberry Pi as a vision coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074)
