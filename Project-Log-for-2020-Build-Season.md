@@ -1,11 +1,24 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 21-Jan-2020 (Day 18)
+* Mechanical
+   * Power Cell
+   * Climber
+
+* 3-D Modeling/ CAD
 
 * Programming
    * Updated coders' tools
    * Framed the structure of the robot
    * Had a chalk talk about the 2020 libraries
+
+* Awards
+   * Chairman's Award
+      * Started discussing the Essay. Decided on the format and started brainstorming. 
+   * Woodie Flowers Award
+      * No further progress
+   * EI Award
+      * No further progress
 
 ## 18-Jan-2020 (Day 15)
 
