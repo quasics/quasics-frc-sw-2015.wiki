@@ -4,6 +4,8 @@
 * Mechanical
    * Power Cell
    * Climber
+      * Worked on CAD to mount belt + clamping plate
+      * Began to redesign mounting plate to add in gearbox
 
 * 3-D Modeling/ CAD
 
