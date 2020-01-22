@@ -2,7 +2,10 @@
 
 ## 21-Jan-2020 (Day 18)
 
-_**TODO: Add notes from this meeting**_
+* Programming
+   * Updated coders' tools
+   * Framed the structure of the robot
+   * Had a chalk talk about the 2020 libraries
 
 ## 18-Jan-2020 (Day 15)
 
