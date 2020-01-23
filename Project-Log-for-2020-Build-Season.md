@@ -1,5 +1,9 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 23-Jan-2020 (Day 20)
+
+**TODO: Log status here.**
+
 ## 21-Jan-2020 (Day 18)
 * Mechanical
    * Power Cell
@@ -8,11 +12,13 @@
       * Began to redesign mounting plate to add in gearbox
 
 * 3-D Modeling/ CAD
+   * **No status reported**
 
 * Programming
-   * Updated coders' tools
-   * Framed the structure of the robot
+   * Updated coders' tools on their individual machines
+   * Began updating the drivers' stations (2 of 4 images have been updated; backup partition on new machine and the Classmate both remain to be done)
    * Had a chalk talk about the 2020 libraries
+   * Framed the structure of the robot
 
 * Awards
    * Chairman's Award
