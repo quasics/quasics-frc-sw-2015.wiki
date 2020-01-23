@@ -17,6 +17,8 @@
 * Programming
    * Updated coders' tools on their individual machines
    * Began updating the drivers' stations (2 of 4 images have been updated; backup partition on new machine and the Classmate both remain to be done)
+   * Initial design work for 2020 software (identifying core subsystems and probable commands to be written)
+      * **TODO: Add link to this information**
    * Had a chalk talk about the 2020 libraries
    * Framed the structure of the robot
 
