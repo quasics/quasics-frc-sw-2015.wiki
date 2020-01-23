@@ -1,4 +1,4 @@
-# Basic layout of how subsystems are laid out
+# Basic layout of how subsystems are laid out.
 
 1. DriveBase - 4 Spark Max (auton)
    * Tank Drive
