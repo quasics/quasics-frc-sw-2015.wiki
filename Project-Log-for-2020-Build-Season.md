@@ -7,6 +7,8 @@
 ## 21-Jan-2020 (Day 18)
 * Mechanical
    * Power Cell
+      * Changed the intake wheel to 4 inches
+      * Built a wooden prototype for the intake
    * Climber
       * Worked on CAD to mount belt + clamping plate
       * Began to redesign mounting plate to add in gearbox
