@@ -9,4 +9,4 @@
    * Turn
 5. Vision (auton)
    * Camera
-   * light
+   * Light
