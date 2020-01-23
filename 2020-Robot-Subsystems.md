@@ -1,12 +1,12 @@
 DriveBase - 4 Spark Max (auton)
-* Tank Drive
+   Tank Drive
 Climber - 2 Victor SPX
-* Raise/Lower
+   Raise/Lower
 Power Cell - 2 motors (auton)
-* Intake - 1 motor - Spark
-* Extake - 1 motor - Spark
+   Intake - 1 motor - Spark
+   Extake - 1 motor - Spark
 Wheel - 1 Spark
-* Turn
+   Turn
 Vision (auton)
-* Camera
-* light
+   Camera
+   light
