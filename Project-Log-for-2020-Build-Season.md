@@ -10,7 +10,11 @@
 
 * Mechanical
    * Power Cell
-
+      * Further testing of prototype 
+         * widened 
+         * wheel size (4 and 2 inches)
+         * measurements written down 
+      * Beginning a NEW CAD model (in GRABCAD)
    * Climber
       * Readjusted mounting plate for motor to better fit belt and gearbox, also changed ratio.
       * Decided on how belt will mount with the clamping plate.
