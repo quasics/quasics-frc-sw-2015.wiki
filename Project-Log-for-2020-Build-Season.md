@@ -8,6 +8,15 @@
    * Began updating radios
    * Framed the structure of the robot in greater detail
 
+* Mechanical
+   * Power Cell
+
+   * Climber
+      * Readjusted mounting plate for motor to better fit belt and gearbox, also changed ratio.
+      * Decided on how belt will mount with the clamping plate.
+
+
+
 ## 21-Jan-2020 (Day 18)
 * Mechanical
    * Power Cell
