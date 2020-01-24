@@ -6,7 +6,7 @@
 * Programming
    * Began working through the machine learning tutorial
    * Began updating radios
-   * Framed the structure of the robot better
+   * Framed the structure of the robot in greater detail
 
 ## 21-Jan-2020 (Day 18)
 * Mechanical
