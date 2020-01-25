@@ -2,7 +2,7 @@
 
 ## 25-Jan-2020 (Day 22)
 * Mechanical 
-   *Power cell
+   * Power cell
      * Built a more accurate and stable intake
      * Added more PVC pipes for storage and another powered roller
      * Wanted to change the outer intake roller position further back to make the robot legal
