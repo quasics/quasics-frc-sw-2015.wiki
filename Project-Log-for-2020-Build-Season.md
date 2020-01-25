@@ -18,6 +18,9 @@
                * Edge of bot 
                * Room for components 
                * Don’t be unwise
+   * Climber
+      * Began CAD for full elevator(stages)
+      * Finished clamping system for belt
 
 
 ## 23-Jan-2020 (Day 20)
