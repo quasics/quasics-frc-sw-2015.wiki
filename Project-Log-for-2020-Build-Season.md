@@ -4,7 +4,11 @@
 * Programming
    * Downloaded Rev Robotics sample code for encoders, found that it was written for an older version of the tools, so that may be why it failed to deploy
    * Read motor position and velocity using the Spark Max Client Software (we're assuming this data came from the encoders)
+   * RJ began training on serial monitor work with Arduino.
 
+* Awards
+   * Woodie Flowers
+      * Began and made substantial headway on the Woodie Flowers Essay rough draft.
 
 ## 24-Jan-2020 (Day 21)
 * Mechanical
