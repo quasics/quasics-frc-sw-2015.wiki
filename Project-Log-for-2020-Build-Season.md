@@ -33,7 +33,7 @@
       * Began CAD for full elevator(stages)
       * Finished clamping system for belt
 
-*Programming
+* Programming
    * Finished updating Radios
    * continued framing robot design
    * Finished designing game plan for autonomous. 
