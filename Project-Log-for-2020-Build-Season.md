@@ -1,6 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 25-Jan-2020 (Day 22)
+* Mechanical 
+   *Power cell
+     * Built a more accurate and stable intake
+     * Added more PVC pipes for storage and another powered roller
+     * Wanted to change the outer intake roller position further back to make the robot legal
 * Programming
    * Downloaded Rev Robotics sample code for encoders, found that it was written for an older version of the tools, so that may be why it failed to deploy
    * Read motor position and velocity using the Spark Max Client Software (we're assuming this data came from the encoders)
