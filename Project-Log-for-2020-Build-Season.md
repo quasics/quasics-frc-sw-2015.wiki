@@ -5,10 +5,17 @@
    * Downloaded Rev Robotics sample code for encoders, found that it was written for an older version of the tools, so that may be why it failed to deploy
    * Read motor position and velocity using the Spark Max Client Software (we're assuming this data came from the encoders)
    * RJ began training on serial monitor work with Arduino.
+* 3-D Modeling/ CAD
+   * **No status reported**
 
 * Awards
-   * Woodie Flowers
+   * Chairman's Award
+      * Started discussing the Essay. Decided on the format and started brainstorming. 
+   * Woodie Flowers Award
       * Began and made substantial headway on the Woodie Flowers Essay rough draft.
+   * EI Award
+      * No further progress
+
 
 ## 24-Jan-2020 (Day 21)
 * Mechanical
@@ -26,14 +33,25 @@
       * Began CAD for full elevator(stages)
       * Finished clamping system for belt
 
+*Programming
+   * Finished updating Radios
+   * continued framing robot design
+   * Finished designing game plan for autonomous. 
+
+* 3-D Modeling/ CAD
+   * **No status reported**
+
+* Awards
+   * Chairman's Award
+      * No further progress 
+   * Woodie Flowers Award
+      * No further progress
+   * EI Award
+      * No further progress
 
 ## 23-Jan-2020 (Day 20)
 
 **TODO: Log status here.**
-* Programming
-   * Began working through the machine learning tutorial
-   * Began updating radios
-   * Framed the structure of the robot in greater detail
 
 * Mechanical
    * Power Cell
@@ -46,6 +64,10 @@
       * Readjusted mounting plate for motor to better fit belt and gearbox, also changed ratio.
       * Decided on how belt will mount with the clamping plate.
 
+* Programming
+   * Began working through the machine learning tutorial
+   * Began updating radios
+   * Framed the structure of the robot in greater detail
 
 
 ## 21-Jan-2020 (Day 18)
