@@ -1,5 +1,19 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 24-Jan-2020 (Day 21)
+* Mechanical
+   * Power Cell 
+      * Continued creating CAD model
+      * Discussed prototype model 2 (more accurate)
+      * For Tomorrow ...
+         * Determine measurements for intake width 
+            * MUST CONSIDER
+               * Motors
+               * Edge of bot 
+               * Room for components 
+               * Don’t be unwise
+
+
 ## 23-Jan-2020 (Day 20)
 
 **TODO: Log status here.**
