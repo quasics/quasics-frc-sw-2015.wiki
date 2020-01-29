@@ -2,7 +2,7 @@
 
 ## 28-Jan-2020 (Day 23)
 * Programming
-   * Added the drive base subsystem and a tank drive command
+   * Kat added the drive base subsystem and a tank drive command
    * Gavin signed up for an AWS account
    * Nurfadil updated tools on the driver's laptop
 
