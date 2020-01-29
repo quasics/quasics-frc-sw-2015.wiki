@@ -1,5 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 28-Jan-2020 (Day 23)
+* Programming
+   * Added the drive base subsystem and a tank drive command
+   * Gavin signed up for an AWS account
+   * Nurfadil updated tools on the driver's laptop
+
 ## 25-Jan-2020 (Day 22)
 * Mechanical 
    * Power cell
