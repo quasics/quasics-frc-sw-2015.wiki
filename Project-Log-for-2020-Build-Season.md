@@ -1,8 +1,8 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 28-Jan-2020 (Day 23)
-*Mechanical
-   *Power Cell
+ * Mechanical
+    * Power Cell
       * Continued CAD
       * Determined some new materials 
       * Prototype model 3
