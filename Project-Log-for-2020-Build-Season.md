@@ -7,7 +7,10 @@
       * Determined some new materials 
       * Prototype model 3
       * Built a more stable and accurate prototype of the intake
-
+    * Climber
+      * Adjusted CAD for elevator to fit within height limit
+      * Finished bracket for hex shaft
+      * Finalized hook and sent out to be cut
 
 * Programming
    * Kat added the drive base subsystem and a tank drive command
@@ -20,6 +23,9 @@
      * Built a more accurate and stable intake
      * Added more PVC pipes for storage and another powered roller
      * Wanted to change the outer intake roller position further back to make the robot legal
+   * Climber
+     * Finished CAD for full elevator
+     * Began CAD for hex shaft brackets
 * Programming
    * Downloaded Rev Robotics sample code for encoders, found that it was written for an older version of the tools, so that may be why it failed to deploy
    * Read motor position and velocity using the Spark Max Client Software (we're assuming this data came from the encoders)
