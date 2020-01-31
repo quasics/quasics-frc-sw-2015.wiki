@@ -11,10 +11,23 @@
       * Began working on design to hold hex shaft at the top of elevator
       * Need to readjust motor plate to fit secondary pulley/sprocket
 * Programming
-   * Coding tasks were assigned
-   * Machine learning progress stopped upon getting this error: https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796
-      * Gavin created an S3 bucket and set up a notebook
-   * RJ worked on the CommandPanel
+   * (Scott) Coding tasks were assigned
+   * (Gavin) ML option research continues:
+      * Created an S3 bucket and set up a notebook
+      * Machine learning progress stopped upon getting an [error documented on Chief Delphi](https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796).
+         * In short, "Wpi, First, and Amazon are changing the way our accounts are set up. Until then, we cannot run our notebooks."
+         * No ETA is yet known for a fix; there was a seminar in NH on 24Jan, and they were apparently hopeful it would be addressed "soon".
+   * (RJ) Started work on the CommandPanel (beginning to frame subsystem)
+   * (Kat) Finished _coding_ a V1 implementation of tank drive support, but it has not yet been tested
+      * Subsystem is in place, using a hardcoded rate limiter of 45%
+      * Tank drive is set as the default command for the robot, reading from joystick and with a dead band between -0.01 and +0.01.
+      * Some cleanup work is needed (literals --> name constants, etc.).
+      * Future features: "turbo" mode, "switch face" support, autonomous support
+   * (Nurfadil) Started work on Intake/Exhaust subsystems
+      * Requirements for exhaust are still somewhat in flux, but it's like to have 3 modes of operation
+         * It sounds like during floor pick-up both Exhaust and Intake will need to run (with Exhaust running only lower motor, forward)
+         * During elevated pickup, upper motor will run backward, lower motor forward)
+         * During delivery, lower and upper motors will both run forward
 
 ## 28-Jan-2020 (Day 23)
  * Mechanical
