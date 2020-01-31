@@ -14,6 +14,7 @@
    * Coding tasks were assigned
    * Machine learning progress stopped upon getting this error: https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796
       * Gavin created an S3 bucket and set up a notebook
+   * RJ worked on the CommandPanel
 
 ## 28-Jan-2020 (Day 23)
  * Mechanical
