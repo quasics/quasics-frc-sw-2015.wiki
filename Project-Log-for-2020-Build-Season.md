@@ -1,11 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 30-Jan-2020 (Day 24)
+ * Drivebase
+    * Terminalled/terminated Neo's (motors)
+    * Put Neo's and gearboxes on test drivebase
  * Mechanical
     * Power Cell
-      * Staggered Rollers 
-      * Prototyping
-
     * Climber
       * Changed elevator design to fit within itself
       * Began working on design to hold hex shaft at the top of elevator
