@@ -3,6 +3,9 @@
 ## 30-Jan-2020 (Day 24)
  * Mechanical
     * Power Cell
+      * Staggered Rollers 
+      * Prototyping
+
     * Climber
       * Changed elevator design to fit within itself
       * Began working on design to hold hex shaft at the top of elevator
