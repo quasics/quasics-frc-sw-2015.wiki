@@ -1,5 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 30-Jan-2020 (Day 24)
+* Programming
+   * Coding tasks were assigned
+   * Machine learning progress stopped upon getting this error: https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796
+      * Gavin created an S3 bucket and set up a notebook
+
 ## 28-Jan-2020 (Day 23)
  * Mechanical
     * Power Cell
