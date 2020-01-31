@@ -14,7 +14,7 @@
    * (Scott) Coding tasks were assigned
    * (Gavin) ML option research continues:
       * Created an S3 bucket and set up a notebook
-      * Machine learning progress stopped upon getting an [error documented on Chief Delphi](https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796).
+      * Machine learning progress stopped upon getting an [error documented on Chief Delphi](https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796), which is also documented [in the WPILib tutorial on ML](https://docs.wpilib.org/en/latest/docs/software/examples-tutorials/machine-learning/index.html).
          * In short, "Wpi, First, and Amazon are changing the way our accounts are set up. Until then, we cannot run our notebooks."
          * No ETA is yet known for a fix; there was a seminar in NH on 24Jan, and they were apparently hopeful it would be addressed "soon".
    * (RJ) Started work on the CommandPanel (beginning to frame subsystem)
