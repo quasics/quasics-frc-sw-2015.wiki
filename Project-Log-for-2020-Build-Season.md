@@ -18,7 +18,7 @@
          * In short, "Wpi, First, and Amazon are changing the way our accounts are set up. Until then, we cannot run our notebooks."
          * No ETA is yet known for a fix; there was a seminar in NH on 24Jan, and they were apparently hopeful it would be addressed "soon".
    * (RJ) Started work on the CommandPanel (beginning to frame subsystem)
-   * (Kat) Finished _coding_ a V1 implementation of tank drive support, but it has not yet been tested
+   * (Kat) Finished _coding_ a V1 implementation of tank drive support, but it has not yet been tested; Sean has promised to have Nike in shape to allow testing by late in Friday's meeting.
       * Subsystem is in place, using a hardcoded rate limiter of 45%
       * Tank drive is set as the default command for the robot, reading from joystick and with a dead band between -0.01 and +0.01.
       * Some cleanup work is needed (literals --> name constants, etc.).
