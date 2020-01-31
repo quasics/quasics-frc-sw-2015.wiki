@@ -1,6 +1,13 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 30-Jan-2020 (Day 24)
+ * Mechanical
+    * Power Cell
+      * 
+    * Climber
+      * Changed elevator design to fit within itself
+      * Began working on design to hold hex shaft at the top of elevator
+      * Need to readjust motor plate to fit secondary pulley/sprocket
 * Programming
    * Coding tasks were assigned
    * Machine learning progress stopped upon getting this error: https://www.chiefdelphi.com/t/unable-to-train-on-aws-sagemaker/374796
