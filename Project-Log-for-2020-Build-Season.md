@@ -7,6 +7,13 @@
    * Climber
       * Finished bottom hex shaft design in CAD
       * Decided on belt length and sprockets for chain to connect motors to elevator
+* Awards
+   * Chairman's Award
+      * Other than some small edits, WE ARE ALL PREPARED TO TURN IN!!!
+   * Woodie Flowers Award
+      * No further progress
+   * EI Award
+      * No further progress
 
 ## 31-Jan-2020 (Day 25)
  * Mechanical
