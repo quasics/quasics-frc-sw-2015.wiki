@@ -7,13 +7,16 @@
    * Climber
       * Finished bottom hex shaft design in CAD
       * Decided on belt length and sprockets for chain to connect motors to elevator
-* Awards
+ * Awards
    * Chairman's Award
       * Other than some small edits, WE ARE ALL PREPARED TO TURN IN!!!
    * Woodie Flowers Award
       * No further progress
    * EI Award
       * No further progress
+ * Programming
+    * Gavin downloaded the libraries for Victor SPXs with CAN, the write-up for downloading the libraries is now a part of the wiki page for setting up the 2020 tools
+    * RJ set up a control panel subsystem
 
 ## 31-Jan-2020 (Day 25)
  * Mechanical
@@ -48,7 +51,6 @@
       * Began working on design to hold hex shaft at the top of elevator
       * Need to readjust motor plate to fit secondary pulley/sprocket
 * Programming
-   * Drive base code was tested and motor ports rerouted
    * (Scott) Coding tasks were assigned
    * (Gavin) ML option research continues:
       * Created an S3 bucket and set up a notebook
