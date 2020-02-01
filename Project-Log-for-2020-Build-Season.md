@@ -1,8 +1,13 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 31-Jan-2020 (Day 25)
-
-**TODO: Document status after the meeting.**
+ * Mechanical
+    * Power Cell
+      * **TODO: Add status from 31Jan2020**
+    * Climber
+      * Changed elevator back to original design and made tighter to fit hex brackets on outside
+      * Finished bracket design to hold hex shaft at top of the elevator
+      * Decided on design to hold hex brackets at bottom of elevator(need to CAD)
 
 ## 30-Jan-2020 (Day 24)
  * Drivebase
