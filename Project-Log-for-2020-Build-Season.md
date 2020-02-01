@@ -5,6 +5,7 @@
     * Power Cell
       * Developed CAD
       * Continued making progress on the prototype, making it more adjustable
+      * Doing stuff alone is hard
     * Climber
       * Changed elevator back to original design and made tighter to fit hex brackets on outside
       * Finished bracket design to hold hex shaft at top of the elevator
