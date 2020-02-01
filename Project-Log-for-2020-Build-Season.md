@@ -48,6 +48,7 @@
       * Began working on design to hold hex shaft at the top of elevator
       * Need to readjust motor plate to fit secondary pulley/sprocket
 * Programming
+   * Drive base code was tested and motor ports rerouted
    * (Scott) Coding tasks were assigned
    * (Gavin) ML option research continues:
       * Created an S3 bucket and set up a notebook
