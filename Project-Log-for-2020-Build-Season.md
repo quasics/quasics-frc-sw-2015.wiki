@@ -13,6 +13,9 @@
  * Programming
     * (Nurfadil) Coded the Intake Subsystem along with some of the Extake.
     * (RJ) Started looking into color sensing.
+ * Awards
+    * Worked on Chairman's big essay
+    * Edited the Woodie Flowers essay
 
 ## 30-Jan-2020 (Day 24)
  * Drivebase
