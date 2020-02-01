@@ -3,7 +3,8 @@
 ## 31-Jan-2020 (Day 25)
  * Mechanical
     * Power Cell
-      * **TODO: Add status from 31Jan2020**
+      * Developed CAD
+      * Continued making progress on the prototype, making it more adjustable
     * Climber
       * Changed elevator back to original design and made tighter to fit hex brackets on outside
       * Finished bracket design to hold hex shaft at top of the elevator
