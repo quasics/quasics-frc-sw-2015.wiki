@@ -8,6 +8,8 @@
       * Changed elevator back to original design and made tighter to fit hex brackets on outside
       * Finished bracket design to hold hex shaft at top of the elevator
       * Decided on design to hold hex brackets at bottom of elevator(need to CAD)
+ * Programming
+    * (Nurfadil) Coded the Intake Subsystem along with some of the Extake.
 
 ## 30-Jan-2020 (Day 24)
  * Drivebase
