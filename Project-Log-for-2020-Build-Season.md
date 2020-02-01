@@ -18,12 +18,16 @@
       * Changed elevator back to original design and made tighter to fit hex brackets on outside
       * Finished bracket design to hold hex shaft at top of the elevator
       * Decided on design to hold hex brackets at bottom of elevator(need to CAD)
- * Programming
+* Programming
     * (Nurfadil) Coded the Intake Subsystem along with some of the Extake.
     * (RJ) Started looking into color sensing.
- * Awards
-    * Worked on Chairman's big essay
-    * Edited the Woodie Flowers essay
+* Awards
+   * Chairman's Award
+      * Worked on large essay. 
+   * Woodie Flowers Award
+      * Began edits and rewrites.
+   * EI Award
+      * No further progress
 
 ## 30-Jan-2020 (Day 24)
  * Drivebase
