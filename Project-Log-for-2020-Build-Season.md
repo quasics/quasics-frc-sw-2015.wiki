@@ -12,6 +12,7 @@
       * Decided on design to hold hex brackets at bottom of elevator(need to CAD)
  * Programming
     * (Nurfadil) Coded the Intake Subsystem along with some of the Extake.
+    * (RJ) Started looking into color sensing.
 
 ## 30-Jan-2020 (Day 24)
  * Drivebase
