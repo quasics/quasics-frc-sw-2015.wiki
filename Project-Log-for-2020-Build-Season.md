@@ -3,7 +3,10 @@
  * Mechanical
    * Power Cell
       * Prototyping
-      * More parts ordered 
+      * More parts ordered
+   * Climber
+      * Finished bottom hex shaft design in CAD
+      * Decided on belt length and sprockets for chain to connect motors to elevator
 
 ## 31-Jan-2020 (Day 25)
  * Mechanical
