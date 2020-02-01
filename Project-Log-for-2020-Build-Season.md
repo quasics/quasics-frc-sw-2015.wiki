@@ -1,4 +1,9 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 1-February-2020 (Day 26)
+ * Mechanical
+   * Power Cell
+      * Prototyping
+      * More parts ordered 
 
 ## 31-Jan-2020 (Day 25)
  * Mechanical
