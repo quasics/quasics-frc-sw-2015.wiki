@@ -27,9 +27,21 @@ To install the FRC development tools, follow the instructions [here](https://doc
 * If you already have Visual Studio Code installed, you may need to upgrade to the current version of Visual Studio Code in order for the install to work properly.  (If you're installing for Windows, this can be done from the WPI installer by selecting the checkbox for "Visual Studio Code" in the list of components; if you're installing for Mac or Linux, you'll need to do this separately, following the directions provided by FIRST.)
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions under "All Teams".**
 
-### Phase 2.1: Installing CTRE Phoenix Framework (for Victor SPX)\
-
-TODO: Add this.....
+### Phase 2.1: Installing CTRE Phoenix Framework (for Victor SPX)
+ * Go to CTRE's resource page [here](https://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources).
+ * In the installer section, click "CTRE Phoenix Framework (No Installer) package 5.17.6 (.zip)"
+ * When it is done downloading, drag the file to your desktop.
+ * Right click it, then click Open With, then Windows Explorer.
+ * Open up a new windows explorer tab and go to Local Disk (C:), Users, Public, wpilib, 2020.
+ * In the CTRE tab, open the vendordeps folder.
+ * With the two tabs side by side, drag the Phoenix file into the vendordeps folder.
+[(Screenshot)](https://user-images.githubusercontent.com/34146624/73597577-47c82300-44fb-11ea-871c-2ebace0afdc8.PNG)
+ * In the CTRE tab, go back to the CTRE_Phoenix_FRC_nonWindows_5.17.6 folder. Go to maven, then com.
+ * In the 2020 folder, go to maven, then com.
+ * Drag the ctre folder into the com folder. [(Screenshot)](https://user-images.githubusercontent.com/34146624/73597781-d8076780-44fd-11ea-9f63-21e82f86c0b1.PNG)
+ * Open VS Code, open the WPILib Command Palette
+ * Use the Manage Vendor Libraries option
+ * Click "Install new libraries (offline)," then check the box next to Phoenix or CTRE, whichever shows up
 
 ## Phase 3: Installing Subversion tools to access the GitHub repository
 
