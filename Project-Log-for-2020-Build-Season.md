@@ -1,6 +1,13 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
 ## 04-February-2020 (Day 29)
+* Mechanical
+   * Power Cell
+      
+   * Climber
+      * Made gearboxes for motors at base of elevator(20:1)
+      * Cut 80-20 for both stages of elevator
+      * Prepared CIMs to be used at base of elevator
 
 * Programming
    * Added/configured 4 Victor SPX controllers on the spare drive base (CAN IDs 1-4), so that they can be used to simulate subsystems on the competition bot (for testing).
