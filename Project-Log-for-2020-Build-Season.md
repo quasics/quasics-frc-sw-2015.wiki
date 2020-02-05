@@ -3,7 +3,8 @@
 ## 04-February-2020 (Day 29)
 * Mechanical
    * Power Cell
-      
+      * Cut things to begin building the final manipulator
+      * Argued about the drill bits
    * Climber
       * Made gearboxes for motors at base of elevator(20:1)
       * Cut 80-20 for both stages of elevator
