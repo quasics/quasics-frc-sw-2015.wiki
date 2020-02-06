@@ -1,6 +1,10 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
-## 04-February-2020 (Day 29)
+## 06-February-2020 (Day 34)
+
+**_TODO: Add notes here._**
+
+## 04-February-2020 (Day 32)
 * Mechanical
    * Power Cell
       * Cut things to begin building the final manipulator
@@ -23,7 +27,7 @@
    * EI Award
       * No further progress
 
-## 1-February-2020 (Day 26)
+## 1-February-2020 (Day 29)
  * Mechanical
    * Power Cell
       * Prototyping
@@ -43,7 +47,7 @@
    * EI Award
       * No further progress
 
-## 31-Jan-2020 (Day 25)
+## 31-Jan-2020 (Day 28)
  * Mechanical
     * Power Cell
       * Developed CAD
@@ -64,7 +68,7 @@
    * EI Award
       * No further progress
 
-## 30-Jan-2020 (Day 24)
+## 30-Jan-2020 (Day 27)
  * Drivebase
     * Terminalled/terminated Neo's (motors)
     * Put Neo's and gearboxes on test drivebase
@@ -94,7 +98,7 @@
          * During elevated pickup, upper motor will run backward, lower motor forward)
          * During delivery, lower and upper motors will both run forward
 
-## 28-Jan-2020 (Day 23)
+## 28-Jan-2020 (Day 25)
  * Mechanical
     * Power Cell
       * Continued CAD
@@ -400,7 +404,7 @@ Started design cost benefit analysis for design options in Infinite Recharge. Li
 
 Cross-team game eval and brainstorming with [4150 (Frobotics)](https://team4150.wordpress.com/) and [8133 (JayBots)](https://frc-events.firstinspires.org/team/8133).
 
-## 04-Jan-2020 (Kickoff brainstorming)
+## 04-Jan-2020 (Kickoff brainstorming - Day 1)
 
 See notes in [Google Doc](https://docs.google.com/document/d/10y-yqeVYi5fjZDlins7-s6A-uv9DeJsCySoMyjB_t5g/).
 
