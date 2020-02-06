@@ -18,7 +18,8 @@
    * Added/configured 4 Victor SPX controllers on the spare drive base (CAN IDs 1-4), so that they can be used to simulate subsystems on the competition bot (for testing).
       * Configuration required using the Phoenix Tuner app, running on one of the laptops, and plugged into the Rio via USB.  ([Docs](https://phoenix-documentation.readthedocs.io/en/latest/ch08_BringUpCAN.html))
    * (Nurfadil) Created the commands for the Intake and Exhaust subsystems.
-   * (RJ) Completed the Control Panel Subsystem & two commands with it.
+   * (RJ) Finished initial code for the Control Panel Subsystem & two commands with it.
+      * The commands still need to be wired up to allow the operator to trigger them.  (And the code needs to be tested.)
 * Awards
    * Chairman's Award
       * SUBMITTED!!!
