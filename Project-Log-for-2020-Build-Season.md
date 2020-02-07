@@ -2,8 +2,12 @@
 
 ## 06-February-2020 (Day 34)
 
-**_TODO: Add notes here._**
-
+* Mechanical
+   * Power Cell
+      * Remade prototype to clean up the chaos
+      * Moved the back of storage wall
+      * Came up with a new idea for storage with a cheap cardboard prototype (I think)
+      * Drilled holes in the 2x1
 ## 04-February-2020 (Day 32)
 * Mechanical
    * Power Cell
