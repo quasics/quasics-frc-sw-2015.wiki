@@ -1,7 +1,7 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 08-February-2020 (Day 36)
-*Mechanical 
-*Programming
+* Mechanical 
+* Programming
    * (Kat) Finished Turbo Mode and SwitchFace :) 
 * Awards
    * Chairman's Award
