@@ -3,6 +3,7 @@
 * Mechanical 
 * Programming
    * (Kat) Finished Turbo Mode and SwitchFace :) 
+   * (RJ) ControlPanel is code Complete
 * Awards
    * Chairman's Award
       * Essays Done
