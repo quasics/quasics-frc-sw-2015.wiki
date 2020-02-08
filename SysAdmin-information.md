@@ -9,6 +9,7 @@
 # Working with a Raspberry Pi video server
 * [Creating a new microSD card for the RasPi](Burning-a-new-SD-card-for-the-Raspberry-PI-vision-controller-from-backup)
 * [How to configure a new camera to stream video](Configuring-a-camera-on-the-Raspberry-Pi-server)
+* [Miscellaneous notes on Raspberry Pi](Raspberry-Pi-notes)
 
 # Additional resources
 * [IT resources and trouble-shooting advice from FIRST](https://wpilib.screenstepslive.com/s/currentCS/m/troubleshooting)
