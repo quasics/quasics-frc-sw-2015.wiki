@@ -2,7 +2,7 @@
 ## 08-February-2020 (Day 36)
 *Mechanical 
 *Programming
-   *(Kat) Finished Turbo Mode and SwitchFace :) 
+   * (Kat) Finished Turbo Mode and SwitchFace :) 
 * Awards
    * Chairman's Award
       * Essays Done
