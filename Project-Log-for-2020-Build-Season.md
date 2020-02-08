@@ -3,6 +3,7 @@
 * Mechanical 
    * Power Cell
       * Continued final design (actually finalized)
+         * Tested chaining rollers together
          * Drilled bearing holes
       * Discussed how to mount the intake on the robot
       
