@@ -1,4 +1,19 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 08-February-2020 (Day 36)
+*Mechanical 
+*Programming
+   *(Kat) Finished Turbo Mode and SwitchFace :) 
+* Awards
+   * Chairman's Award
+      * Essays Done
+      * No further progress on presentation preparation
+   * Woodie Flowers Award
+      * Done
+   * EI Award
+      * No further progress
+
+## 07-February-2020 (Day 35)
+**CANCELLED DUE TO WEATHER**
 
 ## 06-February-2020 (Day 34)
 
@@ -10,6 +25,16 @@
       * Drilled holes in the 2x1
 * Programming
    * (RJ) Started adding controls
+
+* Awards
+   * Chairman's Award
+      * Essays Done
+      * No further progress on presentation preparation
+   * Woodie Flowers Award
+      * Done
+   * EI Award
+      * No further progress
+
 ## 04-February-2020 (Day 32)
 * Mechanical
    * Power Cell
