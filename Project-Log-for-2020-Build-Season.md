@@ -9,6 +9,7 @@
       
 * Programming
    * (Kat) Finished Turbo Mode and SwitchFace :) 
+   * (Gavin) Implemented climber subsystem and commands (still needs button binding), started encoder stuff
 * Awards
    * Chairman's Award
       * Essays Done
