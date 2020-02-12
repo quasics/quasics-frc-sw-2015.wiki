@@ -1,4 +1,10 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 11-February-2020 (Day 39)
+     
+* Programming
+   * (Gavin) Encoder position values (Formula for encoder ticks to inches: (encoder output in ticks)/(42 ticks)/(10.71 revolutions)*(6Pi inches forward))
+
+
 ## 08-February-2020 (Day 36)
 * Mechanical 
    * Power Cell
