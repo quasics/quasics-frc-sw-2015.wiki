@@ -1,6 +1,12 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 11-February-2020 (Day 39)
-     
+* Mechanical 
+   * Power Cell
+      * Built the final design (not done)
+         * Assembled corner posts
+         * Finished drilling bearing holes
+      * Began creating the bridges for mounting the intake on the bot
+
 * Programming
    * (Gavin) Encoder position values (Formula for encoder ticks to inches: (encoder output in ticks)/(42 ticks)/(10.71 revolutions)*(6Pi inches forward))
    * (Kat) Started the DriveADistance Command for Auto
