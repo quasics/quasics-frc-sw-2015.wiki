@@ -10,6 +10,7 @@
 * Programming
    * (Gavin) Encoder position values (Formula for encoder ticks to inches: (encoder output in ticks)/(42 ticks)/(10.71 revolutions)*(6Pi inches forward))
    * (Kat) Started the DriveADistance Command for Auto
+   * (Raja) Tested the CommandPanel SubSystem! (did not work as intended).
 
 * Awards
    * Chairman's Award
