@@ -5,6 +5,12 @@
    * (Gavin) Encoder position values (Formula for encoder ticks to inches: (encoder output in ticks)/(42 ticks)/(10.71 revolutions)*(6Pi inches forward))
    * (Kat) Started the DriveADistance Command for Auto
 
+* Awards
+   * Chairman's Award
+      * Started to build handout/ start script for presentation portion of the Chairman's award
+   * EI Award
+      * No further progress
+
 ## 08-February-2020 (Day 36)
 * Mechanical 
    * Power Cell
