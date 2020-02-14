@@ -1,7 +1,8 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 13-February-2020 (Day 41)
 * Programming
-   * (Gavin) Current Xbox button mapping plan: [Screenshot](https://user-images.githubusercontent.com/34146624/74489758-494b0100-4e94-11ea-953b-46e8c4932a2e.jpg)
+   * (Gavin) Current Xbox button mapping plan: [Picture](https://user-images.githubusercontent.com/34146624/74489758-494b0100-4e94-11ea-953b-46e8c4932a2e.jpg)
+   * (Gavin) Encoder commands added for Kat and Scott
 
 
 ## 11-February-2020 (Day 39)
