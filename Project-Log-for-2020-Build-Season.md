@@ -4,7 +4,8 @@
    * (Gavin) Current Xbox button mapping plan: [Picture](https://user-images.githubusercontent.com/34146624/74489758-494b0100-4e94-11ea-953b-46e8c4932a2e.jpg)
    * (Gavin) Encoder commands added for Kat and Scott
    * (RJ)    Vanna has manual mode!
-
+* Outreach
+   * (Kat) Prepared script for upcoming girl scouts badge workshop
 
 ## 11-February-2020 (Day 39)
 * Mechanical 
