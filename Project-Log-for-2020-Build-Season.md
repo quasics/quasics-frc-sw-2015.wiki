@@ -1,5 +1,12 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
-## 13-February-2020 (Day 41)
+## 13-February-2020 (Day 41)]
+* Mechanical 
+   * Power Cell
+      * Built the final design (not done)
+         * Mounted bridges and posts on bot
+         * Double checked bearing holes
+      * Disassembled prototype
+
 * Programming
    * (Gavin) Current Xbox button mapping plan: [Picture](https://user-images.githubusercontent.com/34146624/74489758-494b0100-4e94-11ea-953b-46e8c4932a2e.jpg)
    * (Gavin) Encoder commands added for Kat and Scott
