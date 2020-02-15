@@ -6,6 +6,8 @@
          * Assembled and installed rollers
          * Chained rollers together
          * Mounted motor to run chained rollers
+* **Pro**gramming
+   * (RJ) Debugged Vanna
 
 ## 13-February-2020 (Day 41)]
 * Mechanical 
