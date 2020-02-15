@@ -1,4 +1,12 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 14-February-2020 (Day 42)]
+* Mechanical 
+   * Power Cell
+      * Built the final design
+         * Assembled and installed rollers
+         * Chained rollers together
+         * Mounted motor to run chained rollers
+
 ## 13-February-2020 (Day 41)]
 * Mechanical 
    * Power Cell
