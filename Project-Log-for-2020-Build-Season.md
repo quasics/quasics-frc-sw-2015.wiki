@@ -1,4 +1,15 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 15-February-2020 (Day 43)
+* Mechanical 
+   * Power Cell
+* Programing
+   * (RJ) Debugged Vanna
+   * (Kat) Re-tested Drive code
+* Awards
+   * Chairman's Award
+      * Started to brainstorm presentation/ researched a little bit
+
+
 ## 14-February-2020 (Day 42)
 * Mechanical 
    * Power Cell
@@ -8,6 +19,7 @@
          * Mounted motor to run chained rollers
 * **Pro**gramming
    * (RJ) Debugged Vanna
+   * (Kat) Re-tested Drive code
 
 ## 13-February-2020 (Day 41)
 * Mechanical 
