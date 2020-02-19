@@ -4,6 +4,7 @@
    * Power Cell
       * Installed churros to keep lengths of intake box consistent
       * Added a plywood floor at the bottom (temporary)
+      * Tested intake
 * Programing
    * Xbox button bindings have been changed to [this](https://user-images.githubusercontent.com/34146624/74787640-a9b7b500-527d-11ea-9d37-145334450243.jpg)
 
