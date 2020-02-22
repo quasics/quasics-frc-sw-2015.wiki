@@ -1,5 +1,9 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 21-February-2020 (Day 49)
+* Mechanical 
+   * Climber
+      * Attached first motor onto setup
+      * Change stages in second motor's gearbox
 * Programming
    * Wrote preliminary version of low scoring auto
    * Tested at the practice field
@@ -15,12 +19,18 @@
       * Installed churros to keep lengths of intake box consistent
       * Added a plywood floor at the bottom (temporary)
       * Tested intake
+   * Climber
+      * Received mounts and trunnions with machined-out holes
+      * Finished motor mounting setup and top hex holder
 * Programming
    * Xbox button bindings have been changed to [this](https://user-images.githubusercontent.com/34146624/74787640-a9b7b500-527d-11ea-9d37-145334450243.jpg)
 
 ## 15-February-2020 (Day 43)
 * Mechanical 
    * Power Cell
+   * Climber
+      * Received motor plate and trunnions 
+      * Added in holes for mounting motor plates and trunnions
 * Programing
    * (RJ) Debugged Vanna
    * (Kat) Re-tested Drive code
