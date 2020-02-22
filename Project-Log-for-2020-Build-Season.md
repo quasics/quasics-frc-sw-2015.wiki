@@ -3,6 +3,7 @@
 
 * Programming
    * (Kat) Wrote and tested distance command
+   * (RJ) Finished and Tested the whole suite of things related to the CommandPanel.
 
 
 ## 21-February-2020 (Day 49)
