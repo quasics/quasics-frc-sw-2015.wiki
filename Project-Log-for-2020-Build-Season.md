@@ -1,5 +1,5 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
-## 21-February-2020 (Day 49)
+## 22-February-2020 (Day 50)
 
 * Programming
    * (Kat) Wrote and tested distance command
