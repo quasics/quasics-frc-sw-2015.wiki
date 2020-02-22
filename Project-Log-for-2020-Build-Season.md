@@ -1,6 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 21-February-2020 (Day 49)
 
+* Programming
+   * (Kat) Wrote and tested distance command
+
+
+## 21-February-2020 (Day 49)
 Part of the team went to the practice field in order to get some additional "stick time", and to test how the upper-stage intake mechanism works (and do some debugging).  We subsequently identified some issues that need to be resolved.
 
 * Mechanical 
@@ -10,6 +15,8 @@ Part of the team went to the practice field in order to get some additional "sti
 * Programming
    * Wrote preliminary version of "low scoring" auto mode code, using a timed move (vs. "move for distance").
    * Tested at the practice field.
+* Awards
+   * Started getting together supplies for Chairman's presentation
 
 ## 20-February-2020 (Day 48)
 * Programming
