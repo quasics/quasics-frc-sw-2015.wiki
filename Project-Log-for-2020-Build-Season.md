@@ -1,17 +1,22 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 ## 21-February-2020 (Day 49)
+
+Part of the team went to the practice field in order to get some additional "stick time", and to test how the upper-stage intake mechanism works (and do some debugging).  We subsequently identified some issues that need to be resolved.
+
 * Mechanical 
    * Climber
       * Attached first motor onto setup
       * Change stages in second motor's gearbox
 * Programming
-   * Wrote preliminary version of low scoring auto
-   * Tested at the practice field
+   * Wrote preliminary version of "low scoring" auto mode code, using a timed move (vs. "move for distance").
+   * Tested at the practice field.
 
 ## 20-February-2020 (Day 48)
 * Programming
-   * Addressed to do comments
-   * Coded the Camera Stand
+   * Addressed some of the "to do" comments from Mr. Healy's quick-and-dirty code review.
+   * Coded the handling of the "Camera Stand" servo (to allow a camera to be swiveled from front-pointing to rearward).
+* Mechanical
+   * ??????
 
 ## 18-February-2020 (Day 46)
 * Mechanical 
