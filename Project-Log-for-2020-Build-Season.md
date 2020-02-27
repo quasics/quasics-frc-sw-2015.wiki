@@ -1,4 +1,11 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+
+## 27-February-2020 (Day 55)
+
+* Programming
+   * (Gavin) Tested climber code
+
+
 ## 22-February-2020 (Day 50)
 
 * Programming
