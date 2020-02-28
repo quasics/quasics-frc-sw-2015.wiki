@@ -4,7 +4,7 @@
 
 * Programming
    * (Gavin) Tested climber code
-
+   * (Kat) Adjusted distance command to also go in reverse
 
 ## 22-February-2020 (Day 50)
 
