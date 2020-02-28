@@ -4,6 +4,7 @@
 
 * Programming
    * (Kat) Adjusted distance command to also go in reverse
+   * (Scott) Changed default drivebase settings to brake and tested autonomous.
 
 ## 22-February-2020 (Day 50)
 
