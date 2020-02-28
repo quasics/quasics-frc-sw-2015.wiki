@@ -5,6 +5,12 @@
 * Programming
    * (Kat) Adjusted distance command to also go in reverse
    * (Scott) Changed default drivebase settings to brake and tested autonomous.
+* Mechanical 
+   * Climber
+      * Reassembled arm base 
+      * Changed Hex Shaft 
+      * Need to drill holes for mounting 
+      * Evaluated our design - Mix between 2 main types 
 
 ## 22-February-2020 (Day 50)
 
