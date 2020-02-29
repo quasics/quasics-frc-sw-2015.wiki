@@ -11,6 +11,10 @@
       * Changed Hex Shaft 
       * Need to drill holes for mounting 
       * Evaluated our design - Mix between 2 main types 
+   * Power Cell
+      * Assembled shoulders of floor intake
+         * Not legal, width-wise
+      * Tested the shoulders of the floor intake
 
 ## 22-February-2020 (Day 50)
 
