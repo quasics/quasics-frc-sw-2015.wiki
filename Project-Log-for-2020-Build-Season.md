@@ -1,5 +1,15 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
 
+## 29-February-2020 (Day 57)
+
+* Programming
+   * (Scott) Finished basic lighting support.
+
+## 28-February-2020 (Day 56)
+
+* Programming
+   * (Scott) Started basic lighting support.
+
 ## 27-February-2020 (Day 55)
 
 * Programming
