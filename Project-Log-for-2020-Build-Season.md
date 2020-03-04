@@ -1,5 +1,8 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
-
+## 3-March-2020 (Day 60)
+* Mechanical 
+   * Power Cell
+      * Reattached power cell storage 
 ## 29-February-2020 (Day 57)
 
 * Programming
