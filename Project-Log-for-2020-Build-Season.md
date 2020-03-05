@@ -3,6 +3,10 @@
 * Mechanical 
    * Power Cell
       * Reattached power cell storage 
+* Programming
+   * (Gavin) Added Victor 5 for the intake.
+* Awards
+   * (Chairman's) Completed draft of presentation script.
 ## 29-February-2020 (Day 57)
 
 * Programming
