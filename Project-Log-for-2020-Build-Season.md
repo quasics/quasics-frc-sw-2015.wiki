@@ -9,11 +9,18 @@
    * Power Cell
       * Cut down and partially reattached motors for intake
       * Reassembled Base for arm (cut and rivet)
+   * Climber
+      * Changed chain from #35 to #25
+      * Drilled new holes for bottom hex shaft
+      * Successfully tested climber motion
 
 ## 3-March-2020 (Day 60)
 * Mechanical 
    * Power Cell
       * Reattached power cell storage 
+   * Climber
+      * Placed motors and climber in bot
+      * Added in chain for motors
 * Programming
    * (Gavin) Added Victor 5 for the intake.
 * Awards
