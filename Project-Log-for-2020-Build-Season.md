@@ -5,6 +5,10 @@
    * (Scott) Filled out software Bill of Materials.
 * Awards
    * (Chairman's) Practiced presentation script.
+* Mechanical 
+   * Power Cell
+      * Cut down and partially reattached motors for intake
+      * Reassembled Base for arm (cut and rivet)
 
 ## 3-March-2020 (Day 60)
 * Mechanical 
