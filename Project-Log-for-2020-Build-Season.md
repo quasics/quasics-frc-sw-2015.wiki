@@ -1,4 +1,8 @@
 [Software sub-team task list](https://docs.google.com/spreadsheets/d/1kuyiTiUFo63K4hehAWQx27Q4w2reQe6ovAeT5m6u7v4/edit)
+## 6-March-2020 (Day 63)
+* Programming
+   * (RJ) Debugged the ControlPanel!
+
 ## 5-March-2020 (Day 62)
 * Programming
    * (Gavin) Tested climber code.
