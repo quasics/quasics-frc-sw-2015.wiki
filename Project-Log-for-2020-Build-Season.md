@@ -2,6 +2,11 @@
 ## 7-March-2020 (Day 64)
 * Programming
    * (Gavin) Inverted intake motor #3.
+* Mechanical 
+   * Power Cell
+      * Created a list of parts used in the manipulator
+      * Installed a hard stop for the floor intake arm
+      * Cut out a piece of lexan for the floor of the main intake
 
 ## 6-March-2020 (Day 63)
 * Programming
