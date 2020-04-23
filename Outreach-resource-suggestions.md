@@ -10,6 +10,8 @@
 ### Late teens/adults
 * [Amazon DeepRacer](https://aws.amazon.com/deepracer/)
 * [Grasshopper](https://grasshopper.codes/)
+* [Robot Odyssey online](https://www.robotodyssey.online/) - program and control robots in order to escape Robotropolis
+   * This has been described as "the hardest computer game of all time"
 
 ### Offline coding
 * [Lifehacker: How to Introduce Your Kid to Coding Without a Computer](https://offspring.lifehacker.com/how-to-introduce-your-kid-to-coding-without-a-computer-1833914886)
