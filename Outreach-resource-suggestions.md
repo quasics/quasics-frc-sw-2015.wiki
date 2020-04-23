@@ -14,5 +14,8 @@
 ### Offline coding
 * [Lifehacker: How to Introduce Your Kid to Coding Without a Computer](https://offspring.lifehacker.com/how-to-introduce-your-kid-to-coding-without-a-computer-1833914886)
 
+### Fundamentals of computer hardware
+* [NandGame](https://www.google.com/url?q=http://nandgame.com/) - build a computer one step at a time, starting with only a single basic component (a NAND gate)
+
 ### For Educators
 * [HS Computer Science Curriculum from Carnegie Mellon - Free, Online Coursework Helps Teach Programming Skills](https://www.cs.cmu.edu/news/carnegie-mellon-launches-high-school-computer-science-curriculum)
