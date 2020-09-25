@@ -22,7 +22,7 @@ Putting it more simply?  It's an inexpensive little computer on a circuit board 
 
 The design for the hardware is "open source", meaning that it's OK for other people to use in designing, building, and selling boards of their own.
 
-The basic Arduino boards are often pretty minimal in terms of what they can do, but there are a lot of accessory boards (called "Shields", because they usually cover to top of an Arduino board) that you can buy and plug directly into an Arduino to make it do other stuff: communicate with other computers via Ethernet/WiFi, control DC motors, etc.
+The basic Arduino boards are often pretty minimal in terms of what they can do, but there are a lot of accessory boards (called "Shields", because they usually cover the top of an Arduino board) that you can buy and plug directly into an Arduino to make it do other stuff: communicate with other computers via Ethernet/WiFi, control DC motors, etc.
 
 # How to get the hardware
 
