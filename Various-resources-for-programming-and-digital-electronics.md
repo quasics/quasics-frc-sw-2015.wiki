@@ -8,6 +8,7 @@
 * [Learning basic C++ programming](C---Programming)
 * [Arduino information](Arduino-information)
 * [Digital electronics](Digital-electronics-resources)
+* [PID control](PID-control)
 
 <hr />
 
