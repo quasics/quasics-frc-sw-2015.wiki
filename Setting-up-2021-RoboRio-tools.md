@@ -116,6 +116,9 @@ Optional phase (but required when building for Romi devices):
    * Preliminary resource for Mac: https://code.visualstudio.com/docs/cpp/config-clang-mac
    * Preliminary resource for Linux: https://code.visualstudio.com/docs/cpp/config-linux
 
+Not yet, but soon (this summer):
+* Password-based access to the repository will be shut down; we'll need to update this doc to include instructions on how to create "Personal Access Tokens" on GitHub, which are then used in place of a password with SVN tools.  (Passwords will still work on the web site/wiki.)
+
 <!--
 <hr />
 
