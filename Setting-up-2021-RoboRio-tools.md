@@ -109,6 +109,12 @@ Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
  * Click "Install new libraries (offline)," then check the box next to Phoenix or CTRE, whichever shows up
 
 
+Optional phase (but required when building for Romi devices):
+* Install a compiler for your native machine
+   * Preliminary resource for Windows: https://code.visualstudio.com/docs/cpp/config-msvc
+   * Preliminary resource for Mac: https://code.visualstudio.com/docs/cpp/config-clang-mac
+   * Preliminary resource for Linux: https://code.visualstudio.com/docs/cpp/config-linux
+
 <!--
 <hr />
 
