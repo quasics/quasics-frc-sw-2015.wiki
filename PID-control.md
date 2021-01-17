@@ -6,6 +6,7 @@ PID Control allows you to control a mechanism based on position, rather than vol
 to tell a robot to drive 5 metres instead of full power for 0.5 seconds allows for enhanced repeatability.
 
 Some useful documents for PID are:
+* [FRC Programming done right](https://frc-pdr.readthedocs.io/en/latest/control/pid_control.html)
 * [Wesley’s Blog](https://blog.wesleyac.com/posts/intro-to-control-part-one-pid)
 * [CSIM’s PID for Dummies](https://www.csimn.com/CSI_pages/PIDforDummies.html)
 * [Motion magic](https://github.com/CrossTheRoadElec/Phoenix-Documentation/blob/master/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
