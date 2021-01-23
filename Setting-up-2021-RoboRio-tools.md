@@ -49,7 +49,8 @@ Directions for "online installation" are provided at in the [C++ API](https://do
 * Unpack the .ZIP file
 * Open up a file browser, and look inside the folder the was extracted from the .ZIP file
 * Open up a second file browser, and look inside the "`wpilib/2021`" folder on your machine
-   * **TODO:** Provide detailed location info for this
+   * On Windows, this should likely be in "`c:\Users\Public\wpilib\2021`".
+   * On a Mac, this should be under "`<your home directory>/wpilib/2021`".
 * Copy the "`vendordeps/REVColorSensorV3.json`" file from the unpacked archive into the "`wpilib/2021/vendordeps/`" folder on your machine.
 * Copy the "`maven/com/revrobotics`" folder (and all of its contents) from the unpacked archive into the "`wpilib/2021/maven/com/`" folder on your machine.
 
