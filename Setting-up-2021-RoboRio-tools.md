@@ -38,7 +38,9 @@ In summary, you'll need to:
 
 ### Phase 2.1: Installing Rev Robotics libraries for Spark MAX
 
-Directions are provided at in the [C++ API](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#c-api) documentation on the Rev Robotics site.
+Directions for "online installation" are provided at in the [C++ API](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#c-api) documentation on the Rev Robotics site.
+
+**Note:** Follow the "online installation" instructions, as this is the simplest way to do things for this library.
 
 ### Phase 2.2: Installing Rev Robotics libraries for Color Sensor v3
 
