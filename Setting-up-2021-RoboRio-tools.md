@@ -28,7 +28,7 @@ In summary, you'll need to:
    4. When asked about VS Code during the installation, pick the option to "Download VS Code for Single Install".
    5. On the "Select the items you'd like to install" page:
       * Our team doesn't generally require the "Java JDK/JRE" option (but it doesn't hurt to include it).
-      * Unless there's multiple people in your household coding for FIRST, you can get away with the "Install for this user" option.
+      * Unless there's multiple accounts using the computer to code for FIRST (e.g., the "coach" and "developer" accounts on the team laptops), you can likely get away with the "Install for this user" option.
    6. After the install finishes:
       * On Windows/Mac, you can right-click on the disc in your file browser and eject it, and then delete the disc image you downloaded.
       * On Linux, you can delete both the archive you downloaded and the unpacked version.
