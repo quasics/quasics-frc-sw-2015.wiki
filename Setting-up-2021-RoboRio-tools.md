@@ -1,6 +1,6 @@
 There's a series of things that need to be done in order to be able to get, modify, build, and deploy the code for the team's robot:
    * Get an account set up on GitHub (this site).
-   * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot.
+   * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot, along with some libraries from hardware vendors to work with specific devices.
    * Install Subversion tools, which are used to access the team's source code repository.
    * Install the Visual Studio Code extensions to allow Subversion to be used within the GUI.
    * Check out an initial copy of the code for the project.
