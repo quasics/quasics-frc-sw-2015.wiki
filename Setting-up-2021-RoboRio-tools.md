@@ -7,6 +7,7 @@ There's a series of things that need to be done in order to be able to get, modi
    * Open up the project in Visual Studio Code.
    * Build the code for the robot (e.g., after making changes).
    * Deploy the code to the robot.
+   * (Optional) Install a "native" compiler, if you're working with a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) device.
 
 Some of these you should only need to do once (e.g., getting an account set up); others need to be done once per computer that you're going to use (e.g., installing various programs).
 
