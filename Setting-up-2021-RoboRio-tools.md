@@ -113,6 +113,25 @@ Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
 
 Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
 
+## Phase 9: Installing a "native" compiler
+
+This phase is only needed if you're going to work with one of the [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) devices, which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the Romi while the program is running.
+
+To do that, you'll need a "native" compiler to be installed for your computer (i.e., one that can compile C++ code for Windows/Mac/whatever, rather than the one that is used to compile code to run on the RoboRio).  For Windows, this would be [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) (which is **very** different from VS Code), while macOS requires [Xcode](https://apps.apple.com/us/app/xcode/id497799835), and Linux (Ubuntu) requires the `build-essential` package.
+
+For Windows:
+   * Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/install either the "Build Tools for Visual Studio" or "Visual Studio Community Edition".
+      * The functional difference between the two is that the "Build Tools" are *just* the compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the Romi devices or other FIRST code.  (The "Build Tools" are also a lot smaller than the "Visual Studio" download, which means that they'll tie up a lot less space on your machine, etc.)
+
+On a Mac:
+   1. Run the "Terminal" program (found in your "Applications" folder, under "Utilities")
+   2. At the prompt in the window it opens, run the command "`clang --version`" to check if the compiler is installed.
+   3. If it reports an error (e.g., can't find the "clang" program, etc.), then run the command "`xcode-select --install`" to run the installer for the Xcode compiler tools for MacOS.
+
+On Linux:
+   1. Open a Terminal window.
+   2. At the prompt, run "`gcc -v`" to check if the compiler is installed.
+   3. If the compiler isn't installed, first run "`sudo apt-get update`" to update your machine's list of available programs, and then run "`sudo apt-get install build-essential gdb`" to install the compiler/debugger you'll need.
 
 
 ***
@@ -124,18 +143,10 @@ Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
    * the C++ API for the Spark controllers (can be done via "online install" process)
    * the C++ API for the Rev Robotics Color Sensor V3 (can be done via "online install" process)
    * the CTRE Phoenix Framework for the Victor SPX controllers (documented in Phase 2.1, below)
-* If you already have Visual Studio Code installed, you may need to upgrade to the current version of Visual Studio Code in order for the install to work properly.  (If you're installing for Windows, this can be done from the WPI installer by selecting the checkbox for "Visual Studio Code" in the list of components; if you're installing for Mac or Linux, you'll need to do this separately, following the directions provided by FIRST.)
 
-
-Optional phase (but required when building for Romi devices):
-* To quote from the WPILib docs: "C++ robot simulation requires that a native compiler to be installed. For Windows, this would be [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) (not [just] VS Code), macOS requires [Xcode](https://apps.apple.com/us/app/xcode/id497799835), and Linux (Ubuntu) requires the `build-essential` package."
-* Install a compiler for your native machine
-   * Preliminary resource for Windows: https://code.visualstudio.com/docs/cpp/config-msvc
-   * Preliminary resource for Mac: https://code.visualstudio.com/docs/cpp/config-clang-mac
-   * Preliminary resource for Linux: https://code.visualstudio.com/docs/cpp/config-linux
 
 Not yet, but soon (this summer):
-* Password-based access to the repository will be shut down; we'll need to update this doc to include instructions on how to create "Personal Access Tokens" on GitHub, which are then used in place of a password with SVN tools.  (Passwords will still work on the web site/wiki.)
+* Password-based access to the repository will be shut down; we'll need to update this doc to include instructions on how to create "[Personal Access Tokens](https://github.com/settings/tokens)" on GitHub, which are then used in place of a password with SVN tools.  (Passwords will still work on the web site/wiki.)
 
 <!--
 <hr />
