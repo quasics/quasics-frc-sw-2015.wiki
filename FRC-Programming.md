@@ -2,7 +2,7 @@
 ## Current instructions
 
    * 2021 season:
-      * In-team instructions may be found [here](Setting-up-2021-RoboRio-tools).
+      * In-team instructions may be found [here](Setting-up-2021-Programming-tools).
       * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html).
 
 ## Other versions
