@@ -123,6 +123,7 @@ To do that, you'll need a "native" compiler to be installed for your computer (i
 For Windows:
    * Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/install either the "Build Tools for Visual Studio" or "Visual Studio Community Edition".
       * The functional difference between the two is that the "Build Tools" are *just* the compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the Romi devices or other FIRST code.  (The "Build Tools" are also a lot smaller than the "Visual Studio" download, which means that they'll tie up a lot less space on your machine, etc.)
+      * If you download the Build Tools, the launcher will show a screen with several options. Check the first one (C++) and click install in the bottom right.
 
 On a Mac:
    1. Run the "Terminal" program (found in your "Applications" folder, under "Utilities")
