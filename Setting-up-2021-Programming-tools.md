@@ -121,9 +121,11 @@ This phase is only needed if you're going to work with one of the [Romi](https:/
 To do that, you'll need a "native" compiler to be installed for your computer (i.e., one that can compile C++ code for Windows/Mac/whatever, rather than the one that is used to compile code to run on the RoboRio).  For Windows, this would be [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) (which is **very** different from VS Code), while macOS requires [Xcode](https://apps.apple.com/us/app/xcode/id497799835), and Linux (Ubuntu) requires the `build-essential` package.
 
 For Windows:
-   * Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/install either the "Build Tools for Visual Studio" or "Visual Studio Community Edition".
-      * The functional difference between the two is that the "Build Tools" are *just* the compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the Romi devices or other FIRST code.  (The "Build Tools" are also a lot smaller than the "Visual Studio" download, which means that they'll tie up a lot less space on your machine, etc.)
+   * Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/install "Visual Studio Community Edition".
+      * Note: It *should* be possible to just use the "Build Tools for Visual Studio", which is a much smaller download/install. The functional difference between the two is that the "Build Tools" are *just* a compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the Romi devices or other FIRST code.  However, it looks like a base install of the Build Tools doesn't quite work "out of the box" with the Romi set up in VSC.  (We're looking into this, to see if we can simplify things.)
+<!--
       * If you download the Build Tools, the launcher will show a screen with several options. Check the first one (C++) and click install in the bottom right.
+-->
 
 On a Mac:
    1. Run the "Terminal" program (found in your "Applications" folder, under "Utilities")
