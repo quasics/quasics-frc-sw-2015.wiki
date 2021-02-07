@@ -36,6 +36,7 @@ The following instructions are for other versions of the tools/IDE.  **DO NOT US
       * [Backing up a RasPi image](https://pimylifeup.com/backup-raspberry-pi/)
       * [Running GRIP on a Raspberry Pi 2](https://github.com/WPIRoboticsProjects/GRIP/wiki/Running-GRIP-on-a-Raspberry-Pi-2)
    * [Notes from previous Quasics work (mostly 2018+)](Image-processing-notes)<br />
+   * [Information about color spaces](https://programmingdesignsystems.com/color/color-models-and-color-spaces/index.html) - this is useful when working with "color isolation" in vision processing, when you're trying to spot things that are a specific color
 * [Pneumatics Manual](https://firstfrc.blob.core.windows.net/frc2017/pneumatics-manual.pdf)
 * [Sensor handling](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/c/88682), a subset of which includes:
    * [Limit switches](https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241867-switches-using-limit-switches-to-control-behavior)
