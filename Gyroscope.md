@@ -1,6 +1,6 @@
 A gyroscope, or “gyro,” is a sensor that is used to measure "an angular rate of turn" (i.e., how fast you're turning in one direction or another along a given axis).
 
-These are often available either for single-axis rotation (think of it as "left or right"), or for 3-axis rotation ("pitch, yaw, and roll").  They often don't track your actual direction, but only the *change* in direction over time; however, that often can be used to compute a heading relative to some known starting point.
+These are frequently available either for single-axis rotation (think of it as "left or right"), or for 3-axis rotation ("pitch, yaw, and roll").  They don't usually track your actual direction, but only the *change* in direction over time; however, that often can be used to compute a heading relative to some known starting point.
 
 For FRC's purposes, we normally care about rotation on a single axis (the "Z" axis, or "yaw"), which can be used to do things like "drive straight ahead", or "turn N degrees to the right", etc.
 
