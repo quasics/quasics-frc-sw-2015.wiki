@@ -4,7 +4,7 @@ There are a number of these available on the market, and they will generally hav
 
 One possible use for them is getting up close (or into contact) with an object during autonomous mode, though they could also be used as an assist to drivers during the tele-op period.
 
-The 2021 Kit of Parts included a [MB1043 MaxSonar Sensor](https://www.maxbotix.com/firstrobotics), from MaxBotix Inc.
+A [MB1043 MaxSonar Sensor](https://www.maxbotix.com/firstrobotics), from MaxBotix Inc, was provided in the Kit of Parts some years back, and continues to be provided to rookie teams.
 
 Resources:
 * [Discussion in FRC Control System docs](https://docs.wpilib.org/en/stable/docs/software/sensors/ultrasonics-software.html)
