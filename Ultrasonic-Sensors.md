@@ -8,4 +8,5 @@ A [MB1043 MaxSonar Sensor](https://www.maxbotix.com/firstrobotics), from MaxBoti
 
 Resources:
 * [Discussion in FRC Control System docs](https://docs.wpilib.org/en/stable/docs/software/sensors/ultrasonics-software.html)
+   * Note: the sample code at the beginning of this material assumes that you're using ping-response ultrasonics, which are wired to the Digital I/O pins on the Rio.  The MaxSonar sensor is an *analog* sensor, which needs to be wired/coded differently; the [MaxBotics support page](https://www.maxbotix.com/firstrobotics) includes both sample wiring diagrams and basic code.
 
