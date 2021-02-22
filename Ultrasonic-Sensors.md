@@ -6,7 +6,8 @@ One possible use for them is getting up close (or into contact) with an object d
 
 A [MB1043 MaxSonar Sensor](https://www.maxbotix.com/firstrobotics), from MaxBotix Inc, was provided in the Kit of Parts some years back, and continues to be provided to rookie teams.
 
-Resources:
+### Resources
+
 * [Discussion in FRC Control System docs](https://docs.wpilib.org/en/stable/docs/software/sensors/ultrasonics-software.html)
    * Note: the sample code at the beginning of this material assumes that you're using ping-response ultrasonics, which are wired to the Digital I/O pins on the Rio.  The MaxSonar sensor is an *analog* sensor, which needs to be wired/coded differently; the [MaxBotics support page](https://www.maxbotix.com/firstrobotics) includes both sample wiring diagrams and basic code.
 
