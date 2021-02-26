@@ -32,6 +32,7 @@ If it fits nowhere else...
 ## Motors
    The actual electrical motors driving robot motion
 
+* [[NEO Brushless Motors]]
 * [[CIM]]
 * [[Mini CIM]]
 * [[BAGMotor]]
