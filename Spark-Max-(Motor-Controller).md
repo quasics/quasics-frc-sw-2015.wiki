@@ -16,6 +16,6 @@ Other features include:
 
 ## Additional comments
 
-The SPARK MAX was first deployed by the team on our test bed platform as we prepped for the 2020 build season.  We used it with brushless motors (controlled via CAN), and found that we got **significantly** faster performance than in previous iterations (which used brushed motors).
+The SPARK MAX was first deployed by the team on our test bed platform as we prepped for the 2020 build season.  We paired each with a [[NEO Brushless Motor]] and used CAN for wiring, and found that we got **significantly** faster performance than in previous iterations (which used brushed motors).
 
 As of early 2020, we are planning to use them as the drive motors for this year's competition robot.
