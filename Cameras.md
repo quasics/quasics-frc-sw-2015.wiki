@@ -1,6 +1,6 @@
 # Microsoft LifeCam
 
-A good option for a driver's view camera.  Can also be used for basic image processing using the [image pipelines supported by the FRC libraries](https://wpilib.screenstepslive.com/s/4485/m/24194).
+A good option for a driver's view camera.  Can also be used for basic image processing using the [image pipelines supported by the FRC libraries](https://docs.wpilib.org/en/stable/docs/software/vision-processing/index.html).
 
 # CMU Pixy
 
