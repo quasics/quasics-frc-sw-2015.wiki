@@ -1,0 +1,16 @@
+As a part of writing code that uses the FRC "trajectory" support to define paths for a robot to follow (e.g., to move through a game field while avoiding fixed obstacles), we need to identify various robot-specific values for things like "voltage" (kS), "volt seconds per meter" ("kV"), "volt seconds squared per meter" ("kA"), etc., that are used to help profile its performance.
+
+This data can be obtained via the [FRC characterization tool](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-characterization/index.html).
+
+As these values **are** robot-specific, it's helpful to have a place to capture the results for future reference: hence, this page. :-)
+
+Here is the data for Scott Healy's Romi, obtained on 27Feb2021:
+
+![Scott's toy constants](https://user-images.githubusercontent.com/47063590/109398768-d086dd80-790c-11eb-9414-fd3d12fa033e.PNG)
+
+### Resources
+* [FRC characterization docs](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-characterization/index.html)
+* Sample support for Romi devices:
+   * [CD thread: Trajectory following with the Romi](https://www.chiefdelphi.com/t/trajectory-following-with-the-romi/390505)
+   * [Romi characterization template project](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-characterization)
+   * [Modified version of FRC trajectory example, rewritten to work with the Romi](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-trajectory-ramsete)
