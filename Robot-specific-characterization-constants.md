@@ -6,7 +6,7 @@ As these values **are** robot-specific, it's helpful to have a place to capture 
 
 Here is the data for Scott Healy's Romi, obtained on 27Feb2021:
 
-![Scott's toy constants](https://user-images.githubusercontent.com/47063590/109398768-d086dd80-790c-11eb-9414-fd3d12fa033e.PNG)
+![Scott's toy constants](https://user-images.githubusercontent.com/47063590/109741224-a0546e80-7b9a-11eb-88e1-7122a953de21.PNG)
 
 ### Resources
 * [FRC characterization docs](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-characterization/index.html)
