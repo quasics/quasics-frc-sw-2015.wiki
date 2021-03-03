@@ -4,7 +4,7 @@ This data can be obtained via the [FRC characterization tool](https://docs.wpili
 
 As these values **are** robot-specific, it's helpful to have a place to capture the results for future reference: hence, this page. :-)
 
-Here is the data for Scott Healy's Romi, obtained on 27Feb2021:
+Here is the data for Scott Healy's Romi, obtained on 02Mar2021:
 
 ![Scott's toy constants](https://user-images.githubusercontent.com/47063590/109741224-a0546e80-7b9a-11eb-88e1-7122a953de21.PNG)
 
@@ -13,4 +13,5 @@ Here is the data for Scott Healy's Romi, obtained on 27Feb2021:
 * Sample support for Romi devices:
    * [CD thread: Trajectory following with the Romi](https://www.chiefdelphi.com/t/trajectory-following-with-the-romi/390505)
    * [Romi characterization template project](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-characterization)
+      * **Important note:** Be sure to review the comments and diagram in the "ReadMe" for the project, particularly including the information about adjusting the presets and units in "Step 3".
    * [Modified version of FRC trajectory example, rewritten to work with the Romi](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-trajectory-ramsete)
