@@ -8,9 +8,9 @@ Here is the data for Scott Healy's Romi, obtained on 02Mar2021:
 
 ![Scott's toy constants](https://user-images.githubusercontent.com/47063590/109741224-a0546e80-7b9a-11eb-88e1-7122a953de21.PNG)
 
-Here is the data for Mr. Healy's Romi, obtained on 04Mar2021:
+Here is the data for Mr. Healy's Romi, obtained on 06Mar2021:
 
-![MattsToyConstants](https://user-images.githubusercontent.com/47063590/110044725-9d32bd00-7d17-11eb-954d-1b230f5ee645.png)
+![MattsToyConstants-06Mar2021](https://user-images.githubusercontent.com/47063590/110217059-11887000-7e80-11eb-84d4-5ac7322dabdc.PNG)
 
 Here is the data for Nike, obtained on 06Mar2021:
 
