@@ -12,6 +12,10 @@ Here is the data for Mr. Healy's Romi, obtained on 04Mar2021:
 
 ![MattsToyConstants](https://user-images.githubusercontent.com/47063590/110044725-9d32bd00-7d17-11eb-954d-1b230f5ee645.png)
 
+Here is the data for Nike, obtained on 06Mar2021:
+
+![Nike Constants](https://user-images.githubusercontent.com/47063590/110216023-ca4bb080-7e7a-11eb-80a7-eb54952f0aba.PNG)
+
 
 ### Resources
 * [FRC characterization docs](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-characterization/index.html)
