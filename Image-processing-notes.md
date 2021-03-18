@@ -28,7 +28,10 @@
 * ["What did you use?" thread on CD](https://www.chiefdelphi.com/forums/showthread.php?t=147984)
 * [Notes from GoS on creating a GRIP pipeline](https://github.com/GirlsOfSteelRobotics/GRIPonGalileo/wiki/Creating-the-GRIP-pipeline)
 
-## Required hardware
+## Additional resources
+* [Find distance from camera to object/marker using Python and OpenCV](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/)
+
+## (Possibly) Required hardware
 * [LED rings](https://www.superbrightleds.com/search/led-products/led+ring/)
    * You're generally going to want something really bright, and tuned to a color that's unlikely to show up on the field (so red&blue are bad, but green is pretty popular).  You'll also want a ring that will fit well around the camera/lens (60mm is pretty popular).
 
