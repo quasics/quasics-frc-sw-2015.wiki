@@ -3,7 +3,7 @@ Use this to find Pathing, and to use to have a reference if using this with visi
 
 Current path finding is being done, but in the Galactic Search section, the robot has to distinguish between two paths. Using vision would be the easiest, and most of the code seems to be done on the vision side. Using trig, or using how big the ball appears are the two options.
 
-Messing around with some ways to show certain data points, in Python, can be found under Vision.py in the Quasics2021Code 
+Messing around with some ways to show certain data points, in Python, can be found under [Vision.py](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Quasics2021Code/Vision.py) in the Quasics2021Code 
 
 _**Logic (how we perceive it):**_
 
