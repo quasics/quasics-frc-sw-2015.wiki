@@ -12,13 +12,17 @@ _Paths 1A and 1B would be the red alliance in this example, Path 2A and 2B would
 **Path A:**
 
 If you are standing in the middle of the starting zone, the center ball will either be the largest or the smallest. If the ball is the largest, then it would be Path 1A, if not, the path would be Path 1B.
+
 If the order from largest to smallest goes like this: center, right, left, then it would be Path 1A.
+
 If the order from largest to smallest goes like this: right, left, center, then it would be Path 2A.
 
 **Path B:**
 
 If you are standing in the middle of the starting zone, there is no true center ball, but there are sides. If the ball is the largest on the left, then it is Path 1B. If the path is largest on the right, then it is Path 2B.
+
 If the ball on the right is the second largest, then it would be Path 1B.
+
 If the ball on the left is the second largest, then it would be Path 2B.
  
 
