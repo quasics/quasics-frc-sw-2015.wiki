@@ -5,9 +5,18 @@ Current path finding is being done, but in the Galactic Search section, the robo
 
 Messing around with some ways to show certain data points, in Python, can be found under [Vision.py](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Quasics2021Code/Vision.py) in the Quasics2021Code 
 
-_**Logic (how we perceive it):**_
+                                                            Logic (how we perceive it):
 
-_Paths 1A and 1B would be the red alliance in this example, Path 2A and 2B would be the blue alliance in this example._
+            ****Paths 1A and 1B would be the red alliance in this example, Path 2A and 2B would be the blue alliance in this example.
+
+**To find which path to use**
+
+_Degree Range can be changed in the future, but for example purposes, it would be 0 - 10 degrees to  determine it to be the center._
+
+If a ball is seen in the center, or within a certain degrees from the center, 0 - 10 degrees from center, then we can determine that we are on Pathing Group A, and then have to determine if it is 1A or 2A. 
+
+If a ball is not seen in the center, or in the 0 - 10 degrees surrounding it, then it can be said that we are in Pathing Group B, and will either pick 1B or 2B.
+
 
 **Path A:**
 
@@ -24,6 +33,10 @@ If you are standing in the middle of the starting zone, there is no true center 
 If the ball on the right is the second largest, then it would be Path 1B.
 
 If the ball on the left is the second largest, then it would be Path 2B.
+
+
+
+
  
 
  ![](https://user-images.githubusercontent.com/73316806/111710648-777ddb80-8820-11eb-8967-f777a93c6dce.PNG)
