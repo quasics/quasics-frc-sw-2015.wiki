@@ -18,7 +18,7 @@ If a ball is not seen in the center, or in the 0 - 10 degrees surrounding it, th
 
 **Path A:**
 
-If you are standing in the middle of the starting zone, the center ball will either be the largest or the smallest. If the ball is the largest, then it would be Path 1A, if not, the path would be Path 1B.
+If you are standing in the middle of the starting zone, the center ball will either be the largest or the smallest. If the ball is the largest, then it would be Path 1A, if not, the path would be Path 2A.
 
 If the order from largest to smallest goes like this: center, right, left, then it would be Path 1A.
 
