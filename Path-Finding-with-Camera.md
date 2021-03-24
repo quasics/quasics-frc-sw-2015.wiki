@@ -28,7 +28,7 @@ If the robot sees at least two balls, then we are in Pathing Group B.
 
 If placing the robot next to the closest ball to pick up, we can use logic to determine the ball that we see. 
 
-For Pathing A, we can determine that if in the Red Alliance, you would start in the middle. if in the Blue Alliance, you can start in the bottom right corner of the start zone. 
+For example, if the robot was in Pathing Group A, the balls and the number of them would give reason to know that they are in Pathing Group A, since there are 3 balls visible in Pathing group A based on the closest point to the ball. In Group B, from the closest position, it would only show 2 visible balls on the field.
 
 
 ****
