@@ -9,7 +9,59 @@ _**Logic (how we perceive it):**_
 
 **To find which path to use**
 
-_1A and 1B would be red alliance, 2A and 2B would be blue alliance. Degree Range can be changed in the future, but for example purposes, it would be 0 - 10 degrees to  determine it to be the center._
+_1A and 1B would be red alliance, 2A and 2B would be blue alliance._
+
+
+****
+
+**DECIDING IF THE PATHING GROUP IS A OR B**
+
+Finding which pathing Group to use would be interesting. If the robot sees at least 3 balls, then they are in Pathing Group A.
+
+If the robot sees at least two balls, then we are in Pathing Group B.
+
+
+****
+
+
+**GENERAL REASON FOR HOW THESE CRITERIA WILL BE MET**
+
+If placing the robot next to the closest ball to pick up, we can use logic to determine the ball that we see. 
+
+For Pathing A, we can determine that if in the Red Alliance, you would start in the middle. if in the Blue Alliance, you can start in the bottom right corner of the start zone. 
+
+
+****
+
+
+**SPECIFIC PATH FINDING BASED ON ALLIANCE**
+
+
+_**If decided to be in Pathing Group A, then it will see at least 3 balls, with all of the objects on the path visible.**_
+
+
+If this ball pattern occurs in order of largest to smallest, then we will be on path 1A in Pathing Group A: center, right, left
+
+
+If this ball pattern occurs in order of largest to smallest, then we will be on path 2A in Pathing Group A: center, left, left.
+
+
+****
+
+
+_**If decided to be in Pathing Group B, then we will only be seeing at least 2 balls, with the third being hidden behind the largest.**_ 
+
+
+If this ball pattern occurs in order of largest to smallest, then we will be on path 1B in Pathing group B: center, right
+
+
+If this ball pattern occurs in order of largest to smallest, then we will be on path 2B in Pathing group B: center, left
+
+****
+
+** *****ALTERNATIVE: ONLY IF STARTING IN SAME PLACE DURING ALL RUNS***** **
+
+  Degree Range can be changed in the future, but for example purposes, it would be 0 - 10 degrees to  determine it to be the center._
 
 If a ball is seen in the center, or within a certain degrees from the center, 0 - 10 degrees from center, then we can determine that we are on Pathing Group A, and then have to determine if it is 1A or 2A. 
 
@@ -31,11 +83,6 @@ If you are standing in the middle of the starting zone, there is no true center 
 If the ball on the right is the second largest, then it would be Path 1B.
 
 If the ball on the left is the second largest, then it would be Path 2B.
-
-
-
-
- 
 
  ![](https://user-images.githubusercontent.com/73316806/111710648-777ddb80-8820-11eb-8967-f777a93c6dce.PNG)
 
