@@ -61,7 +61,7 @@ If this ball pattern occurs in order of largest to smallest, then we will be on 
 
 ** *****ALTERNATIVE: ONLY IF STARTING IN SAME PLACE DURING ALL RUNS***** **
 
-  Degree Range can be changed in the future, but for example purposes, it would be 0 - 10 degrees to  determine it to be the center._
+ *Degree Range can be changed in the future, but for example purposes, it would be 0 - 10 degrees to  determine it to be the center.*
 
 If a ball is seen in the center, or within a certain degrees from the center, 0 - 10 degrees from center, then we can determine that we are on Pathing Group A, and then have to determine if it is 1A or 2A. 
 
