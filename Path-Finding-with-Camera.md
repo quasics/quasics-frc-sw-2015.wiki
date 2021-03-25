@@ -16,9 +16,9 @@ _1A and 1B would be red alliance, 2A and 2B would be blue alliance._
 
 **DECIDING IF THE PATHING GROUP IS A OR B**
 
-Finding which pathing Group to use would be interesting. If the robot sees at least 3 balls, then they are in Pathing Group A.
+Finding which pathing Group to use would be interesting. If the robot sees 3 balls, then they are in Pathing Group A.
 
-If the robot sees at least two balls, then we are in Pathing Group B.
+If the robot sees two balls, then we are in Pathing Group B.
 
 
 ****
