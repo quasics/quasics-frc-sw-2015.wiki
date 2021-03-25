@@ -3,6 +3,8 @@ Use this to find Pathing, and to use to have a reference if using this with visi
 
 Current path finding is being done, but in the Galactic Search section, the robot has to distinguish between two paths. Using vision would be the easiest, and most of the code seems to be done on the vision side. Using trig, or using how big the ball appears are the two options.
 
+Pseudocode can be found underneath the image.
+
 Messing around with some ways to show certain data points, in Python, can be found under [Vision.py](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Quasics2021Code/Vision.py) in the Quasics2021Code 
 
 _**Logic (how we perceive it):**_
@@ -86,5 +88,93 @@ If the ball on the left is the second largest, then it would be Path 2B.
 
  ![](https://user-images.githubusercontent.com/73316806/111710648-777ddb80-8820-11eb-8967-f777a93c6dce.PNG)
 
+
+double Ball Number = n
+
+bool PathGroupA = true
+
+bool Path1A = true
+
+bool Path2A = true
+
+bool Path1B = true
+
+bool Path2B = true
+
+double dist1
+
+double dist2
+
+double dist3
+
+double centerx1
+
+double centerx2
+
+double centerx3
+
+If n = 3
+
+    PathGroupA = true
+
+If n = 2 
+
+     PathGroupA = false
+
+If PathGroupA = true
+     
+dist1 < dist2
+
+dist2 < dist3   
+
+centerx3 < -0.1
+
+      if centerx2 > 0.1
+
+      Path1A = true 
+
+      Path2A = false
+
+          else 
+  
+          Path1A = false
+ 
+          Path2A = true
+      
+    
+
+If PathGroupA = false
+
+dist3 = 0
+
+dist1 > dist 2
+
+centerx3 = 0
+
+      if centerx2 > 0.1
+
+            Path1B = true
+
+            Path2B = false
+
+        else 
+             
+            Path1B = false
+      
+            Path2B = true
+
+
+         
+
+
+
+
+
+
+ 
+
+
+
+   
 
 
