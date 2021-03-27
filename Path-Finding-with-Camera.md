@@ -89,36 +89,24 @@ If the ball on the left is the second largest, then it would be Path 2B.
  ![](https://user-images.githubusercontent.com/73316806/111710648-777ddb80-8820-11eb-8967-f777a93c6dce.PNG)
 
 
+```
 double Ball Number = n
-
 bool PathGroupA = true
-
 bool Path1A = true
-
 bool Path2A = true
-
 bool Path1B = true
-
 bool Path2B = true
-
 double dist1
-
 double dist2
-
 double dist3
-
 double centerx1
-
 double centerx2
-
 double centerx3
 
 If n = 3
-
     PathGroupA = true
 
 If n = 2 
-
      PathGroupA = false
 
 If PathGroupA = true
@@ -163,18 +151,4 @@ centerx3 = 0
       
             Path2B = true
 
-
-         
-
-
-
-
-
-
- 
-
-
-
-   
-
-
+```
