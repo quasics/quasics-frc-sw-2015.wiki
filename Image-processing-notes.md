@@ -27,6 +27,7 @@
 * [Tower Tracker 1.0](https://www.chiefdelphi.com/forums/showthread.php?t=142173&highlight=towertracker)
 * ["What did you use?" thread on CD](https://www.chiefdelphi.com/forums/showthread.php?t=147984)
 * [Notes from GoS on creating a GRIP pipeline](https://github.com/GirlsOfSteelRobotics/GRIPonGalileo/wiki/Creating-the-GRIP-pipeline)
+* [Vedu's Blog - FRC Vision](https://blog.vmallela.com/frcvision)
 
 ## Additional resources
 * [Find distance from camera to object/marker using Python and OpenCV](https://www.pyimagesearch.com/2015/01/19/find-distance-camera-objectmarker-using-python-opencv/)
