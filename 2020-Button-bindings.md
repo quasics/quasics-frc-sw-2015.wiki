@@ -1,8 +1,8 @@
 # Xbox controller (operator)
 * Left bumper ==> Run intake forward
 * Right bumper ==> Run intake backwards
-* Start ==> Increase shooting angle
-* Back ==> Decrease shooting angle
+* Start ==> Decrease shooting angle
+* Back ==> Increase shooting angle
 * A ==> Run shooting motor
 * B ==> Run conveyer and intake
 * X ==> Run conveyer (forwards)
