@@ -16,12 +16,3 @@ Here is the data for Nike, obtained on 06Mar2021:
 
 ![Nike Constants](https://user-images.githubusercontent.com/47063590/110216023-ca4bb080-7e7a-11eb-80a7-eb54952f0aba.PNG)
 
-
-### Resources
-* [FRC characterization docs](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-characterization/index.html)
-* Sample support for Romi devices:
-   * [CD thread: Trajectory following with the Romi](https://www.chiefdelphi.com/t/trajectory-following-with-the-romi/390505)
-   * [Romi characterization template project](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-characterization)
-      * **Important note:** Be sure to review the comments and diagram in the "ReadMe" for the project, particularly including the information about adjusting the presets and units in "Step 3".
-   * [Modified version of FRC trajectory example, rewritten to work with the Romi](https://github.com/bb-frc-workshops/romi-examples/tree/main/romi-trajectory-ramsete)
-* [Presentation on characterization](https://pietroglyph.github.io/trajectory-presentation/) (a video link is also available)
