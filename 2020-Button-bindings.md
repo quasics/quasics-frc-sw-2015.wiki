@@ -4,8 +4,8 @@
 * Start ==> Decrease shooting angle
 * Back ==> Increase shooting angle
 * A ==> Run shooting motor
-* B ==> Run conveyer and intake
-* X ==> Run conveyer (forwards)
+* B ==> Run conveyor and intake
+* X ==> Run conveyor (forwards)
 * Y ==> Run intake and shooting motor.
 * Unbounded: Left & right trigger, Both joy sticks, All 4 D-Pad buttons
 
