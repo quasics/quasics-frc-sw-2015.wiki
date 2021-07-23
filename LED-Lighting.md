@@ -23,9 +23,10 @@ But with this sophistication comes greater complexity of control: you're pretty 
 
 * Strip lighting
    * Adafruit NeoPixels (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/products/1376))
+      * These are more generically available as "WS2811/2812" LED strips (available from Amazon, etc.).
       * This was an option that we began using with our 2017 FRC robot ("Nike"), and have continued using through 2019.
-      * In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an Arduino-powered circuit when writing the code to generate different patterns.
-      * These lights use a single wire for control, and require very precise timing, which means using a microcontroller like an Arduino.  They cannot be reliably driven by a Raspberry Pi, etc.
+      * In addition to flexible LED strips (both RGB and RGBW, and in varying densities), NeoPixels are also available as rings, 8-pixel boards, or even individual elements, which can be a lot easier to use in an breadboard circuit when writing the code to generate different patterns.
+      * These lights use a single wire for control, and require very precise timing, which _used_ to mean that you had to use a microcontroller like an Arduino.  However, AdaFruit later created [a library](https://learn.adafruit.com/neopixels-on-raspberry-pi) that will let you control them with a Raspberry Pi, and they can also be controlled directly by the RoboRio (see [WPILib docs](https://docs.wpilib.org/en/stable/docs/software/actuators/addressable-leds.html) for software details, and some discussion of wiring on [this CD thread](https://www.chiefdelphi.com/t/2020-led-wiring/372931/)).
    * Adafruit DotStar (e.g., [this RGB strip with 30 lights/meter](https://www.adafruit.com/product/2237?length=1))
       * In addition to flexible LED strips (RGB or pure white, and in varying densities), NeoPixels are also available as matrixes and individual elements.
       * These lights use 2 lines for control (command and clock), and thus have lower timing requirements.  They can be driven by an Arduino, Raspberry Pi, or other controllers (possibly including the Rio, though I wouldn't recommend it).
