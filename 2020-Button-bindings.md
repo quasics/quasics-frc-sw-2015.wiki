@@ -1,15 +1,19 @@
 # Xbox controller (operator)
-* Left bumper ==> Run intake forward
-* Right bumper ==> Run intake backwards
-* Start ==> Decrease shooting angle
-* Back ==> Increase shooting angle
-* A ==> Run shooting motor
-* B ==> Run conveyor and intake
-* X ==> Run conveyor (forwards)
-* Y ==> Run intake and shooting motor.
-* Unbounded: Left & right trigger, Both joy sticks, All 4 D-Pad buttons
+* Left bumper ==> Max shooting angle
+* Right bumper ==> Min. shooting angle
+* B ==> Conveyor forward
+* A ==> Conveyor backwards
+* Left trigger ==> Shooter on (high speed)
+* Right trigger ==> Shooter on (low speed)
+* Unbounded: X,Y, D-pad, Start & Back
 
-# Logitech controller (Movement)
+# Logitech controller (Movement/intake)
+* Start ==> Open intake
+* Stop ==> Close intake
+* Left bumper ==> Intake on
+* Right bumper ==> Intake reverse
 * Left joystick ==> run left encoders (wheels)
 * Right joystick ==> run right encoders (wheels)
 * Note: The robot uses tank drive. So to move forward, move both joysticks forward about the same amount.
+* Right trigger ==> turbo mode
+* Left trigger ==> turtle mode
