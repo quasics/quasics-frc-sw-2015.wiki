@@ -25,5 +25,6 @@
 * If a vision file exists please select it
 11. To create a back up image on your laptop retrieve the SD card, put it into the adapter, plug it back into the computer.
 12. Open Windows Disk 32 Imager, if the computer doesn't have the application follow this link: https://sourceforge.net/projects/win32diskimager/ and download it.
+![](https://a.fsdn.com/con/app/proj/win32diskimager/screenshots/Win32DiskImager-1.0.png/max/max/1)
 13. Create a place for the imaging file to be placed and then read the SD card. Once the SD card is read, there is now an image backup on the computer and to re image other SD cards repeat steps 5 - 8. The settings do not need to be changed due to the imaging already possesses all the proper settings.
 14. Please do not re-image the SD card already in the Raspberry Pi, in case something goes wrong you want a card that is fully functionable.
