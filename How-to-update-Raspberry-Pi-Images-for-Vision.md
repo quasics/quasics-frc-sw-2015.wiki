@@ -18,7 +18,7 @@
 8. Once SD card is flashed you have updated it, but its setting have been reset to default. It is recommended that you plug the SD card back into the Raspberry Pi in order to change its setting to its correct ones.
 9. If you are going to adjust Raspberry Pi settings connect to it through the Robot(same way as you would connect to any wifi network) then open a browser and type http://wpilibpi.local/ into the browser search bar.
 10. It is recommended to stay in the Read Only Tab for as much as possible. When switching one of the settings first switch into the Write tab and change the following:
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdocs.wpilib.org%2Fen%2Fstable%2Fdocs%2Fsoftware%2Fvision-processing%2Fwpilibpi%2Fthe-raspberry-pi-frc-console.html&psig=AOvVaw0tLMVMzhWKi_cYQEF-xlQf&ust=1631919658216000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNC7y87MhPMCFQAAAAAdAAAAABAE)
+![](https://docs.wpilib.org/en/stable/_images/system-status.png)
 * Change the team number to your current team number
 * Change the Camera Resolution to the according resolution and frames(check with coaches)
 * If a vision file exists please select it
