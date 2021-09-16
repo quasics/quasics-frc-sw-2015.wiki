@@ -14,6 +14,7 @@
 4. Next go to https://sourceforge.net/projects/etcher.mirror/ click the green download button(see image)
 5. When it is done downloading open the file.
 6. A grey tab will open and you need to click the button flash from file
+![](https://1.bp.blogspot.com/-hExXy37TD0o/XLl7xgg5IdI/AAAAAAAAHUI/2P4ft2AiXtYWabtXotIdPp4L9hfhRKM4ACLcBGAs/s1600/etcher.png)
 7. Select the file that you have downloaded earlier and then select the SD card in the menu that appears.
 8. Once SD card is flashed you have updated it, but its setting have been reset to default. It is recommended that you plug the SD card back into the Raspberry Pi in order to change its setting to its correct ones.
 9. If you are going to adjust Raspberry Pi settings connect to it through the Robot(same way as you would connect to any wifi network) then open a browser and type http://wpilibpi.local/ into the browser search bar.
