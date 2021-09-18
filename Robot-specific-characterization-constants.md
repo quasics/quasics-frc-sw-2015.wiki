@@ -12,6 +12,9 @@ Here is the data for Mr. Healy's Romi, obtained on 06Mar2021:
 
 ![MattsToyConstants-06Mar2021](https://user-images.githubusercontent.com/47063590/110217059-11887000-7e80-11eb-84d4-5ac7322dabdc.PNG)
 
+Here is the data for Nike captured on 18Sep2021:
+![Nike Characterization Results - Sep2021](https://user-images.githubusercontent.com/47063590/133906078-21e1b3a7-d683-46d0-bdaa-0314e2e7fddc.PNG)
+
 Here is the data for Nike, obtained on 06Mar2021:
 
 ![Nike Constants](https://user-images.githubusercontent.com/47063590/110216023-ca4bb080-7e7a-11eb-80a7-eb54952f0aba.PNG)
