@@ -6,6 +6,9 @@
 * Network connection
 * Raspberry Pi
 
+# Notes
+* The instructions outlined under "Process" (below) assume that you're using a Microsoft Windows computer.  The same work can be done on a Mac/Linux/ChromeOS box, but some pieces (e.g., the software used to burn the image to an SD card, or to clone it for backup after configuration) will be different.  (See [the Raspberry Pi website](https://www.raspberrypi.org/documentation/computers/getting-started.html) for some additional information.)
+
 # Process
 1. Get SD card with adapter and plug into computer, the opening on the computer should look something like this 
 ![](https://www.wikihow.com/images/5/5c/Mount-an-SD-Card-Step-16-Version-3.jpg)
