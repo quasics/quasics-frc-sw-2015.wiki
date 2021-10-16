@@ -22,12 +22,12 @@
 ![Screenshot 2021-10-14 193933](https://user-images.githubusercontent.com/47063590/137599630-6ab2bd31-92f0-4202-885c-5d7f6b39fc83.png)
 
 3. Once selected, type "Build" into the search bar that appears.
-
 ![Screenshot 2021-10-14 194000](https://user-images.githubusercontent.com/47063590/137599639-d4241f0e-febf-4950-a650-b1c493fe57bb.png)
 
 4. Click the option named "WPILib: Build Robot Code"
 5. The code will then begin to build and test if the code builds or fails.
 6. Once the build appears as "Build Successful" move onto deploying the code.
+![Screenshot 2021-10-14 194100](https://user-images.githubusercontent.com/47063590/137599778-64cb957b-be4a-4e74-a3c2-0c01f187b9df.png)
 
 # Connecting to the robot
 1. Please ensure the robot is turned on and the radios are enabled.
@@ -44,7 +44,15 @@
 
 # Deploying Code
 1. Double-click on the VS Code icon on the desktop. Please make sure it is correct for the respective year of FRC.
+
+![Capture](https://user-images.githubusercontent.com/47063590/137599603-9800f87c-2234-41b8-8926-f3796593fd04.PNG)
+
 2. Navigate to the top right side of the screen and select the "W" icon outlined in red. If no "W" is present, do ctrl + shift + p.
+
+![Screenshot 2021-10-14 193933](https://user-images.githubusercontent.com/47063590/137599630-6ab2bd31-92f0-4202-885c-5d7f6b39fc83.png)
+
 3. Once selected, type "Deploy" into the search bar that appears.
+![Screenshot 2021-10-14 194020](https://user-images.githubusercontent.com/47063590/137599748-7c150810-c195-4978-8f6e-98bb3710890c.png)
 4. Click the option named "WPILib: Deploy Robot Code"
 5. The program will begin to build the code, and will proceed to deploy the code if build is successful.
+![Screenshot 2021-10-14 194100](https://user-images.githubusercontent.com/47063590/137599778-64cb957b-be4a-4e74-a3c2-0c01f187b9df.png)
