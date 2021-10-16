@@ -35,7 +35,7 @@
 
 ![Screenshot 2021-10-14 194205](https://user-images.githubusercontent.com/47063590/137599654-15b14d87-dbb0-4d4b-b2b2-bdaca7b8bf0b.png)
 
-3. A network named "2656" usually followed by a letter should appear after the robot has been enabled for a few minutes.
+3. A network named "2656" usually followed by a letter should appear after the robot has been enabled for a few minutes. If you are not seeing  network, please ensure that the robot is turned on and the radios are enabled.
 4. Click on the "2656" network, and select "Connect"
 5. Once connected, the WiFi settings will state there is no internet. This is correct.
 
@@ -43,16 +43,17 @@
 
 
 # Deploying Code
-1. Double-click on the VS Code icon on the desktop. Please make sure it is correct for the respective year of FRC.
+1. Please ensure the robot is turned on and the radios are enabled.
+2. Double-click on the VS Code icon on the desktop. Please make sure it is correct for the respective year of FRC.
 
 ![Capture](https://user-images.githubusercontent.com/47063590/137599603-9800f87c-2234-41b8-8926-f3796593fd04.PNG)
 
-2. Navigate to the top right side of the screen and select the "W" icon outlined in red. If no "W" is present, do ctrl + shift + p.
+3. Navigate to the top right side of the screen and select the "W" icon outlined in red. If no "W" is present, do ctrl + shift + p.
 
 ![Screenshot 2021-10-14 193933](https://user-images.githubusercontent.com/47063590/137599630-6ab2bd31-92f0-4202-885c-5d7f6b39fc83.png)
 
-3. Once selected, type "Deploy" into the search bar that appears.
+4. Once selected, type "Deploy" into the search bar that appears.
 ![Screenshot 2021-10-14 194020](https://user-images.githubusercontent.com/47063590/137599748-7c150810-c195-4978-8f6e-98bb3710890c.png)
-4. Click the option named "WPILib: Deploy Robot Code"
-5. The program will begin to build the code, and will proceed to deploy the code if build is successful.
+5. Click the option named "WPILib: Deploy Robot Code"
+6. The program will begin to build the code, and will proceed to deploy the code if build is successful.
 ![Screenshot 2021-10-14 194100](https://user-images.githubusercontent.com/47063590/137599778-64cb957b-be4a-4e74-a3c2-0c01f187b9df.png)
