@@ -2,11 +2,15 @@
 1. Log into the Developer account.
 ![Capture1](https://user-images.githubusercontent.com/47063590/137411412-e2c9a598-df03-4102-8242-0843ba232bb9.PNG)
 2. On the desktop, there is a folder named "quasics-frc-sw-2015.git"
+
 ![Screenshot 2021-10-14 193640](https://user-images.githubusercontent.com/47063590/137411445-61fb7923-246f-4ec2-aa9b-762e272f1022.png)
 
 3. Right Click on the folder, and select "SVN Update"
 ![Screenshot 2021-10-14 193616](https://user-images.githubusercontent.com/47063590/137411441-bbe4d9d2-236d-4169-8de8-4446d822a148.png)
+
 4. A window should open and automatically begin updating the code. Once finished, press "OK"
+
+![Screenshot 2021-10-14 193728](https://user-images.githubusercontent.com/47063590/137411458-9b1e2bd2-e288-480b-9a73-48a731272402.png)
 
 # Building Code
 1. Double-click on the VS Code icon on the desktop. Please make sure it is correct for the respective year of FRC.
