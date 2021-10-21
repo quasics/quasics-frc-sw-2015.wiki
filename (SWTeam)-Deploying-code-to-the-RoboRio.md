@@ -8,17 +8,23 @@
 
 ## Building and deploying to the robot
 1. Boot the laptop and log on using the "Developer" account.
+
 2. Launch Visual Studio Code.
    * If needed, switch to the folder containing the project/code to be downloaded to the bot.
+   * **TODO: Add instructions on how to make this switch.  The process isn't fully obvious for users.**
+
 3. (Optional) Update the local copy of the project source code.
    1. Connect to a WiFi network with Internet access (e.g., "GSD-Unsecure" in the workshop).
    2. **TODO: Add remaining steps.**
+   * **TODO: Add information on _why_ you might need/want to do this (or why you might not).**
+
 4. Build the code to make sure that everything compiles correctly.
    1. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
    2. Pick the "WPILib: Build Robot Code" command to compile the robot code.
       * **TODO: Add screenshot.**
    3. Be patient while the code builds.
    4. When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.  If you don't, the build wasn't successful, and you won't be able to update the code on the Rio.
+
 5. Power up the robot and wait for the radio to be ready.
    * **TODO: Write up what to look for that indicates that everything is ready.**
 6. Switch the laptop's WiFi connection to the network from the robot's radio (e.g., "2656_C").
