@@ -10,7 +10,7 @@ Among other things, this will need to be done after competing at an event (since
 7) Fill in team number and robot name (e.g., "D").
 8) Click "Configure" button.
 9) Check reported results: they should end with something like "Bridge for Team 2656 successfully programmed".
-   * If the results include an error message to the effect that the radio (firmware) is too old, follow the steps for "Updating the radio firmware" (below).
+   * If the results include an error message to the effect that the radio (firmware) is too old, follow the steps for "Updating the radio firmware" (below). For other Errors please refer to the section after "Updating the radio firmware".
 10) Dismiss "Configuration progress" window.
 11) Repeat from step 7 as needed for other radios (swapping their hardware in as needed, of course).
 12) Close FRC Radio Configuration tool.
@@ -33,3 +33,6 @@ Among other things, this will need to be done after competing at an event (since
 12) Repeat from step 7 as needed for other radios (swapping their hardware in as needed, of course).
 13) Close FRC Radio Configuration tool.
 14) In "Network Connections" window, right-click on the "Wi-Fi" option and select "Enable" from the menu.
+
+## Other Errors Encountered when reprogramming the radio
+1) "Bridge configuration failed: Failed to change IP Address....." if you encounter this error you will need to install the Java JDK and JRE from WPILIB. To do this please refer to this link [Link](https://docs.wpilib.org/en/latest/docs/yearly-overview/known-issues.html#failed-to-change-ip-address-in-radio-configuration)
