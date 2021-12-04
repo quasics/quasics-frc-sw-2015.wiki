@@ -121,8 +121,12 @@ This phase is only needed if you're going to work with one of the [Romi](https:/
 To do that, you'll need a "native" compiler to be installed for your computer (i.e., one that can compile C++ code for Windows/Mac/whatever, rather than the one that is used to compile code to run on the RoboRio).  For Windows, this would be [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) (which is **very** different from VS Code), while macOS requires [Xcode](https://apps.apple.com/us/app/xcode/id497799835), and Linux (Ubuntu) requires the `build-essential` package.
 
 For Windows:
-   * Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/install "Visual Studio Community Edition".
+   1. Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/run the installer for "Visual Studio Community Edition".
       * Note: It *should* be possible to just use the "Build Tools for Visual Studio", which is a much smaller download/install. The functional difference between the two is that the "Build Tools" are *just* a compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the Romi devices or other FIRST code.  However, it looks like a base install of the Build Tools doesn't quite work "out of the box" with the Romi set up in VSC.  (We're looking into this, to see if we can simplify things.)
+   2. Once the installer brings up a list of different "Workloads" and other options to be installed, select the "Desktop development with C++" option, and then press the "Install" button on the lower-right corner of the screen.
+   3. The installation of the C++ tools will begin.
+      * You may want to uncheck the option to "Start after installation", since you won't be using the full-blown Visual Studio environment to work with the Romi; instead, the FRC stuff for Visual Studio **Code** will automatically use the compiler, etc., in the background on your behalf.
+   4. Once the installation process has completed, you may close the installer program window.
 <!--
       * If you download the Build Tools, the launcher will show a screen with several options. Check the first one (C++) and click install in the bottom right.
 -->
