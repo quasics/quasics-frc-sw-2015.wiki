@@ -27,10 +27,8 @@ In summary, you'll need to:
    1. Download the WPILib installer release for your operating system ([here](https://github.com/wpilibsuite/allwpilib/releases)).
    2. On Windows or Mac machines, mount the disc image (.img or .dmg file, respectively) by double-clicking on it; on Linux machines, unpack the archive (.tar.gz) by double-clicking on it.
    3. Run the installer (`WPILibInstaller`).
-   4. When asked about VS Code during the installation, pick the option to "Download VS Code for Single Install".
-   5. On the "Select the items you'd like to install" page:
-      * Our team doesn't generally require the "Java JDK/JRE" option, but it is helpful in working with the Romi, using official examples, etc.
-      * Unless there's multiple accounts using the computer to code for FIRST (e.g., the "coach" and "developer" accounts on some of the team laptops), you can likely get away with the "Install for this user" option.
+   4. When asked what install mode you would like, select "Everything", and click on the "Install for this user" button.
+   5. When asked about VS Code during the installation, pick the option to "Download for this computer only", and then click "Next".
    6. After the install finishes:
       * On Windows/Mac, you can right-click on the disc in your file browser and eject it, and then delete the disc image you downloaded.
       * On Linux, you can delete both the archive you downloaded and the unpacked version of its contents.
