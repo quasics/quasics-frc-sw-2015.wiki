@@ -1,13 +1,16 @@
 # Setting up tools and getting the code
 ## Current instructions
 
-   * 2021 season:
-      * In-team instructions may be found [here](Setting-up-2021-Programming-tools).
+   * 2022 season:
+      * In-team instructions may be found [here](Setting-up-2022-Programming-tools).
       * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html).
 
 ## Other versions
 The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2021 CODING** unless you really know what you're doing (and even then, talk to Matt first).
 
+   * 2021 season:
+      * In-team instructions may be found [here](Setting-up-2021-Programming-tools).
+      * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html).
    * 2020 season:
       * In-team instructions may be found [here](Setting-up-2020-RoboRio-tools).
       * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/offline-installation-preparations.html).
