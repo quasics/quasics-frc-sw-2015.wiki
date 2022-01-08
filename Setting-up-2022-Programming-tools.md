@@ -38,44 +38,38 @@ In summary, you'll need to:
 **Important notes to supplement the directions from FIRST:**
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions for "[Installing the FRC Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)".**
 
-
----
-
-### This page is under construction: what's below is from 2021
-
 ### Phase 2.1: Installing Rev Robotics libraries for Spark MAX
 
 Directions for "online installation" are provided at in the [C++ API](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#c-api) documentation on the Rev Robotics site.
 
 **Note:** Follow the "online installation" instructions, as this is the simplest way to do things for this library.
 
-### Phase 2.2: Installing Rev Robotics libraries for Color Sensor v3
-
-* Go to https://github.com/REVrobotics/Color-Sensor-v3/releases
-* Download the .ZIP file containing the latest release.
-* Unpack the .ZIP file
-* Open up a file browser, and look inside the folder the was extracted from the .ZIP file
-* Open up a second file browser, and look inside the "`wpilib/2021`" folder on your machine
-   * On Windows, this should likely be in "`c:\Users\Public\wpilib\2021`".
-   * On a Mac, this should be under "`<your home directory>/wpilib/2021`".
-* Copy the "`vendordeps/REVColorSensorV3.json`" file from the unpacked archive into the "`wpilib/2021/vendordeps/`" folder on your machine.
-* Copy the "`maven/com/revrobotics`" folder (and all of its contents) from the unpacked archive into the "`wpilib/2021/maven/com/`" folder on your machine.
-
-### Phase 2.3: Installing CTRE Phoenix Framework (for Victor SPX)
-* Go to CTRE's resource page [here](https://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources).
-* Click on the link for "Phoenix Framework Releases".
-* Download the latest version of the "CTRE Phoenix Framework Installer" for your machine.
+### Phase 2.2: Installing CTRE Phoenix Framework (for Victor SPX)
+* Go to CTRE's "Software and Downloads" page [here](https://store.ctr-electronics.com/software/).
+* Under the "Phoenix Framework Software" section of the page, download the latest version of the "Phoenix Framework Installer" for your machine.
    * For Windows, this may be a ".exe" file, which will automatically install the various components.
       * Run the installer
       * When asked to select the components to install, make sure that the "roboRio-FRC | C++/Java" option is selected.  (None of the other optional components should be needed.)
    * On Mac/Linux, this will be a ".zip" archive.
       1. Extract the files from the archive (typically by double-clicking on it).
       2. Open a file browser (if needed), and navigate into the folder that was extracted from the archive.
-      3. Open a second file browser and navigate to the "`wpilib/2021`" tool folder (typically in your home directory).
-      4. Copy the files from the "`<extractedFolder>/vendordeps/`" folder from the archive into the "`wpilib/2021/vendordeps/`" folder.
-      5. Copy the entire "`<extractedFolder>/maven/com/ctre`" folder (and its contents) from the archive into the "`wpilib/2021/maven/com/`" folder.
-      6. Copy the all of the folders/files in the "`<extractedFolder>/Robotbuilder/`" folder from the archive into the "`wpilib/2021/Robotbuilder/extensions/`" folder.
-         * Note: the "`extensions`" sub-folder may not exist initially within "`wpilib/2021/Robotbuilder/`".  If this is the case, then create a new folder with that name (e.g., via "File | New folder", etc.), and then copy the folders/files over.
+      3. Open a second file browser and navigate to the "`wpilib/2022`" tool folder (typically in your home directory).
+      4. Copy the files from the "`<extractedFolder>/vendordeps/`" folder from the archive into the "`wpilib/2022/vendordeps/`" folder.
+      5. Copy the entire "`<extractedFolder>/maven/com/ctre`" folder (and its contents) from the archive into the "`wpilib/2022/maven/com/`" folder.
+      6. Copy the all of the folders/files in the "`<extractedFolder>/Robotbuilder/`" folder from the archive into the "`wpilib/2022/Robotbuilder/extensions/`" folder.
+         * Note: the "`extensions`" sub-folder may not exist initially within "`wpilib/2022/Robotbuilder/`".  If this is the case, then create a new folder with that name (e.g., via "File | New folder", etc.), and then copy the folders/files over.
+
+### Phase 2.3: Installing Rev Robotics libraries for Color Sensor v3
+
+* Go to https://github.com/REVrobotics/Color-Sensor-v3/releases
+* Download the .ZIP file containing the latest release.
+* Unpack the .ZIP file
+* Open up a file browser, and look inside the folder the was extracted from the .ZIP file
+* Open up a second file browser, and look inside the "`wpilib/2022`" folder on your machine
+   * On Windows, this should likely be in "`c:\Users\Public\wpilib\2022`".
+   * On a Mac, this should be under "`<your home directory>/wpilib/2022`".
+* Copy the "`vendordeps/REVColorSensorV3.json`" file from the unpacked archive into the "`wpilib/2022/vendordeps/`" folder on your machine.
+* Copy the "`maven/com/revrobotics`" folder (and all of its contents) from the unpacked archive into the "`wpilib/2022/maven/com/`" folder on your machine.
 
 ## Phase 3: Installing Subversion tools to access the GitHub repository
 
@@ -148,9 +142,15 @@ On Linux:
    3. If the compiler isn't installed, first run "`sudo apt-get update`" to update your machine's list of available programs, and then run "`sudo apt-get install build-essential gdb`" to install the compiler/debugger you'll need.
 
 
+
+---
+
+### This page is under construction: what's below is from 2021
+
+
 ***
 
-# The following content still needs to be updated for 2021.  Proceed with extreme caution....
+# The following content still needs to be updated for 2022.  Proceed with extreme caution....
 
 **Important notes to supplement the directions from FIRST:**
 * Depending on the parts being used on the robot, additional software components may be required and can be obtained from [here](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/3rd-party-libraries.html#rd-party-libraries).  As of mid-February, it looks like you'll need to install at least:
