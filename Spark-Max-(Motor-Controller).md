@@ -23,3 +23,8 @@ Other features include:
 The SPARK MAX was first deployed by the team on our test bed platform as we prepped for the 2020 build season.  We paired each with a [[NEO Brushless Motor]] and used CAN for wiring, and found that we got **significantly** faster performance than in previous iterations (which used brushed motors).
 
 We subsequently used them as the drive motors for our robots in 2020 (Nike), 2021 (Mae), and 2022 (Sally), as well as for the shooter and climbers on our 2022 robot.
+
+## Useful URLs
+* [Rev robotics product page](https://www.revrobotics.com/rev-11-2158/)
+* [Rev robotics documentation](https://docs.revrobotics.com/sparkmax/)
+* [Rev robotics software resources](https://www.revrobotics.com/software/), including firmware updates and the REV Hardware Client (used to configure/manage/update the controllers)
