@@ -14,8 +14,12 @@ Other features include:
    * 3-phase hall sensors
    * Motor temperature sensor
 
+## Important safety tips
+
+* Spark Maxes cannot be used safely to control brushless motors without also ensuring that the encoder cables are connected between the motor and controller.  (We saw evidence of this while debugging a bad motor/controller on the drive base in 2022, when we "let the magic blue smoke out" of the motor; we later found a warning about this [in the documentation](https://docs.revrobotics.com/sparkmax/gs-sm/wiring-the-spark-max).)
+
 ## Additional comments
 
 The SPARK MAX was first deployed by the team on our test bed platform as we prepped for the 2020 build season.  We paired each with a [[NEO Brushless Motor]] and used CAN for wiring, and found that we got **significantly** faster performance than in previous iterations (which used brushed motors).
 
-As of early 2020, we are planning to use them as the drive motors for this year's competition robot.
+We subsequently used them as the drive motors for our robots in 2020 (Nike), 2021 (Mae), and 2022 (Sally), as well as for the shooter and climbers on our 2022 robot.
