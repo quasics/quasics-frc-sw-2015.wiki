@@ -28,3 +28,6 @@ We subsequently used them as the drive motors for our robots in 2020 (Nike), 202
 * [Rev robotics product page](https://www.revrobotics.com/rev-11-2158/)
 * [Rev robotics documentation](https://docs.revrobotics.com/sparkmax/)
 * [Rev robotics software resources](https://www.revrobotics.com/software/), including firmware updates and the REV Hardware Client (used to configure/manage/update the controllers)
+* [Library installation](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#c++-and-java)
+* API documentation: [Java](https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html), [C++](https://codedocs.revrobotics.com/cpp/namespacerev.html)
+* [Code examples](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-code-examples)
