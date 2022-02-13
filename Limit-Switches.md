@@ -6,3 +6,4 @@ Any sort of a switch that can reset itself when the pressure comes off can be us
 
 ### Resources
 * [WPI documentation for proximity switches](https://docs.wpilib.org/en/stable/docs/hardware/sensors/proximity-switches.html)
+* [Article from FRC Programming Done Right](https://frc-pdr.readthedocs.io/en/latest/motors/limitswitch.html) - covers not only programming, but also how to wire them to a Rio, or directly to several types of motors
