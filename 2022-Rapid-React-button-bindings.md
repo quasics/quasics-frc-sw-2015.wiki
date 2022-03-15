@@ -12,7 +12,8 @@
 * Right Bumper - Conveyor Up
 * Left Bumper - Conveyor down
 
-* unbounded: Climber Up
+### unbounded: 
+* Climber Up
 * Climber Down
 
 # PLANNED Button Bindings (NOT CURRENTLY CODED, ONLY PLANNED)[Open To feedback from the DRIVETEAM ONLY]
