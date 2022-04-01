@@ -1,4 +1,4 @@
-# Current Button Bindings (Currently Coded)
+# Current Button Bindings
 ## Logitech Controller (Driver)
 * Joysticks - Tank Drive
 * Right Shoulder - Turbo Drive Speed
