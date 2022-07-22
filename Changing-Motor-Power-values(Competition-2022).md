@@ -7,7 +7,7 @@ This is a page designed to walk(the reader) through how to change motor values f
     2. Open Folder
     3. In the file explorer navigate to the desktop and find the folder names either "Robotics", "Quasics" or something along those lines
 ![3](https://user-images.githubusercontent.com/83793330/180335345-99643921-f048-4a49-a3f5-4268608d2a5d.PNG)
-    4. Naviage to folder named "Quasics 2022"
+    4. Naviage to folder named "Quasics 2022 Code"
 ![4](https://user-images.githubusercontent.com/83793330/180335350-c8263f90-2b3b-40cb-9c8b-14e16d3338a4.PNG)
     5. Select the folder named "Rapid React"
 ![5](https://user-images.githubusercontent.com/83793330/180335352-abfbd056-e5f0-4204-acc6-9afd0494445e.PNG)
