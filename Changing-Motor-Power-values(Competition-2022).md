@@ -1,6 +1,12 @@
 This is a page designed to walk(the reader) through how to change motor values for all functions of the Robot. These will be the values directly linked to the controllers used to control the robot's functions.
 1. At the competition the radio will need to be connected to via ethernet cable(from the radio to the laptop)
-2. Open the 2022 WPILIB VS CODE
+2. Open the 2022 WPILIB VS CODE, if the Rapid React Code isn't open do the following:
+    1. Click on File
+    2. Open Folder
+    3. In the file explorer navigate to the desktop and find the folder names either "Robotics", "Quasics" or something along those lines
+    4. Naviage to folder named "Quasics 2022"
+    5. Select the folder named "Rapid React"
+    6. Click the open folder, then
 3. Click on the following drop downs:
     1. Src
     2. Main
