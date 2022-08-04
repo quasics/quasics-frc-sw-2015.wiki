@@ -19,6 +19,6 @@
 * X - Run both Conveyor and shooter (Low shooting speed/Low goal)
 
 ## Autonomous Sequences
+![Capture](https://user-images.githubusercontent.com/83793330/182871744-b5e67cfc-683b-495c-9d18-2dfbb6e8f33f.PNG)
 
-[Autonomous Paths.pdf](https://github.com/quasics/quasics-frc-sw-2015/files/9260540/Autonomous.Paths.pdf)
 
