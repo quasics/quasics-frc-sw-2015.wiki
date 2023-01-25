@@ -24,6 +24,8 @@ The SPARK MAX was first deployed by the team on our test bed platform as we prep
 
 We subsequently used them as the drive motors for our robots in 2020 (Nike), 2021 (Mae), and 2022 (Sally), as well as for the shooter and climbers on our 2022 robot.
 
+Sometimes the Rev Client Will not be able to see the Spark Maxs. If this is the case, power off so nothing interferes, plug in from spark max into laptop via usb c and update individually
+
 ## Useful URLs
 * [Rev robotics product page](https://www.revrobotics.com/rev-11-2158/)
 * [Rev robotics documentation](https://docs.revrobotics.com/sparkmax/)
