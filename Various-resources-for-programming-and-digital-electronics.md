@@ -6,6 +6,8 @@
 ## Build season-specific
 * [2023 build season notes](2023-Build-Season-notes)
 
+<hr />
+
 # Learning!
 * [Version control (Subversion)](Version-control)
 * [Learning basic C++ programming](C---Programming)
