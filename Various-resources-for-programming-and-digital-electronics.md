@@ -3,6 +3,8 @@
 * [Arduino programming environment set-up](Setting-up-for-competition-oriented-Arduino-programming)
 * [Robot SysAdmin information](SysAdmin-information)
 
+* [2023 build season notes](2023-Build-Season-notes)
+
 # Learning!
 * [Version control (Subversion)](Version-control)
 * [Learning basic C++ programming](C---Programming)
