@@ -22,7 +22,7 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
 % sudo chmod a+x /opt/photonvision/photonvision.jar
 ```
 
-# Installing PhotonVision
+# Installing PhotonVision on a "normal" RasPi
 The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/raspberry-pi.html).
 
 However, this will provide an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi (e.g., whenever the robot gets turned off, so... a lot of risk over time).
