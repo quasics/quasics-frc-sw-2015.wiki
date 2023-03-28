@@ -21,3 +21,10 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
 % sudo chown root.root /opt/photonvision/photonvision.jar
 % sudo chmod a+x /opt/photonvision/photonvision.jar
 ```
+
+# Installing PhotonVision
+The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/raspberry-pi.html).
+
+However, this will provide an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi (e.g., whenever the robot gets turned off, so... a lot of risk over time).
+
+The solution is to update the OS configuration (preferably _after_ the camera/pipeline is fully in place) so that it will default to booting in a way that the filesystem is treated as read-only data.  There are directions for doing this [on the AdaFruit web site](https://learn.adafruit.com/read-only-raspberry-pi/overview), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
