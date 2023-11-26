@@ -31,7 +31,7 @@ To install TortoiseSVN for version control: <!-- (https://github.com/subclipse/s
    1. If you were shown the "Files in Use" warning during the install, restart your machine.
    1. Right-click on an empty area of your desktop, and select "TortoiseSVN | Settings" from the menu that pops up.
    1. In the "Settings" dialog, select the "General" category in the list shown on the left-hand side.
-   1. In the "General" settings panel shown on the right-hand side, click in the "Global Ignore Pattern" field, and add three more words at the end of the list of values shown: "`.gradle build imgui.ini bin simgui*.json`" (without the quotes, but with a space both before and between them).
+   1. In the "General" settings panel shown on the right-hand side, click in the "Global Ignore Pattern" field, and add three more words at the end of the list of values shown: "`.gradle build imgui.ini bin simgui*.json networktables.json`" (without the quotes, but with a space both before and between them).
       * This is telling TortoiseSVN that the folders/files named ".gradle", "build", etc. aren't part of what should be stored in the repository.  This is OK (and in fact is _required_), since these are created uniquely on each machine, and **MUST NOT** be checked into the repository.
    1. Click on the "OK" button to save the changes.
 
