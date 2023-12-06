@@ -95,7 +95,7 @@ The camera will use its known position and angle and from the orientation of the
 
 Here is the example code below this will be in the PhotonVision.cpp file
 
-```
+```c++
 bool PhotonLibVision::AprilTagTargetIdentified(int IDWantedTarget) {
   photonlib::PhotonPipelineResult result = camera.GetLatestResult();
   if (result.HasTargets()) {
@@ -159,7 +159,7 @@ An example command for utilizing these functions to drive to the april tag can b
 
 The main portion of the code that goes into the initialize and execute is here:
 
-```
+```c++
 void AprilTagDriveToTarget::UpdateDrivingParameters() {
   bool targetFound =
       m_photonLibVision->AprilTagTargetIdentified(m_targetToDriveTo);
@@ -190,7 +190,7 @@ The "forwardController" and the "turnController" are basic PID controller Setups
 
 The is finished will simply be a check for if the robot is within its boundaries of error: 
 
-```
+```c++
 bool AprilTagDriveToTarget::IsFinished() {
   if (std::abs(m_distance.value()) <
           (PhotonVisionConstants::CameraAndTargetValues::GOAL_RANGE_METERS
@@ -206,18 +206,13 @@ bool AprilTagDriveToTarget::IsFinished() {
 
 Brief Note: Refrence the "Drivebase Test + PhotonVision" under the experimental 2023 directory. Then access the TrajectoryGenerator.cpp file.
 
-The first constructor is the default code for building trajectories via pathweaver. Almost a one for one copy/paste from WPILIB (found here https://docs.wpilib.org/en/stable/docs/software/pathplanning/trajectory-tutorial/index.html and here https://docs.wpilib.org/en/stable/docs/software/pathplanning/pathweaver/integrating-robot-program.html)
+The first constructor is the default code for building trajectories via pathweaver. Almost a one for one copy/paste from WPILIB (found here https://docs.wpilib.org/en/stable/docs/software/pathplanning/trajectory-tutorial/index.html and here https://docs.wpilib.org/en/stable/docs/software/pathplanning/pathweaver/integrating-robot-program.html). This does not use vision currently.
 
 The 2nd Constructor can create any trajectory, but is used in our case in tandem with April Tag Code to be able to drive straight lines based on the input given from april tags. The code that utilizes it can be found in the same project "Drivebase Test + PhotonVision" under the RobotContainer.cpp. Here is the code below:
 
-```
+```c++
 frc::Pose2d startingPose = m_drivebase.GetEstimatedPose();
   units::degree_t startingAngle = startingPose.Rotation().Degrees();
-  /*
-  units::meter_t endingXPosition =
-      startingPose.X() + distance * cos(startingAngle.value());
-  units::meter_t endingYPosition =
-      startingPose.Y() + distance * sin(startingAngle.value());*/
   
   units::meter_t endingXPosition = startingPose.X() + distance * startingPose.Rotation().Cos();
   units::meter_t endingYPosition = startingPose.Y() + distance * startingPose.Rotation().Sin();
@@ -231,4 +226,4 @@ return BuildTrajectoryUsingAprilTags(startingPose, frc::Pose2d(endingXPosition, 
 ```
 
 
-The 3rd Constructor creates a manual trajectory (a.k.a. not using pathweaver) by the user providing the startpoints, endpoints, midpoints etc
+The 3rd Constructor creates a manual trajectory (a.k.a. not using pathweaver) by the user providing the startpoints, endpoints, midpoints etc. Remember that the 3rd constructor does not use vision, so whatever direction the robot is facing will become the positive x direction.
