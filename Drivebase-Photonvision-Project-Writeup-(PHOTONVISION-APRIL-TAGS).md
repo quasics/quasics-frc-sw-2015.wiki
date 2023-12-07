@@ -7,6 +7,11 @@ Download the raspberry pi image from [the photonvision releases](https://github.
 ### Wiring
 Connect the raspberry pi to the RoboRio for power (usb into RoboRio, usb-c into pi). Connect the pi to the camera over ethernet.
 
+### Photon Vision Dashboard
+Go to [photonvision.local:5800](http://photonvision.local:5800) when connected to the robot for the photon vision dashboard. Make sure the correct april tag family is selected to be able to track april tags.
+
+PLEASE NOTE. In order for the Estimation to Work Successfully, Photonvision must be extensively calibrated to its designated setting. Please see this (https://docs.photonvision.org/en/latest/docs/getting-started/pipeline-tuning/calibration.html)
+
 ## Pose Estimation
 [Photon Vision pose estimator documentation](https://docs.photonvision.org/en/latest/docs/programming/photonlib/robot-pose-estimator.html)
 
@@ -48,6 +53,7 @@ Finally, create a PhotonPoseEstimator. Other options besides `CLOSEST_TO_REFEREN
 
 ### Using the PhotonPoseEstimator in the Drivebase
 
+
 Read the [WPILib pose estimator documentation](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/state-space/state-space-pose-estimators.html). It combines vision measurements from PhotonPoseEstimator with measurements from the encoders and gyro to get the robot's position even when it can't see an AprilTag. Example code below
 
 
@@ -86,8 +92,6 @@ This code puts basic debug output on the SmartDashboard
   frc::SmartDashboard::PutNumber("Yaw", robotPose.Rotation().Degrees().value());
 ```
 ## Other April Tag Uses
-
-PLEASE NOTE. In order for the Estimation to Work Successfully, Photonvision must be extensively calibrated to its designated setting. Please see this (https://docs.photonvision.org/en/latest/docs/getting-started/pipeline-tuning/calibration.html)
 
 ### Alternative Method of Maneuvering Robot via april tag orientation
 
