@@ -20,4 +20,4 @@
 # General FRC resources
 * The FRC Survival Guide v2 (2017) [CD thread](https://www.chiefdelphi.com/t/paper-frc-survival-guide-version-2/160062), [online](https://d2t1xqejof9utc.cloudfront.net/files/189329/FRC%20Survival%20Guide%20V2.pdf) (ext)
 * [An Idiot's 'Complete' Guide to FRC](https://hcwilson.weebly.com/uploads/3/8/4/6/38463501/frc_guide_-_arpan_rao.pdf) (ext)
-
+* [FRC Robot Programming](https://alex-spataru.gitbooks.io/frc-robot-programming/content/Book/Introduction.html) - this is getting dated, since it still talks about setting up Eclipse, but there's still some good background in there
