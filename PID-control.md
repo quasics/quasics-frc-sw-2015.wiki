@@ -27,3 +27,8 @@ Model based control is a step beyond PID. It allows for keeping a mathematical m
 Useful resources for learning model-based control are:
 * [Wesley’s Blog](http://blog.wesleyac.com/posts/intro-to-control-part-four-state-space)
 * [This MIT handout](http://web.mit.edu/2.14/www/Handouts/StateSpace.pdf)
+
+## Other resources
+* [Team 254 PID Overview](https://www.youtube.com/watch?v=pTuPhJ0DJB8)
+* [Series of posts on control theory](https://blog.wesleyac.com/posts/intro-to-control-part-zero-whats-this)
+* [PID without a PhD](https://drive.google.com/file/d/0B8Oix1YVtSZgUW1sd3dOOFVzdXc/view?resourcekey=0-fY1n3GWPrgTzNxLW-5g97w)
