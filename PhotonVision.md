@@ -1,3 +1,15 @@
+# Installing PhotonVision on a "normal" RasPi
+The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/raspberry-pi.html).
+
+However, this will provide an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi (e.g., whenever the robot gets turned off, so... a lot of risk over time).
+
+The solution is to update the OS configuration (preferably _after_ the camera/pipeline is fully in place) so that it will default to booting in a way that the filesystem is treated as read-only data.  There are directions for doing this [here](https://medium.com/@andreas.schallwig/how-to-make-your-raspberry-pi-file-system-read-only-raspbian-stretch-80c0f7be7353), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
+
+**Note:** The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH.
+
+# Setting up PhotonVision on a Mini PC
+* [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
+
 # Installing PhotonVision on a Romi
 
 Base directions are available [on the PhotonVision site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/install/romi.html)
@@ -22,15 +34,6 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
 % sudo chmod a+x /opt/photonvision/photonvision.jar
 ```
 
-# Installing PhotonVision on a "normal" RasPi
-The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/raspberry-pi.html).
-
-However, this will provide an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi (e.g., whenever the robot gets turned off, so... a lot of risk over time).
-
-The solution is to update the OS configuration (preferably _after_ the camera/pipeline is fully in place) so that it will default to booting in a way that the filesystem is treated as read-only data.  There are directions for doing this [here](https://medium.com/@andreas.schallwig/how-to-make-your-raspberry-pi-file-system-read-only-raspbian-stretch-80c0f7be7353), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
-
-**Note:** The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH.
-
 # Standard connection info
 * For Gladys:
    * [PhotonVision app](http://10.26.56.24:5800/)
@@ -39,9 +42,6 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 * For Romi:
    * [PhotonVision app](http://10.0.0.2:5800/#/dashboard)
    * SSH as pi@10.0.0.2
-
-# Setting up PhotonVision on a Mini PC
-* [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
 # Additional resources
 * [Using PhotonVision in FRC](https://docs.google.com/presentation/d/1jWI084k_ajXSdM9D9Yv7fgtcw47BqAu9SVIZjuO7Lkc/edit#slide=id.p) (presentation from Dec2023 SCRA Academy)
