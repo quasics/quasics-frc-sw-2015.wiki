@@ -39,3 +39,6 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 * For Romi:
    * [PhotonVision app](http://10.0.0.2:5800/#/dashboard)
    * SSH as pi@10.0.0.2
+
+# Setting up PhotonVision on a Mini PC
+* [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
