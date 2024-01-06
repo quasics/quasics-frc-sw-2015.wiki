@@ -42,3 +42,6 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
+
+# Additional resources
+* [Using PhotonVision in FRC](https://docs.google.com/presentation/d/1jWI084k_ajXSdM9D9Yv7fgtcw47BqAu9SVIZjuO7Lkc/edit#slide=id.p) (presentation from Dec2023 SCRA Academy)
