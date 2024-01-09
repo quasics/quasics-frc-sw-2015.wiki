@@ -1,0 +1,124 @@
+**THESE INSTRUCTIONS ARE CURRENTLY BEING WRITTEN.  THE CONTENT BELOW IS BASED ON THE 2022/2023 INSTRUCTIONS, AND IS LIKELY TO UNDERGO SOME CHANGES, SO *PLEASE* TAKE THEM AS ONLY INITIAL GUIDANCE, AND NOT "THE DEFINITE THING TO DO"!**
+
+There's a series of things that need to be done in order to be able to get, modify, build, and deploy the code for the team's robot:
+   * Get an account set up on GitHub (this site).
+   * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot, along with some libraries from hardware vendors to work with specific devices.
+   * Install Subversion tools, which are used to access the team's source code repository.
+   * Install the Visual Studio Code extensions to allow Subversion to be used within the GUI.
+   * Check out an initial copy of the code for the project.
+   * Open up the project in Visual Studio Code.
+   * Build the code for the robot (e.g., after making changes).
+   * Deploy the code to the robot.
+   * (Optional) Install a "native" compiler, if you're working with a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device.
+
+Some of these you should only need to do once (e.g., getting an account set up); others need to be done once per computer that you're going to use (e.g., installing various programs).
+
+
+## Phase 1: Getting a GitHub account set up
+
+Instructions are [here](Creating-a-GitHub-account).
+
+**Note:** This doesn't actually need to be finished until you're ready to make _changes_ to the code, but it can take time (and people sometimes run into problems), so it's worth starting early.  You can continue on with the rest of what's outlined below while you're waiting to get an "invitation to collaborate" with the team on GitHub.
+
+## Phase 2: Installing Visual Studio Code and the FRC development tools
+
+To install the FRC development tools, follow the instructions [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) as appropriate for your platform (Windows, MacOS, or Linux).
+
+In summary, you'll need to:
+   1. Download the WPILib installer release for your operating system ([here](https://github.com/wpilibsuite/allwpilib/releases)).
+   2. On Windows or Mac machines, mount the disc image (.img or .dmg file, respectively) by double-clicking on it; on Linux machines, unpack the archive (.tar.gz) by double-clicking on it.
+   3. Run the installer (`WPILibInstaller`).
+   4. When asked what install mode you would like, select "Everything".
+      * On the team laptops, *always* select to install for all users.
+      * Otherwise, you can likely get away with the "Install for this user" option.
+   5. When asked about VS Code during the installation, pick the option to "Download for this computer only", and then click "Next".
+   6. After the install finishes:
+      * On Windows/Mac, you can right-click on the disc in your file browser and eject it, and then delete the disc image you downloaded.
+      * On Linux, you can delete both the archive you downloaded and the unpacked version of its contents.
+
+**Important notes to supplement the directions from FIRST:**
+* For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions for "[Installing the FRC Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)".**
+
+## Phase 3: Installing Git tools to access the team's repository
+
+** NEW FOR 2024: TO BE WRITTEN **
+
+## Phase 4: Installing Visual Studio Code extensions for Subversion use
+
+** NEW FOR 2024: TO BE WRITTEN **
+
+## Phase 5: Checking out the code for the robot
+
+** NEEDS TO BE UPDATED FOR 2024: TO BE WRITTEN **
+
+   * Using TortoiseGit on Windows
+   * **TBD: Using command-line tools on Mac/Linux**
+
+## Phase 6: Opening up the project in Visual Studio Code
+
+   1. Start Visual Studio Code (VSC).
+      * If you're on Windows, the installer will typically have put a shortcut to this on your desktop, and you can just double-click that.
+      * On a Mac, there will usually be a shortcut added to the system dock.
+   1. Select "Open Folder..." from the "File" menu, browse into the project folder that you checked out and want to work in, and click on the "Select Folder" button.
+      * VSC will update the UI to show the folder's contents, and will building its idea of how everything works.  Be patient, as this can take a little while.
+      * Among other things, a panel will open up, showing that it's "Executing task: gradlew generateVsCodeConfig" and other stuff (such as "Starting Daemon").
+      * Keep being patient.
+   1. A number of warnings and other indications may pop up periodically, such as "Intellisense configurations might have been updated.  Refresh them now?"  Feel free to say "Yes" when these appear.  (You may then be prompted to restart something: feel free to say "Yes" to this, too.)
+      * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSC uses to do that.  But it's a good sign.
+      * If you see an error message that you don't understand, come find Mr. Healy or a more experienced coder, and they'll help you out.
+
+## Phase 7: Building code for the robot
+
+1. Start Visual Studio Code (VSC) and open the desired project for the robot.
+2. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
+3. Pick the "WPILib: Build Robot Code" command to compile the robot code.
+   * Be patient while the code builds.
+   * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
+
+## Phase 8: Deploying code on the robot
+
+Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
+
+## Phase 9: Installing a "native" compiler
+
+This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
+
+Instructions are [here](Installing-a-%22native%22-compiler)
+
+<hr/>
+
+# THE FOLLOWING STEPS NEED TO BE UPDATED/VETTED FOR 2024
+
+## Phase 3: Installing Subversion tools to access the GitHub repository
+
+There's a couple of different options here, depending on the operating system you're using.
+
+   * If you're working on Microsoft Windows, the easiest tool set to use is probably TortoiseSVN; see directions [here](Installing-TortoiseSVN-for-repo-access).
+   * If you're working on a Mac or Linux machine, it may be simplest to install the command-line tools for these environments.  (They're also available for Windows.)  You can largely use them from within the Visual Studio Code via some extensions (covered below).
+      * Mac tools installs are covered in a lot of places, including [here](https://www.wikihow.com/Install-Subversion-on-Mac-OS-X).  If you need help with the part that talks about "edit[ing] your .profile", please talk to Mr. Healy.
+      * Linux tools installs are covered in a lot of places, including [here](https://linuxtechlab.com/simple-guide-to-install-svn-on-linux-apache-subversion/).  (We assume that if you're using Linux, you'll know the basics of using a terminal window; if not, please talk to Mr. Healy.)
+
+## Phase 4: Installing Visual Studio Code extensions for Subversion use
+
+Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
+
+## Phase 5: Checking out the code for the robot
+
+   * [Using TortoiseSVN on Windows](Checking-out-RoboRio-code-via-TortoiseSVN)
+   * **TBD: Using command-line tools on Mac/Linux**
+
+
+---
+
+# The following content still needs to be updated for 2024.  Proceed with extreme caution....
+
+* Password-based access to the repository will be shut down; we'll need to update this doc to include instructions on how to create "[Personal Access Tokens](https://github.com/settings/tokens)" on GitHub, which are then used in place of a password with Git tools.  (Passwords will still work on the web site/wiki.)
+
+<!--
+<hr />
+
+-->
+
+## Additional notes
+* [Version control in Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol)
+   * This focuses on using the Git version control tools
