@@ -57,6 +57,10 @@ There's a couple of different options here, depending on the operating system yo
 ** NEEDS TO BE UPDATED FOR 2024: TO BE WRITTEN **
 
    * Using TortoiseGit on Windows
+      1. Right click on the desktop for TortoiseGit and select `clone`
+      2. Paste the URL `https://github.com/quasics/quasics-frc-sw-2015.git` and click next. The default options should work.
+      <img width="446" alt="image" src="https://github.com/quasics/quasics-frc-sw-2015/assets/113647136/a073b0aa-3c77-42e6-b099-e13ac690a4ce">
+
    * Using command-line tools on Mac/Linux/Windows
       1. Open a terminal window ("command shell" on Windows).
       2. Change directory to wherever you want to check out the code (e.g., `cd ~/Desktop` on Mac/Linux, or `cd %HOME%\Desktop` on Windows).
