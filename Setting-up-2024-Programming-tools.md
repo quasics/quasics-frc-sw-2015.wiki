@@ -93,7 +93,7 @@ This phase is only needed if you're going to work with one of the small "trainin
 
 Instructions are [here](Installing-a-%22native%22-compiler)
 
-## Additional notes
+## Additional resources
 * [Version control in Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol)
    * This focuses on using the Git version control tools
 
