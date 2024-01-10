@@ -1,22 +1,39 @@
 ***THESE INSTRUCTIONS ARE CURRENTLY BEING WRITTEN, AND ARE BEING PREPARED ON A NON-WINDOWS MACHINE (MEANING THAT THEY CAN'T BE TESTED AS THE WRITEUP IS PREPARED).  AS A RESULT, IT IS LIKELY THAT THEY WILL UNDERGO SOME CHANGES, SO PLEASE TAKE THEM AS ONLY INITIAL GUIDANCE, AND NOT "THE DEFINITE THING TO DO"!***
 
 
-# Install Notepad++
+TortoiseGit is a tool that integrates directly with the Microsoft Windows File Explorer, allowing you to work with a repository via context menus (e.g., the menus that show up when you right-click on things) and affecting the icons that are shown for files/directories in Windows.  It's one of the most commonly-used (GUI) Git tools in the Windows world.
+
+However, it depends on some additional pieces of software that need to be installed separately, so the process isn't *quite* click-and-go.
+
+
+# Step 1: Install Notepad++
 1. Go to https://notepad-plus-plus.org/downloads/.
 2. Click on the link shown in the menu on the left-hand side for "Current Version X.Y.Z".
 3. Click on the link to download the installer for your machine.
 4. Run the installer, and accept all of the default settings along the way.
 
-# Install GitForWindows
+# Step 2: Install GitForWindows
 1. Go to https://gitforwindows.org/.
 2. Click on the link at the top to download the installer for your machine.
 3. When the download completes, run the installer.
 4. Accept all of the default settings, with the following exceptions:
    * When prompted to choose an editor, select "Notepad++".
 
-# Install TortoiseGit
+# Step 3: Install TortoiseGit
+1. Go to https://tortoisegit.org/download/.
+2. Click on the link to download the installer for your version of Windows (e.g., 32-bit, 64-bit, etc.).
+   * The download should begin automatically.
+3. Run the downloaded installer.
+4. Accept all of the default settings, with the following exceptions:
+   * When prompted to select an SSH client, pick the radio button for "TortoiseGitPlink".<br/>![tortoisegit-ssh](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/e9cccb77-5ea3-4cc7-9d7e-8bd0a41f1f95)
+5. When the installer completes, it will then kick off a "First Start Wizard".
+   * It may also prompt you to reboot; hold off on doing this.
+6. Within the "First Start Wizard":
+   * When prompted to "Configure git.exe", the wizard should be able to find the executable that was installed from GitForWindows.  Click on the "Check now" button to confirm, and it should update the window to show a version number.<br/>![tortoisegit-firststart-config](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/f565ee6f-0a75-4bb8-b0ca-4cabb69d9f5c)
+   * When prompted to configure user information, fill in your name and email address.<br/>![tortoisegit-firststart-email](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/1fe97cbf-c53c-42f7-a00d-467e5c67f2ae)
 
-# To be added to general config:
+
+# Follow-on, to be added to general config
 ## Set up Git user information
 1. In VSCode, select "Windows | New Terminal"
 2. In the terminal window, type: `git config --global user.email "your_email@provider.com"` and hit &lt;Return&gt;.
@@ -25,8 +42,6 @@
 
 
 **Installing TortoiseGit**
-
-TortoiseGit is a tool that integrates directly with the Microsoft Windows File Explorer, allowing you to work with a repository via context menus (e.g., the menus that show up when you right-click on things) and affecting the icons that are shown for files/directories in Windows.  It's one of the most commonly-used (GUI) Git tools in the Windows world.
 
 `vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv`
 
