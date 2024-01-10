@@ -39,11 +39,10 @@ However, it depends on some additional pieces of software that need to be instal
 2. In the terminal window, type: `git config --global user.email "your_email@provider.com"` and hit &lt;Return&gt;.
 3. In the terminal window, type: `git config --global user.name "Your Name"` and hit &lt;Return&gt;.
 
-
-
-**Installing TortoiseGit**
-
+<!--
 `vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv`
+
+***IGNORE THE FOLLOWING (taken from TortoiseSVN, and likely no longer applicable with the switch to Git)***
 
 **THIS IS VERY IMPORTANT: PLEASE READ AND FOLLOW THE FOLLOWING INSTRUCTIONS _CAREFULLY_.**
 
@@ -72,13 +71,4 @@ To install TortoiseGit for version control:
    1. In the "General" settings panel shown on the right-hand side, click in the "Global Ignore Pattern" field, and add three more words at the end of the list of values shown: "`.gradle build imgui.ini bin simgui*.json networktables.json`" (without the quotes, but with a space both before and between them).
       * This is telling TortoiseGit that the folders/files named ".gradle", "build", etc. aren't part of what should be stored in the repository.  This is OK (and in fact is _required_), since these are created uniquely on each machine, and **MUST NOT** be checked into the repository.
    1. Click on the "OK" button to save the changes.
-
-
-<!--
-   1. Scroll down to the "**Older Releases**" section of the page, and click on the link to get to older versions.
-      * Alternatively, just click [here](https://osdn.net/projects/tortoisesvn/storage/).
-   1. Click on the folder link for the latest version of the 1.10.x line (e.g., "1.10.3").
-   1. Click on the folder link for the "Application".
-   1. Click on the link for the version of the TortoiseSVN installer that's right for your machine (win32 for 32-bit machines, x64 for 64-bit machines).
-      * The download should begin automatically.
 -->
