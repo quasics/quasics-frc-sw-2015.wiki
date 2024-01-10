@@ -41,7 +41,12 @@ In summary, you'll need to:
 
 ## Phase 3: Installing Git tools to access the team's repository
 
-** NEW FOR 2024: TO BE WRITTEN **
+There's a couple of different options here, depending on the operating system you're using.
+
+* If you're working on Microsoft Windows, the easiest tool set to use is probably TortoiseGit; see directions [here](https://github.com/quasics/quasics-frc-sw-2015/wiki/Installing-TortoiseGit-for-repository-access).
+* If you're working on a Mac or Linux machine, it may be simplest to install the command-line tools for these environments. (They're also available for Windows, and will be installed as a part of the instructions above.) You can largely use them from within the Visual Studio Code via some extensions (covered below).
+   * The process for running an install on either of the systems is covered in a number of places, including [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  
+   * If you're unfamiliar with the basics of using a terminal window in either OS, please talk to Mr. Healy.
 
 ## Phase 4: Installing Visual Studio Code extensions for Subversion use
 
