@@ -93,40 +93,12 @@ This phase is only needed if you're going to work with one of the small "trainin
 
 Instructions are [here](Installing-a-%22native%22-compiler)
 
-<hr/>
-
-# THE FOLLOWING STEPS NEED TO BE UPDATED/VETTED FOR 2024
-
-## Phase 3: Installing Subversion tools to access the GitHub repository
-
-There's a couple of different options here, depending on the operating system you're using.
-
-   * If you're working on Microsoft Windows, the easiest tool set to use is probably TortoiseSVN; see directions [here](Installing-TortoiseSVN-for-repo-access).
-   * If you're working on a Mac or Linux machine, it may be simplest to install the command-line tools for these environments.  (They're also available for Windows.)  You can largely use them from within the Visual Studio Code via some extensions (covered below).
-      * Mac tools installs are covered in a lot of places, including [here](https://www.wikihow.com/Install-Subversion-on-Mac-OS-X).  If you need help with the part that talks about "edit[ing] your .profile", please talk to Mr. Healy.
-      * Linux tools installs are covered in a lot of places, including [here](https://linuxtechlab.com/simple-guide-to-install-svn-on-linux-apache-subversion/).  (We assume that if you're using Linux, you'll know the basics of using a terminal window; if not, please talk to Mr. Healy.)
-
-## Phase 4: Installing Visual Studio Code extensions for Subversion use
-
-Instructions are [here](Enable-Subversion-under-Visual-Studio-Code).
-
-## Phase 5: Checking out the code for the robot
-
-   * [Using TortoiseSVN on Windows](Checking-out-RoboRio-code-via-TortoiseSVN)
-   * **TBD: Using command-line tools on Mac/Linux**
-
-
----
-
-# The following content still needs to be updated for 2024.  Proceed with extreme caution....
-
-* Password-based access to the repository will be shut down; we'll need to update this doc to include instructions on how to create "[Personal Access Tokens](https://github.com/settings/tokens)" on GitHub, which are then used in place of a password with Git tools.  (Passwords will still work on the web site/wiki.)
-
-<!--
-<hr />
-
--->
-
 ## Additional notes
 * [Version control in Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol)
    * This focuses on using the Git version control tools
+
+<hr/>
+
+# THE FOLLOWING STEPS NEED TO BE UPDATED FOR 2024: Proceed with extreme caution....
+
+* Password-based access to the repository has been shut down; we need to update this doc to include instructions on how to create "[Personal Access Tokens](https://github.com/settings/tokens)" on GitHub, which are then used in place of a password with Git tools.  (Passwords will still work on the web site/wiki.)
