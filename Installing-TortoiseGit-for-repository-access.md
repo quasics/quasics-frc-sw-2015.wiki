@@ -43,10 +43,21 @@ However, it depends on some additional pieces of software that need to be instal
 
 There are a number of files/folders created by VSCode when working with FRC programs that should *not* be added to version control, but which can be easily added by mistake and subsequently cause problems for other folks.  As a result, we also want to make sure that we ensure that the list of files that will be *ignored* by default includes those that we worry about when working in FRC.
 
-**TODO: Add instructions for editing the file specified by the core.excludesFile setting in the user’s `~/.gitconfig`. Its default value is `$XDG_CONFIG_HOME/git/ignore`.  Format of the file is covered at https://git-scm.com/docs/gitignore.**
+**TODO: Add instructions for editing the file specified by the core.excludesFile setting in the user’s `~/.gitconfig` (`%HOME%/.gitconfig` under Windows). Format of the file is covered at https://git-scm.com/docs/gitignore.**
 ```
 git config --get core.excludesfile
 git config --global core.excludesfile ~/.gitignore_global
+
+# Files/directories used with FRC tools
+build
+.gradle
+.tracecompass
+imgui.ini
+simgui-ds.json
+simgui-window.json
+simgui.json
+networktables.ini
+networktables.json
 ```
 
 <!--
