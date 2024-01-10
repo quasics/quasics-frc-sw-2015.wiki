@@ -30,7 +30,7 @@ However, it depends on some additional pieces of software that need to be instal
    * It may also prompt you to reboot; hold off on doing this.
 6. Within the "First Start Wizard":
    * When prompted to "Configure git.exe", the wizard should be able to find the executable that was installed from GitForWindows.  Click on the "Check now" button to confirm, and it should update the window to show a version number.<br/>![tortoisegit-firststart-config](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/f565ee6f-0a75-4bb8-b0ca-4cabb69d9f5c)
-   * When prompted to configure user information, fill in your name and email address.<br/>![tortoisegit-firststart-email](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/1fe97cbf-c53c-42f7-a00d-467e5c67f2ae)
+   * When prompted to configure user information, fill in your name and email address.  (On team laptops, we're using "Quasics FRC" as the user name, and "quasics_driverStation@mersgroup.com" as the email address.)<br/>![tortoisegit-firststart-email](https://github.com/quasics/quasics-frc-sw-2015/assets/5693091/1fe97cbf-c53c-42f7-a00d-467e5c67f2ae)
 
 
 # Follow-on, to be added to general config
