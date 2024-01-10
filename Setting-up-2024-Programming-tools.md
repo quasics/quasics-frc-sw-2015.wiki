@@ -57,7 +57,10 @@ There's a couple of different options here, depending on the operating system yo
 ** NEEDS TO BE UPDATED FOR 2024: TO BE WRITTEN **
 
    * Using TortoiseGit on Windows
-   * **TBD: Using command-line tools on Mac/Linux**
+   * Using command-line tools on Mac/Linux/Windows
+      1. Open a terminal window ("command shell" on Windows).
+      2. Change directory to wherever you want to check out the code (e.g., `cd ~/Desktop` on Mac/Linux, or `cd %HOME%\Desktop` on Windows).
+      3. Use the "git clone" command to create/populate a working copy (and local repo) for the team's code:<br/>```git clone https://github.com/quasics/quasics-frc-sw-2015.git```
 
 ## Phase 6: Opening up the project in Visual Studio Code
 
