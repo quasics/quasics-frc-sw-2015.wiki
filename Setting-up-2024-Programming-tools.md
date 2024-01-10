@@ -48,7 +48,7 @@ There's a couple of different options here, depending on the operating system yo
    * The process for running an install on either of the systems is covered in a number of places, including [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  
    * If you're unfamiliar with the basics of using a terminal window in either OS, please talk to Mr. Healy.
 
-## Phase 4: Installing Visual Studio Code extensions for Subversion use
+## Phase 4: Setting up Visual Studio Code to work with Git
 
 ** NEW FOR 2024: TO BE WRITTEN **
 
