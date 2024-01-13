@@ -9,6 +9,7 @@ Note: The following was prompted by a question raised on the [SCRA Discord serve
 | [Radio configuration utility](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html) | Yes | Yes (for us) | No | No | Used to reprogram/configure the radios on an FRC robot. |
 | [Native compiler](https://github.com/quasics/quasics-frc-sw-2015/wiki/Installing-a-%22native%22-compiler) | Maybe | Maybe (for us) | No | Maybe | Only needed if you're working with a Romi or XRP "training" robot, or writing other code that will run on _your_ machine. |
 | [Astyle](https://sourceforge.net/projects/astyle/files/astyle/) or [clang-format](https://marketplace.visualstudio.com/items?itemName=LLVMExtensions.ClangFormat) | Optional | Optional (for us) | Optional | Optional | Code "beautifier" tools that can be used to update the formatting of code in order to keep things consistent across files.  (Mr. Healy usually drops a config file into projects, which can also be used by tooling in VS Code.) |
+[Arduino IDE](https://www.arduino.cc/en/software) | Optional | Optional (for us) | Optional | Optional | The development environment for writing/debugging programs to run on Arduino hardware (e.g., for demos, or when prototyping with new sensors, lighting options, etc.) |
 
 Additional information:
 * (*) A laptop that was *only* used as a driver's station could get along without this, but our team tends to equip all of our laptops identically.  If you're setting up a "pure" workstation, then anything marked as "Yes (for us)" can arguably be skipped.
