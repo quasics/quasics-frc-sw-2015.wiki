@@ -9,10 +9,14 @@ For Windows, this would generally be some form of [Visual Studio](https://visual
 ## For Windows
    1. Go to Microsoft's [web site for Visual Studio (their compiler platform)](https://visualstudio.microsoft.com/downloads/), and download/run the installer for "Visual Studio Community Edition".
       * Note: It *should* be possible to just use the "Build Tools for Visual Studio", which is a much smaller download/install. The functional difference between the two is that the "Build Tools" are *just* a compiler and libraries that you need to compile code to run on Windows, while the "Visual Studio Community Edition" comes with a bunch of other stuff (editor, debugger, etc.) that aren't useful in working with the training devices or other FIRST code.  However, it looks like a base install of the Build Tools doesn't quite work "out of the box" with the training bots set up in VSC.  (We're looking into this, to see if we can simplify things.)
-   2. Once the installer brings up a list of different "Workloads" and other options to be installed, select the "Desktop development with C++" option, and then press the "Install" button on the lower-right corner of the screen.
-   3. The installation of the C++ tools will begin.
+   2. Once the installer brings up a list of different "Workloads" and other options to be installed, select the "Desktop development with C++" option.
+   3. Under the "Installation details" shown on the right-hand side of the window, make sure that the
+      following options are checked:
+      * "C++ Clang tools for Windows"
+   4. Press the "Install" button on the lower-right corner of the screen.
+   5. The installation of the C++ tools will begin.
       * You may want to uncheck the option to "Start after installation", since you won't be using the full-blown Visual Studio environment to work with the training bot; instead, the FRC stuff for Visual Studio **Code** will automatically use the compiler, etc., in the background on your behalf.
-   4. Once the installation process has completed, you may close the installer program window.
+   6. Once the installation process has completed, you may close the installer program window.
 <!--
       * If you download the Build Tools, the launcher will show a screen with several options. Check the first one (C++) and click install in the bottom right.
 -->
