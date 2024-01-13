@@ -100,7 +100,7 @@ Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
 
 This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
 
-Instructions are [here](Installing-a-%22native%22-compiler)
+Instructions are [here](Installing-a-native-compiler)
 
 ## Additional resources
 * [Version control in Visual Studio Code](https://code.visualstudio.com/docs/editor/versioncontrol)
