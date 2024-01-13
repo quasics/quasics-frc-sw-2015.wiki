@@ -59,8 +59,6 @@ There's a couple of different options here, depending on the operating system yo
 
 ## Phase 5: Checking out the code for the robot
 
-** NEEDS TO BE UPDATED FOR 2024: TO BE WRITTEN **
-
    * Using TortoiseGit on Windows
       1. Right click on the desktop for TortoiseGit and select `clone`
       2. Paste the URL `https://github.com/quasics/quasics-frc-sw-2015.git` and click next. The default options should work.
