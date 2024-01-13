@@ -39,6 +39,11 @@ In summary, you'll need to:
 **Important notes to supplement the directions from FIRST:**
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions for "[Installing the FRC Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)".**
 
+### Phase 2a: Suggested additional VSCode extensions
+* [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
+* [GitHub Markdown Preview](https://marketplace.visualstudio.com/items?itemName=bierner.github-markdown-preview)
+* [Clang-Format](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
+
 ## Phase 3: Installing Git tools to access the team's repository
 
 There's a couple of different options here, depending on the operating system you're using.
