@@ -12,8 +12,10 @@ For Windows, this would generally be some form of [Visual Studio](https://visual
    2. Once the installer brings up a list of different "Workloads" and other options to be installed, select the "Desktop development with C++" option.
    3. Under the "Installation details" shown on the right-hand side of the window, make sure that the
       following options are checked:
-      * "C++ Clang tools for Windows"
+      * "C++ Clang tools for Windows"<br/>
+![Screenshot 2024-01-13 142712](https://github.com/quasics/quasics-frc-sw-2015/assets/47063590/48882d15-b332-4212-9f0f-5966c9563d90)
    4. Press the "Install" button on the lower-right corner of the screen.
+      * Note: if you're rerunning this installer (e.g., to add stuff that was missed, or fix a broken install, etc.), this button will instead be labeled "Modify".
    5. The installation of the C++ tools will begin.
       * You may want to uncheck the option to "Start after installation", since you won't be using the full-blown Visual Studio environment to work with the training bot; instead, the FRC stuff for Visual Studio **Code** will automatically use the compiler, etc., in the background on your behalf.
    6. Once the installation process has completed, you may close the installer program window.
