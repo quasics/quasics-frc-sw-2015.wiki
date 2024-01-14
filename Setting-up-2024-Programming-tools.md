@@ -53,15 +53,12 @@ There's a couple of different options here, depending on the operating system yo
    * The process for running an install on either of the systems is covered in a number of places, including [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  
    * If you're unfamiliar with the basics of using a terminal window in either OS, please talk to Mr. Healy.
 
-## Phase 4: Setting up Visual Studio Code to work with Git
-
-** NEW FOR 2024: TO BE WRITTEN **
-
-## Phase 5: Checking out the code for the robot
+## Phase 4: Checking out the code for the robot
 
    * Using TortoiseGit on Windows
-      1. Right click on the desktop for TortoiseGit and select `clone`
-      2. Paste the URL `https://github.com/quasics/quasics-frc-sw-2015.git` and click next. The default options should work.
+      1. Right-click on the desktop for TortoiseGit and select `clone`.
+      2. Paste the URL `https://github.com/quasics/quasics-frc-sw-2015.git` and click "Next".
+      3. The default options should work.
       <img width="446" alt="image" src="https://github.com/quasics/quasics-frc-sw-2015/assets/113647136/a073b0aa-3c77-42e6-b099-e13ac690a4ce">
 
    * Using command-line tools on Mac/Linux/Windows
@@ -69,22 +66,35 @@ There's a couple of different options here, depending on the operating system yo
       2. Change directory to wherever you want to check out the code (e.g., `cd ~/Desktop` on Mac/Linux, or `cd %HOME%\Desktop` on Windows).
       3. Use the "git clone" command to create/populate a working copy (and local repo) for the team's code:<br/>```git clone https://github.com/quasics/quasics-frc-sw-2015.git```
 
-## Phase 6: Opening up the project in Visual Studio Code
+## Phase 5: Opening up the project in Visual Studio Code
 
-   1. Start Visual Studio Code (VSC).
+   1. Start Visual Studio Code (VSCode).
       * If you're on Windows, the installer will typically have put a shortcut to this on your desktop, and you can just double-click that.
-      * On a Mac, there will usually be a shortcut added to the system dock.
-   1. Select "Open Folder..." from the "File" menu, browse into the project folder that you checked out and want to work in, and click on the "Select Folder" button.
-      * VSC will update the UI to show the folder's contents, and will building its idea of how everything works.  Be patient, as this can take a little while.
+      * If you're on a Mac, you will hopefully have added a shortcut to the system dock.  If not, the app can be found in your home directory, in the "wpilib/2024/vscode" folder.
+   2. Select "Open Folder..." from the "File" menu, browse into the project folder that you checked out and want to work in, and click on the "Select Folder" button.
+      * VSCode will update the UI to show the folder's contents, and will building its idea of how everything works.  Be patient, as this can take a little while.
       * Among other things, a panel will open up, showing that it's "Executing task: gradlew generateVsCodeConfig" and other stuff (such as "Starting Daemon").
       * Keep being patient.
-   1. A number of warnings and other indications may pop up periodically, such as "Intellisense configurations might have been updated.  Refresh them now?"  Feel free to say "Yes" when these appear.  (You may then be prompted to restart something: feel free to say "Yes" to this, too.)
-      * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSC uses to do that.  But it's a good sign.
+   3. A number of warnings and other indications may pop up periodically, such as "Intellisense configurations might have been updated.  Refresh them now?"  Feel free to say "Yes" when these appear.  (You may then be prompted to restart something: feel free to say "Yes" to this, too.)
+      * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSCode uses to do that.  But it's a good sign.
       * If you see an error message that you don't understand, come find Mr. Healy or a more experienced coder, and they'll help you out.
+
+## Phase 6: Setting up Visual Studio Code to work with Git (global settings)
+
+Visual Studio Code will have been installed with some standard "extensions", which include support for using Git from within the editor.  However, there are a couple of things that you'll need to do in order to configure the Git tools.  (These could be included in the earlier phase, but working with the tools can vary depending on your OS, so it's easiest to do it in the context of Visual Studio Code.)
+
+1. Start Visual Studio Code (VSCode) and open the desired project for the robot.
+2. In VSCode, select "Windows | New Terminal"
+3. In the terminal window:
+   * Set your email address by typing `git config --global user.email "your_email@provider.com"` and hitting &lt;Return&gt;.
+   * Set your user name by typing `git config --global user.name "YOUR_FIRST_NAME YOUR_LAST_NAME"` and hitting &lt;Return&gt;.
+   * Set how changes coming in when you "pull" from the repo will be handled by typing `git config pull.rebase false` and hitting &lt;Return&gt;.
+      * There are other possibilities here, and you can find out more about them from the Git docs online, etc.  However, when working with a public repo (like ours), this is frequently the best approach to take.  ***If you know what you're doing*** and want to use a different setting, please talk to Mr. Healy first.
+   * (Optional, but encouraged) Tell Git to use extra colors when lines of code are simply being moved around in a file by typing `git config --global diff.colorMoved zebra` and hitting &lt;Return&gt;.
 
 ## Phase 7: Building code for the robot
 
-1. Start Visual Studio Code (VSC) and open the desired project for the robot.
+1. Start Visual Studio Code (VSCode) and open the desired project for the robot.
 2. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
 3. Pick the "WPILib: Build Robot Code" command to compile the robot code.
    * Be patient while the code builds.
@@ -97,6 +107,8 @@ Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
 ## Phase 9: Installing a "native" compiler
 
 This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
+
+**PLEASE NOTE:** The initial skeleton for the 2024 robot has been set up to include support for building on the XRP, so that we'll have this as an option during early development.  As a result, if you're working with the "Crescendo-XrpEnabled" project, you *will* need to have a native compiler installed in order to build the code *at all*.
 
 Instructions are [here](Installing-a-native-compiler)
 

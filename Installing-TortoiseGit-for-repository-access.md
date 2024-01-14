@@ -34,10 +34,6 @@ However, it depends on some additional pieces of software that need to be instal
 
 
 # Follow-on, to be added to general config
-## Set up Git user information
-1. In VSCode, select "Windows | New Terminal"
-2. In the terminal window, type: `git config --global user.email "your_email@provider.com"` and hit &lt;Return&gt;.
-3. In the terminal window, type: `git config --global user.name "Your Name"` and hit &lt;Return&gt;.
 
 ## Update the set of ignored files/directories
 
