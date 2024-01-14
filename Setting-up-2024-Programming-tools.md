@@ -16,13 +16,13 @@ Some of these you should only need to do once (e.g., getting an account set up);
 
 ***Note:** These instructions are currently being "beta-tested".  As a result, it's possible that there could be problems that need to be corrected.  If you find anything "funny", please talk to Mr. Healy (or someone else on the software sub-team that you think may be able to help you).  And, of course, please feel free to update the docs to fix any bugs that you find!*
 
-## Phase 1: Getting a GitHub account set up
+## Step 1: Getting a GitHub account set up
 
 Instructions are [here](Creating-a-GitHub-account).
 
 **Note:** This doesn't actually need to be finished until you're ready to make *changes* to the code, but it can take time (and people sometimes run into problems), so it's worth starting early.  You can continue on with the rest of what's outlined below while you're waiting to get an "invitation to collaborate" with the team on GitHub.
 
-## Phase 2: Installing Visual Studio Code and the FRC development tools
+## Step 2: Installing Visual Studio Code and the FRC development tools
 
 To install the FRC development tools, follow the instructions [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) as appropriate for your platform (Windows, MacOS, or Linux).
 
@@ -43,13 +43,13 @@ In summary, you'll need to:
 
 * For Windows machines that will be set up as driver's stations, you should install the software for "programming-only" machines **and also follow the directions for "[Installing the FRC Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)".**
 
-### Phase 2a: Suggested additional VSCode extensions
+### Step 2a: Suggested additional VSCode extensions
 
 * [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 * [GitHub Markdown Preview](https://marketplace.visualstudio.com/items?itemName=bierner.github-markdown-preview)
 * [Clang-Format](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
 
-## Phase 3: Installing Git tools to access the team's repository
+## Step 3: Installing Git tools to access the team's repository
 
 There's a couple of different options here, depending on the operating system you're using.
 
@@ -58,7 +58,7 @@ There's a couple of different options here, depending on the operating system yo
   * The process for running an install on either of the systems is covered in a number of places, including [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).  
   * If you're unfamiliar with the basics of using a terminal window in either OS, please talk to Mr. Healy.
 
-## Phase 4: Checking out the code for the robot
+## Step 4: Checking out the code for the robot
 
 * Using TortoiseGit on Windows
   1. Right-click on the desktop for TortoiseGit and select `clone`.
@@ -72,7 +72,7 @@ There's a couple of different options here, depending on the operating system yo
     3. Use the "git clone" command to create/populate a working copy (and local repo) for the team's code:\
     ```git clone https://github.com/quasics/quasics-frc-sw-2015.git```
 
-## Phase 5: Opening up the project in Visual Studio Code
+## Step 5: Opening up the project in Visual Studio Code
 
    1. Start Visual Studio Code (VSCode).
       * If you're on Windows, the installer will typically have put a shortcut to this on your desktop, and you can just double-click that.
@@ -85,9 +85,9 @@ There's a couple of different options here, depending on the operating system yo
       * Eventually, you should see a "BUILD SUCCESSFUL" message in green letters.  This isn't actually telling you that it's built the code to be deployed on the robot, it's just finished building the configuration files that VSCode uses to do that.  But it's a good sign.
       * If you see an error message that you don't understand, come find Mr. Healy or a more experienced coder, and they'll help you out.
 
-## Phase 6: Setting up Visual Studio Code to work with Git (global settings)
+## Step 6: Setting up Visual Studio Code to work with Git (global settings)
 
-Visual Studio Code will have been installed with some standard "extensions", which include support for using Git from within the editor.  However, there are a couple of things that you'll need to do in order to configure the Git tools.  (These could be included in the earlier phase, but working with the tools can vary depending on your OS, so it's easiest to do it in the context of Visual Studio Code.)
+Visual Studio Code will have been installed with some standard "extensions", which include support for using Git from within the editor.  However, there are a couple of things that you'll need to do in order to configure the Git tools.  (These could be included in the earlier steps, but working with the tools can vary depending on your OS, so it's easiest to do it in the context of Visual Studio Code.)
 
 1. Start Visual Studio Code (VSCode) and open the desired project for the robot.
 2. In VSCode, select "Windows | New Terminal"
@@ -98,15 +98,15 @@ Visual Studio Code will have been installed with some standard "extensions", whi
       * There are other possibilities here, and you can find out more about them from the Git docs online, etc.  However, when working with a public repo (like ours), this is frequently the best approach to take.  ***If you know what you're doing*** and want to use a different setting, please talk to Mr. Healy first.
    * (Optional, but encouraged) Tell Git to use extra colors when lines of code are simply being moved around in a file by typing `git config --global diff.colorMoved zebra` and hitting &lt;Return&gt;.
 
-## Phase 7: Installing a "native" compiler
+## Step 7: Installing a "native" compiler
 
-This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
+This step is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
 
 **PLEASE NOTE:** The initial skeleton for the 2024 robot has been set up to include support for building on the XRP, so that we'll have this as an option during early development.  As a result, if you're working with the "Crescendo-XrpEnabled" project, you *will* need to have a native compiler installed in order to build the code *at all*.
 
 Instructions are [here](Installing-a-native-compiler)
 
-## Phase 8: Building code for the robot
+## Step 8: Building code for the robot
 
 1. Start Visual Studio Code (VSCode) and open the desired project for the robot.
 2. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
@@ -114,7 +114,7 @@ Instructions are [here](Installing-a-native-compiler)
    * Be patient while the code builds.
    * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
 
-## Phase 9: Deploying code on the robot
+## Step 9: Deploying code on the robot
 
 Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
 
