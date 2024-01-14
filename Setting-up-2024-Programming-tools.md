@@ -1,5 +1,7 @@
 # Setting up programming tools for the 2024 season
 
+## Overview
+
 There's a series of things that need to be done in order to be able to get, modify, build, and deploy the code for the team's robot:
 
 * Get an account set up on GitHub (this site).
@@ -15,6 +17,8 @@ There's a series of things that need to be done in order to be able to get, modi
 Some of these you should only need to do once (e.g., getting an account set up); others need to be done once per computer that you're going to use (e.g., installing various programs); still others you'll be doing *very* often (e.g., building/deploying code).
 
 ***Note:** These instructions are currently being "beta-tested".  As a result, it's possible that there could be problems that need to be corrected.  If you find anything "funny", please talk to Mr. Healy (or someone else on the software sub-team that you think may be able to help you).  And, of course, please feel free to update the docs to fix any bugs that you find!*
+
+---
 
 ## Step 1: Getting a GitHub account set up
 
