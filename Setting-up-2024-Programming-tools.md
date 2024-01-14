@@ -1,7 +1,5 @@
 # Setting up programming tools for the 2024 season
 
-**THESE INSTRUCTIONS ARE CURRENTLY BEING WRITTEN.  THE CONTENT BELOW IS BASED ON THE 2022/2023 INSTRUCTIONS, AND IS LIKELY TO UNDERGO SOME CHANGES, SO *PLEASE* TAKE THEM AS ONLY INITIAL GUIDANCE, AND NOT "THE DEFINITE THING TO DO"!**
-
 There's a series of things that need to be done in order to be able to get, modify, build, and deploy the code for the team's robot:
 
 * Get an account set up on GitHub (this site).
@@ -10,11 +8,13 @@ There's a series of things that need to be done in order to be able to get, modi
 * Check out an initial copy of the code for the project.
 * Open up the project in Visual Studio Code.
 * Configuring Visual Studio Code to work with the Git tools.
+* (Optional) Install a "native" compiler, if you're working with a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device.
 * Build the code for the robot (e.g., after making changes).
 * Deploy the code to the robot.
-* (Optional) Install a "native" compiler, if you're working with a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device.
 
-Some of these you should only need to do once (e.g., getting an account set up); others need to be done once per computer that you're going to use (e.g., installing various programs).
+Some of these you should only need to do once (e.g., getting an account set up); others need to be done once per computer that you're going to use (e.g., installing various programs); still others you'll be doing *very* often (e.g., building/deploying code).
+
+***Note:** These instructions are currently being "beta-tested".  As a result, it's possible that there could be problems that need to be corrected.  If you find anything "funny", please talk to Mr. Healy (or someone else on the software sub-team that you think may be able to help you).  And, of course, please feel free to update the docs to fix any bugs that you find!*
 
 ## Phase 1: Getting a GitHub account set up
 
@@ -98,7 +98,15 @@ Visual Studio Code will have been installed with some standard "extensions", whi
       * There are other possibilities here, and you can find out more about them from the Git docs online, etc.  However, when working with a public repo (like ours), this is frequently the best approach to take.  ***If you know what you're doing*** and want to use a different setting, please talk to Mr. Healy first.
    * (Optional, but encouraged) Tell Git to use extra colors when lines of code are simply being moved around in a file by typing `git config --global diff.colorMoved zebra` and hitting &lt;Return&gt;.
 
-## Phase 7: Building code for the robot
+## Phase 7: Installing a "native" compiler
+
+This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
+
+**PLEASE NOTE:** The initial skeleton for the 2024 robot has been set up to include support for building on the XRP, so that we'll have this as an option during early development.  As a result, if you're working with the "Crescendo-XrpEnabled" project, you *will* need to have a native compiler installed in order to build the code *at all*.
+
+Instructions are [here](Installing-a-native-compiler)
+
+## Phase 8: Building code for the robot
 
 1. Start Visual Studio Code (VSCode) and open the desired project for the robot.
 2. Open the "command window" by either hitting <Ctrl+Shift+P>, or by clicking on the WPILib icon (looks like a "W" in a red hexagon) on the top of the window.
@@ -106,17 +114,9 @@ Visual Studio Code will have been installed with some standard "extensions", whi
    * Be patient while the code builds.
    * When the build finishes, you should see a "BUILD SUCCESSFUL" message in green letters.
 
-## Phase 8: Deploying code on the robot
+## Phase 9: Deploying code on the robot
 
 Instructions are [here]((SWTeam)-Deploying-code-to-the-RoboRio)
-
-## Phase 9: Installing a "native" compiler
-
-This phase is only needed if you're going to work with one of the small "training" bots (like a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device), which simulate real FRC hardware by running the robot code you write on *your* computer, and sending information back-and-forth with the external robot while the program is running.
-
-**PLEASE NOTE:** The initial skeleton for the 2024 robot has been set up to include support for building on the XRP, so that we'll have this as an option during early development.  As a result, if you're working with the "Crescendo-XrpEnabled" project, you *will* need to have a native compiler installed in order to build the code *at all*.
-
-Instructions are [here](Installing-a-native-compiler)
 
 ## Additional resources
 
