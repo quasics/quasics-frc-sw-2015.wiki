@@ -7,9 +7,9 @@ There's a series of things that need to be done in order to be able to get, modi
 * Get an account set up on GitHub (this site).
 * Install Visual Studio Code and the FRC development tools that are used to edit/build/deploy code for the robot, along with some libraries from hardware vendors to work with specific devices.
 * Install Git tools, which are used to access the team's source code repository.
-* Configuring Visual Studio Code to work with the Git tools.
 * Check out an initial copy of the code for the project.
 * Open up the project in Visual Studio Code.
+* Configuring Visual Studio Code to work with the Git tools.
 * Build the code for the robot (e.g., after making changes).
 * Deploy the code to the robot.
 * (Optional) Install a "native" compiler, if you're working with a [Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) or an [XRP](https://experientialrobotics.org/) device.
