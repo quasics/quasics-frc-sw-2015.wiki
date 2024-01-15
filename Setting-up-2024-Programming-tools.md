@@ -52,6 +52,7 @@ In summary, you'll need to:
 * [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 * [GitHub Markdown Preview](https://marketplace.visualstudio.com/items?itemName=bierner.github-markdown-preview)
 * [Clang-Format](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
+* [TODO Highlight v2](https://marketplace.visualstudio.com/items?itemName=jgclark.vscode-todo-highlight)
 
 ## Step 3: Installing Git tools to access the team's repository
 
