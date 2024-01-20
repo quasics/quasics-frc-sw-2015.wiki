@@ -7,6 +7,11 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 
 **Note:** The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH.
 
+## Additional resources
+
+* [How to backup/restore a RasPi SD card](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
+  * This is helpful to be able to "snapshot" versions of the RasPi installation as you make progress.  (For example, after initial setup of PhotonVision with an initial pipeline, or after configuring the Pi to automatically boot as read-only, etc.)
+
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
