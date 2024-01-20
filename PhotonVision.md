@@ -77,7 +77,10 @@ linux_entry "${OS} (read-only)" "${version}" simple \
 ```
   * **Confirmation steps:** on reboot, the new configuration should now be named "Ubuntu (read-only)", and should be selected by default.
 
-Note: We tried following some [guidance on the GRUB2 settings](https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/), and making additional changes to `/etc/default/grub` that would allow us to remember the selected boot configuration, making it a little easier to flip back and forth during testing, etc.  However (as might be expected), booting in read-only mode meant that the last boot mode wasn't saved.
+Notes:
+
+* We tried following some [guidance on the GRUB2 settings](https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/), and making additional changes to `/etc/default/grub` that would allow us to remember the selected boot configuration, making it a little easier to flip back and forth during testing, etc.  However (as might be expected), booting in read-only mode meant that the last boot mode wasn't saved.
+* Some other settings can be configured in GRUB2, as outlined [here](https://help.ubuntu.com/community/Grub2/Setup#Configuring_GRUB_2).
 
 # Installing PhotonVision on a Romi
 
