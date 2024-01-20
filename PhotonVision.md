@@ -10,6 +10,13 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
+Additional docs:
+* Also want to install:
+  * net-tools
+  * avahi-utils
+  * avahi-daemon
+* [Avahi configuration for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
+
 # Installing PhotonVision on a Romi
 
 Base directions are available [on the PhotonVision site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/install/romi.html)
