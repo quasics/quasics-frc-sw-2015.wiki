@@ -30,7 +30,7 @@ GRUB_TIMEOUT_STYLE=menu
 # timeout in seconds (default on install was 0)
 GRUB_TIMEOUT=3
 ```
-  * Confirmation steps: on reboot, the computer should display a menu of boot configurations and let you select which one to use; after 3 seconds, it should simply boot using the first configuration.
+  * **Confirmation steps:** on reboot, the computer should display a menu of boot configurations and let you select which one to use; after 3 seconds, it should simply boot using the first configuration.
 2. Set up an additional option in GRUB2, allowing us to configure an alternate boot mode, using the approach discussed [here](https://askubuntu.com/questions/1155064/grub2-create-2nd-boot-entry-with-different-kernel-command-line-options-in-grub).<br/>Changes to /etc/default/grub:<br/>
 ```
 export GRUB_CMDLINE_LINUX_EXTRA=""
@@ -42,18 +42,17 @@ linux_entry "${OS} (test)" "${version}" simple \
 "${GRUB_CMDLINE_LINUX} ${GRUB_CMDLINE_LINUX_DEFAULT} ${GRUB_CMDLINE_LINUX_EXTRA}"
 # mhealy: End of second option
 ```
-  * Confirmation steps: on reboot, the computer should include a new boot configuration ("Ubuntu (test)") in the menu.  Selecting this option should boot normally.
+  * **Confirmation steps:** on reboot, the computer should include a new boot configuration ("Ubuntu (test)") in the menu.  Selecting this option should boot normally.
 3. Change the `GRUB_CMDLINE_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="quiet splash"`
-  * Confirmation steps: on reboot, boot using the configuration you've added.  The boot should run normally, but nearly all of the messages displayed during the boot should be hidden.
+  * **Confirmation steps:** on reboot, boot using the configuration you've added.  The boot should run normally, but nearly all of the messages displayed during the boot should be hidden.
 4. Change the `GRUB_CMDLINE_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="overlayroot=\"tmpfs:swap=1,recurse=0\""`
-  * Confirmation steps: on reboot, boot using the configuration you've added.  Log on, and create a test file (can be empty) in your home directory.  Reboot (again, using the new configuration), log on, and confirm that the test file isn't there.
+  * **Confirmation steps:** on reboot, boot using the configuration you've added.  Log on, and create a test file (can be empty) in your home directory.  Reboot (again, using the new configuration), log on, and confirm that the test file isn't there.
 5. Following some [guidance on the GRUB2 settings](https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/), make additional changes to `/etc/default/grub`:<br/>
 ```
 GRUB_DEFAULT=saved     # default value was 0
 GRUB_SAVEDEFAULT=true  # added to save the chosen configuration
 ```
-  * Confirmation steps: on reboot, choose the new configuration.  Then reboot again, and confirm that the default selection in the boot menu has now changed from the original configuration to the new one.
-
+  * **Confirmation steps:** on reboot, choose the new configuration.  Then reboot again, and confirm that the default selection in the boot menu has now changed from the original configuration to the new one.
 
 # Installing PhotonVision on a Romi
 
