@@ -15,7 +15,9 @@ Additional docs:
   * net-tools
   * avahi-utils
   * avahi-daemon
-* [Avahi configuration for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
+* Avahi configurations (use "%h" for service names):
+  * [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
+  * [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html)
 * [Getting rid of boot delays from network manager](https://askubuntu.com/questions/972215/a-start-job-is-running-for-wait-for-network-to-be-configured-ubuntu-server-17-1)
 
 # Installing PhotonVision on a Romi
