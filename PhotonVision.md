@@ -10,18 +10,29 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
-Additional software:
-* Also want to install:
-  * net-tools
-  * avahi-utils
-  * avahi-daemon
-  * overlayroot
-* Avahi configurations (use "%h" for service names):
-  * [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
-  * [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html)
-* [Getting rid of boot delays from network manager](https://askubuntu.com/questions/972215/a-start-job-is-running-for-wait-for-network-to-be-configured-ubuntu-server-17-1)
+## Additional software:
 
-The docs above talk about how to use "overlayroot" to boot the box in read-only mode (which is *very* important for us, since power can fail at any time).  However, the "how-to" is a little sketchy.  What Mr. Healy has done on our box for 2024 is outlined below.  (Note: at each step along the way, the changes were tested by re-running `sudo update-grub` and then rebooting the box (and performing other checks as needed.)
+It was helpful to also install the following software packages (using `sudo apt-get install <PACKAGE_NAME>`):
+
+* net-tools
+* avahi-utils
+* avahi-daemon
+* overlayroot
+
+It was also helpful to set up configurations for the avahi-daemom, which lets you "discover" the computer via [Zero-conf](https://en.wikipedia.org/wiki/Zero-configuration_networking)/[Bonjour](https://en.wikipedia.org/wiki/Zero-configuration_networking#Apple_Bonjour), advertising the following services (and using "%h" for service names):
+
+* [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
+* [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html), pointing at port 5800
+
+## Getting rid of boot delays from network manager
+
+As discussed in the set-up docs referenced above, installing PhotonVision will also add the "network manager" service to the machine, which will *significantly* slow down the boot process.  The docs talk about how to disable this service, and this is also discussed in a number of places on the net, including [this post on "AskUbuntu"](https://askubuntu.com/questions/972215/a-start-job-is-running-for-wait-for-network-to-be-configured-ubuntu-server-17-1).
+
+## Configuring the Beelink for read-only booting
+
+The docs above talk about how to use "overlayroot" to boot the box in read-only mode in order to keep the SSD from being corrupted in case of an "unexpected power failure", which is *very* important for us since power can fail at any time.  (Specifically, when the robot is turned off.)  However, the "how-to" is a little sketchy.
+
+What Mr. Healy has done on our box for 2024 is outlined below.  (Note: at each step along the way, the changes were tested by re-running `sudo update-grub` and then rebooting the box and performing the specified confirmation steps.)
 
 1. Update `/etc/defaults/grub` with the following settings:<br/>
 ```
