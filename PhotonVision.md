@@ -117,9 +117,16 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
    * [PhotonVision app](http://10.26.56.24:5800/)
    * SSH as pi@10.26.56.24
    * The hostname "photonvision.local" _may_ work, but it depends on mDNS resolution being enabled
+
+* Sally Raspberry Pi SSH login
+   * Username: pi
+   * Password: raspberry
+
 * For Romi:
    * [PhotonVision app](http://10.0.0.2:5800/#/dashboard)
    * SSH as pi@10.0.0.2
 
 # Additional resources
 * [Using PhotonVision in FRC](https://docs.google.com/presentation/d/1jWI084k_ajXSdM9D9Yv7fgtcw47BqAu9SVIZjuO7Lkc/edit#slide=id.p) (presentation from Dec2023 SCRA Academy)
+
+
