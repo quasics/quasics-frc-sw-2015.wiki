@@ -10,8 +10,12 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 There are directions for doing this [here](https://medium.com/@andreas.schallwig/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
 
 **Notes:**
-* The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH (e.g., using "Putty" to connect to "photonvision.local" as user "pi", password "raspberry").
+* The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH (e.g., using "Putty" to connect to "photonvision.local" as user "pi", password "raspberry"). The easiest way to do this is to go to one of the monitors, unplug the mouse, keyboard, hdmi, and ethernet cable and plug them all into the raspberry pi. Then plug the power in (micro usb or usb c)
 * *Because* this process is complex, it's a **very** good idea to make a backup image of the RasPi's SD card before you get started (so, capturing any initial PhotonVision pipelines, etc.), and after you've got everything working (so that you can quickly deploy a replacement image if things happen like your RasPi's SD card getting physically damaged; "ask us how we know!").
+* When asked to edit a file, using "sudo nano [insert file locations]" and make the required edits
+* Corrections to the tutorial (**Check here if anything is spitting back errors**): 
+   * When creating the read-only and read-write swap command, remove the " ; sudo mount -o remount,ro /boot" part from the parts that say alias and replace it with " ; sudo systemctl daemon-reload"
+   * When making the bash.bash_logout file, make sure to add "sudo" before the commands, additionally, omit the "mount -o remount,ro /boot" and add the command "sudo systemctl daemon-reload"
 
 ## Additional resources
 
