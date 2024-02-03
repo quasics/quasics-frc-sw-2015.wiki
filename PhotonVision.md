@@ -96,9 +96,19 @@ Notes:
 
 ## Installing PhotonVision on an OrangePi
 
+1. Get a Debian image booting on the OrangePi.  (See the [directions on the OrangePi wiki](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5#Starting_Orange_Pi_5_for_the_first_time).)
+2. Update the system:
+  * `sudo apt-get update`
+  * `sudo apt-get upgrade`
+  * `sudo apt-get dist-upgrade`
+  * `sudo reboot`
+3. Install additional packages: `sudo apt-get install net-tools avahi-utils avahi-daemon overlayroot`
+
+
 **Scratch notes**
 
 * Default Debian image password: `orangepi`
+
 
 ## Installing PhotonVision on a Romi
 
