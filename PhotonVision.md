@@ -1,7 +1,9 @@
-# Installing PhotonVision on a "normal" RasPi
+# PhotonVision setup
+
+## Installing PhotonVision on a "normal" RasPi
 The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/installation/sw_install/raspberry-pi.html).
 
-## Configuring the RasPi for read-only booting
+### Configuring the RasPi for read-only booting
 
 The PhotonVision team provides an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi.  In our case, this means *whenever the robot gets turned off* (so... a lot of risk over time).
 
@@ -17,7 +19,7 @@ There are directions for doing this [here](https://medium.com/@andreas.schallwig
    * When creating the read-only and read-write swap command, remove the " ; sudo mount -o remount,ro /boot" part from the parts that say alias and replace it with " ; sudo systemctl daemon-reload"
    * When making the bash.bash_logout file, make sure to add "sudo" before the commands, additionally, omit the "mount -o remount,ro /boot" and add the command "sudo systemctl daemon-reload"
 
-## Additional resources
+### Additional resources
 
 * [How to backup/restore a RasPi SD card](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
   * This is helpful to be able to "snapshot" versions of the RasPi installation as you make progress.  (For example, after initial setup of PhotonVision with an initial pipeline, or after configuring the Pi to automatically boot as read-only, etc.)
@@ -25,7 +27,7 @@ There are directions for doing this [here](https://medium.com/@andreas.schallwig
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
-## Additional software:
+### Additional software:
 
 It was helpful to also install the following software packages (using `sudo apt-get install <PACKAGE_NAME>`):
 
@@ -39,11 +41,11 @@ It was also helpful to set up configurations for the avahi-daemom, which lets yo
 * [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
 * [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html), pointing at port 5800
 
-## Getting rid of boot delays from network manager
+### Getting rid of boot delays from network manager
 
 As discussed in the set-up docs referenced above, installing PhotonVision will also add the "network manager" service to the machine, which will *significantly* slow down the boot process.  The docs talk about how to disable this service, and this is also discussed in a number of places on the net, including [this post on "AskUbuntu"](https://askubuntu.com/questions/972215/a-start-job-is-running-for-wait-for-network-to-be-configured-ubuntu-server-17-1).
 
-## Configuring the Beelink for read-only booting
+### Configuring the Beelink for read-only booting
 
 The docs above talk about how to use "overlayroot" to boot the box in read-only mode in order to keep the SSD from being corrupted in case of an "unexpected power failure", which is *very* important for us since power can fail at any time.  (Specifically, when the robot is turned off.)  However, the "how-to" is a little sketchy.
 
@@ -92,7 +94,13 @@ Notes:
 * We tried following some [guidance on the GRUB2 settings](https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/), and making additional changes to `/etc/default/grub` that would allow us to remember the selected boot configuration, making it a little easier to flip back and forth during testing, etc.  However (as might be expected), booting in read-only mode meant that the last boot mode wasn't saved.
 * Some other settings can be configured in GRUB2, as outlined [here](https://help.ubuntu.com/community/Grub2/Setup#Configuring_GRUB_2).
 
-# Installing PhotonVision on a Romi
+## Installing PhotonVision on an OrangePi
+
+**Scratch notes**
+
+* Default Debian image password: `orangepi`
+
+## Installing PhotonVision on a Romi
 
 Base directions are available [on the PhotonVision site](https://docs.photonvision.org/en/latest/docs/getting-started/installation/install/romi.html)
 
@@ -116,7 +124,7 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
 % sudo chmod a+x /opt/photonvision/photonvision.jar
 ```
 
-# Standard connection info
+## Standard connection info
 * For Gladys:
    * [PhotonVision app](http://10.26.56.24:5800/)
    * SSH as pi@10.26.56.24
@@ -130,7 +138,7 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
    * [PhotonVision app](http://10.0.0.2:5800/#/dashboard)
    * SSH as pi@10.0.0.2
 
-# Additional resources
+## Additional resources
 * [Using PhotonVision in FRC](https://docs.google.com/presentation/d/1jWI084k_ajXSdM9D9Yv7fgtcw47BqAu9SVIZjuO7Lkc/edit#slide=id.p) (presentation from Dec2023 SCRA Academy)
 
 
