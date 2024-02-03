@@ -96,6 +96,7 @@ Notes:
 
 ## Installing PhotonVision on an OrangePi
 
+### Basic outline
 1. Install the [OrangePi PhotonVision image](https://docs.photonvision.org/en/latest/docs/installation/sw_install/orange-pi.html) on an SD card, and boot the OrangePi.
   * Default account is user `pi`, password `raspberry`.
   * Note that the directions provided by PhotonVision indicate that additional steps are needed on an OrangePi **4** that aren't required for an OrangePi **5**.
@@ -108,22 +109,15 @@ Notes:
   * `sudo apt-get dist-upgrade`
   * `sudo reboot`
 4. Install additional packages: `sudo apt-get install net-tools avahi-utils avahi-daemon overlayroot`
-5. 
+5. Set up advertising configurations for the avahi-daemom, which lets you "discover" the computer via [Zero-conf](https://en.wikipedia.org/wiki/Zero-configuration_networking)/[Bonjour](https://en.wikipedia.org/wiki/Zero-configuration_networking#Apple_Bonjour), advertising the following services (and using "%h" for service names):
+  * [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
+  * [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html), pointing at port 5800
 
 
-**Scratch notes**
+### Scratch notes
 
 * Default Debian image password: `orangepi`
-
-
-1. Get a Debian image booting on the OrangePi.  (See the [directions on the OrangePi wiki](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5#Starting_Orange_Pi_5_for_the_first_time).)
-2. Update the system:
-  * `sudo apt-get update`
-  * `sudo apt-get upgrade`
-  * `sudo apt-get dist-upgrade`
-  * `sudo reboot`
-3. Install additional packages: `sudo apt-get install net-tools avahi-utils avahi-daemon overlayroot`
-
+* Directions to get a Debian image booting on the OrangePi are [on the OrangePi wiki](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5#Starting_Orange_Pi_5_for_the_first_time).
 
 ## Installing PhotonVision on a Romi
 
