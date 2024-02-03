@@ -96,6 +96,26 @@ Notes:
 
 ## Installing PhotonVision on an OrangePi
 
+1. Install the [OrangePi PhotonVision image](https://docs.photonvision.org/en/latest/docs/installation/sw_install/orange-pi.html) on an SD card, and boot the OrangePi.
+  * Default account is user `pi`, password `raspberry`.
+  * Note that the directions provided by PhotonVision indicate that additional steps are needed on an OrangePi **4** that aren't required for an OrangePi **5**.
+2. Change default shell to Bash via `chsh`, and type `/usr/bin/bash` when prompted for the new shell.
+  * This will change the default command interface to something that supports arrow keys for history/editing, along with other "niceties".
+  * After changing the shell, you may want to log out and back in again (allowing it to take effect)
+3. Update the system:
+  * `sudo apt-get update`
+  * `sudo apt-get upgrade`
+  * `sudo apt-get dist-upgrade`
+  * `sudo reboot`
+4. Install additional packages: `sudo apt-get install net-tools avahi-utils avahi-daemon overlayroot`
+5. 
+
+
+**Scratch notes**
+
+* Default Debian image password: `orangepi`
+
+
 1. Get a Debian image booting on the OrangePi.  (See the [directions on the OrangePi wiki](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5#Starting_Orange_Pi_5_for_the_first_time).)
 2. Update the system:
   * `sudo apt-get update`
@@ -103,11 +123,6 @@ Notes:
   * `sudo apt-get dist-upgrade`
   * `sudo reboot`
 3. Install additional packages: `sudo apt-get install net-tools avahi-utils avahi-daemon overlayroot`
-
-
-**Scratch notes**
-
-* Default Debian image password: `orangepi`
 
 
 ## Installing PhotonVision on a Romi
