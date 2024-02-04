@@ -2,7 +2,7 @@
 
 In 2024, we decided to switch from using a Raspberry Pi to using a mini PC, specifically a [Beelink S12](https://www.amazon.com/dp/B0BVLS7ZHP).
 
-* [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
+* [External documentation outlining setup and physical hardening](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
 ### Additional software:
 
