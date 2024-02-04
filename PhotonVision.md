@@ -1,29 +1,3 @@
-# PhotonVision setup
-
-## Installing PhotonVision on a "normal" RasPi
-The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/installation/sw_install/raspberry-pi.html).
-
-### Configuring the RasPi for read-only booting
-
-The PhotonVision team provides an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi.  In our case, this means *whenever the robot gets turned off* (so... a lot of risk over time).
-
-The solution is to update the OS configuration (preferably _after_ the camera/pipeline is fully in place) so that it will default to booting in a way that the filesystem is treated as read-only data.
-
-There are directions for doing this [here](https://medium.com/@andreas.schallwig/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
-
-**Notes:**
-* The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH (e.g., using "Putty" to connect to "photonvision.local" as user "pi", password "raspberry"). The easiest way to do this is to go to one of the monitors, unplug the mouse, keyboard, hdmi, and ethernet cable and plug them all into the raspberry pi. Then plug the power in (micro usb or usb c)
-* *Because* this process is complex, it's a **very** good idea to make a backup image of the RasPi's SD card before you get started (so, capturing any initial PhotonVision pipelines, etc.), and after you've got everything working (so that you can quickly deploy a replacement image if things happen like your RasPi's SD card getting physically damaged; "ask us how we know!").
-* When asked to edit a file, using "sudo nano [insert file locations]" and make the required edits
-* Corrections to the tutorial (**Check here if anything is spitting back errors**): 
-   * When creating the read-only and read-write swap command, remove the " ; sudo mount -o remount,ro /boot" part from the parts that say alias and replace it with " ; sudo systemctl daemon-reload"
-   * When making the bash.bash_logout file, make sure to add "sudo" before the commands, additionally, omit the "mount -o remount,ro /boot" and add the command "sudo systemctl daemon-reload"
-
-### Additional resources
-
-* [How to backup/restore a RasPi SD card](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
-  * This is helpful to be able to "snapshot" versions of the RasPi installation as you make progress.  (For example, after initial setup of PhotonVision with an initial pipeline, or after configuring the Pi to automatically boot as read-only, etc.)
-
 # Setting up PhotonVision on a Mini PC
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
@@ -118,6 +92,32 @@ Notes:
 
 * Default Debian image password: `orangepi`
 * Directions to get a Debian image booting on the OrangePi are [on the OrangePi wiki](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5#Starting_Orange_Pi_5_for_the_first_time).
+
+# PhotonVision setup
+
+## Installing PhotonVision on a "normal" RasPi
+The basic installation process for the a "stock" image running on a Raspberry Pi can be found [on the PhotonVision web site](https://docs.photonvision.org/en/latest/docs/installation/sw_install/raspberry-pi.html).
+
+### Configuring the RasPi for read-only booting
+
+The PhotonVision team provides an image that is configured to boot as a "read/writable" image.  This is great for initial set-up/configuration of the pipeline, but it risks corrupting the filesystem if power is unexpectedly cut to the Raspberry Pi.  In our case, this means *whenever the robot gets turned off* (so... a lot of risk over time).
+
+The solution is to update the OS configuration (preferably _after_ the camera/pipeline is fully in place) so that it will default to booting in a way that the filesystem is treated as read-only data.
+
+There are directions for doing this [here](https://medium.com/@andreas.schallwig/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
+
+**Notes:**
+* The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH (e.g., using "Putty" to connect to "photonvision.local" as user "pi", password "raspberry"). The easiest way to do this is to go to one of the monitors, unplug the mouse, keyboard, hdmi, and ethernet cable and plug them all into the raspberry pi. Then plug the power in (micro usb or usb c)
+* *Because* this process is complex, it's a **very** good idea to make a backup image of the RasPi's SD card before you get started (so, capturing any initial PhotonVision pipelines, etc.), and after you've got everything working (so that you can quickly deploy a replacement image if things happen like your RasPi's SD card getting physically damaged; "ask us how we know!").
+* When asked to edit a file, using "sudo nano [insert file locations]" and make the required edits
+* Corrections to the tutorial (**Check here if anything is spitting back errors**): 
+   * When creating the read-only and read-write swap command, remove the " ; sudo mount -o remount,ro /boot" part from the parts that say alias and replace it with " ; sudo systemctl daemon-reload"
+   * When making the bash.bash_logout file, make sure to add "sudo" before the commands, additionally, omit the "mount -o remount,ro /boot" and add the command "sudo systemctl daemon-reload"
+
+### Additional resources
+
+* [How to backup/restore a RasPi SD card](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
+  * This is helpful to be able to "snapshot" versions of the RasPi installation as you make progress.  (For example, after initial setup of PhotonVision with an initial pipeline, or after configuring the Pi to automatically boot as read-only, etc.)
 
 ## Installing PhotonVision on a Romi
 
