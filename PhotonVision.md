@@ -1,4 +1,7 @@
 # Setting up PhotonVision on a Mini PC
+
+In 2024, we decided to switch from using a Raspberry Pi to using a mini PC, specifically a [Beelink S12](https://www.amazon.com/dp/B0BVLS7ZHP).
+
 * [External documentation](https://docs.google.com/document/d/1lOSzG8iNE43cK-PgJDDzbwtf6ASyf4vbW8lQuFswxzw/edit#heading=h.an3vavbx1wdo)
 
 ### Additional software:
@@ -10,7 +13,7 @@ It was helpful to also install the following software packages (using `sudo apt-
 * avahi-daemon
 * overlayroot
 
-It was also helpful to set up configurations for the avahi-daemom, which lets you "discover" the computer via [Zero-conf](https://en.wikipedia.org/wiki/Zero-configuration_networking)/[Bonjour](https://en.wikipedia.org/wiki/Zero-configuration_networking#Apple_Bonjour), advertising the following services (and using "%h" for service names):
+We subsequently set up configurations for the avahi-daemom, which lets you "discover" the computer via [Zero-conf](https://en.wikipedia.org/wiki/Zero-configuration_networking)/[Bonjour](https://en.wikipedia.org/wiki/Zero-configuration_networking#Apple_Bonjour), advertising the following services (and using "%h" for service names):
 
 * [for SSH](https://github.com/avahi/avahi/blob/master/avahi-daemon/ssh.service)
 * [for http](https://sosheskaz.github.io/tutorial/2016/09/26/Avahi-HTTP-Service.html), pointing at port 5800
