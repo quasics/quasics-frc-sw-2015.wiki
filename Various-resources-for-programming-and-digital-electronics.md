@@ -9,11 +9,13 @@
 <hr />
 
 # Learning!
-* [Version control (Subversion)](Version-control)
-* [Learning basic C++ programming](C---Programming)
+* Learning (very) basic programming (or, "How to become dangerous")
+   * [C++](C---Programming)
+   * [Java](Java-Programming)
 * [Arduino information](Arduino-information)
 * [Digital electronics](Digital-electronics-resources)
 * [PID control](PID-control)
+* [Version control (Subversion)](Version-control)
 
 <hr />
 
