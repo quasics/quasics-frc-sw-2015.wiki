@@ -11,6 +11,25 @@ The solution is to update the OS configuration (preferably _after_ the camera/pi
 
 There are directions for doing this [here](https://medium.com/@andreas.schallwig/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79), along with information on how to temporarily make the image "writeable" if changes are required (e.g., new versions of the PhotonVision software, updating the camera configuration, etc.).
 
+### Step By Step Process:
+
+**Step 1:** Download current version of photon vision from [here](https://docs.photonvision.org/en/latest/docs/installation/sw_install/raspberry-pi.html)
+
+**Step 2:** With the SD card in the computer, use something like [Balena Etcher](https://github.com/balena-io/etcher/releases/tag/v1.18.11) to flash the SD card from the raspberry Pi with the current image.
+
+**Step 3:** Put the MicroSD card back into the raspberry pi, then configure the pipelines using the web interface.  (This should be available [here](http://photonvision.local:5800/#/dashboard) when you're on the same network as the RasPi, so make sure you're connected to the robot and the raspberry pi is also connected before opening this link.)  This will let you get the camera set up, resolution, apriltag family, etc. This _can_ be changed later, if needed, but it's easier to do before putting the Pi into read-only mode by default.
+
+**Step 4:** Disconnect the raspberry pi from the robot's networ, and connect it to a monitor with a mouse, keyboard, ethernet, HDMI, and power.
+
+**Step 5:** Follow [the website guide](https://medium.com/@andreas.schallwig/make-your-raspberry-pi-file-system-read-only-raspbian-buster-c558694de79) to configure it for read-only mode, as well as the optional "ro/rw" switcher thing.
+* Note, use 'sudo nano [insert file name here]' to open and edit a file. Make the changes, then hit ctrl+o, enter, then ctrl+x to save then exit.
+* To log onto the Pi, use the username "pi" and the password "raspberry".
+
+**Step 6:** Once everything is working, [MAKE A CLONE AND SAVE IT](https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card). This is a tedious process, so saving yourself the pain of redoing all that makes reimaging it much easier.(You will need another img file to clone the current file, you can download a new raspberry pi image from the GitHub and then overwrite it in said cloning software)
+
+**Step 7:** If you needed to adjust the pipeline after setting up read-only mode, connect to the raspberry pi through the robot, then log onto it using PuTTY to set the pi to read-write mode before making your changes then returning it to read-only mode. If the changes are major, consider cloning the sd card again just to be safe. 
+
+
 **Notes:**
 * The process of configuring the Pi to boot in read-only mode is somewhat complex (lots of steps).  You'll need to have the Pi plugged into a network with Internet access, and it's easiest if you can have both a keyboard/monitor connected to it (for console access) *and* can connect to it via SSH (e.g., using "Putty" to connect to "photonvision.local" as user "pi", password "raspberry"). The easiest way to do this is to go to one of the monitors, unplug the mouse, keyboard, hdmi, and ethernet cable and plug them all into the raspberry pi. Then plug the power in (micro usb or usb c)
 * *Because* this process is complex, it's a **very** good idea to make a backup image of the RasPi's SD card before you get started (so, capturing any initial PhotonVision pipelines, etc.), and after you've got everything working (so that you can quickly deploy a replacement image if things happen like your RasPi's SD card getting physically damaged; "ask us how we know!").
