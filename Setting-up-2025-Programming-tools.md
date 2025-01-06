@@ -1,5 +1,3 @@
-# Setting up programming tools for the 2025 season
-
 **THIS IS A WORK IN PROGRESS**
 
 ## Overview
