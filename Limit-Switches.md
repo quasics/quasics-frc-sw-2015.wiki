@@ -15,3 +15,4 @@ Connect the black/brown wire to the "ground" port on the switch, and then the wh
 ### Resources
 * [WPI documentation for proximity switches](https://docs.wpilib.org/en/stable/docs/hardware/sensors/proximity-switches.html)
 * [Article from FRC Programming Done Right](https://frc-pdr.readthedocs.io/en/latest/motors/limitswitch.html) - covers not only programming, but also how to wire them to a Rio, or directly to several types of motors
+* [CD post about elevators and limit switches](https://www.chiefdelphi.com/t/elevator-with-limit-switch/483231)
