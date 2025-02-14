@@ -113,6 +113,10 @@ Notes:
 * We tried following some [guidance on the GRUB2 settings](https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/), and making additional changes to `/etc/default/grub` that would allow us to remember the selected boot configuration, making it a little easier to flip back and forth during testing, etc.  However (as might be expected), booting in read-only mode meant that the last boot mode wasn't saved.
 * Some other settings can be configured in GRUB2, as outlined [here](https://help.ubuntu.com/community/Grub2/Setup#Configuring_GRUB_2).
 
+### Additional information
+
+* Per Beelink's technical support, the barrel jack size for the power interface is 5.5mm x 2.5mm.
+
 ## Installing PhotonVision on an OrangePi
 
 ### Basic outline
