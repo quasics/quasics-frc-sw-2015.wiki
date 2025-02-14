@@ -90,9 +90,9 @@ linux_entry "${OS} (test)" "${version}" simple \
 # mhealy: End of second (custom) option
 ```
   * **Confirmation steps:** on reboot, the computer should include a new boot configuration ("Ubuntu (test)") in the menu.  Selecting this option should boot normally.
-3. Change the `GRUB_CMDLINE_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="quiet splash"`
+3. Change the `GRUB_CMDLINE_LINUX_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="quiet splash"`
   * **Confirmation steps:** on reboot, boot using the configuration you've added.  The boot should run normally, but nearly all of the messages displayed during the boot should be hidden.
-4. Change the `GRUB_CMDLINE_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="overlayroot=\"tmpfs:swap=1,recurse=0\""`
+4. Change the `GRUB_CMDLINE_LINUX_EXTRA` variable in `/etc/default/grub` to be: `export GRUB_CMDLINE_LINUX_EXTRA="overlayroot=\"tmpfs:swap=1,recurse=0\""`
   * **Confirmation steps:** on reboot, boot using the configuration you've added.  Log on, and create a test file (can be empty) in your home directory.  Reboot (again, using the new configuration), log on, and confirm that the test file isn't there.
 5. Make some final changes to the configuration files:<br/>
 Change the `GRUB_DEFAULT` variable in `/etc/default/grub` to be:<br/>
