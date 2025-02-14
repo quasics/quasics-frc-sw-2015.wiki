@@ -82,7 +82,7 @@ GRUB_TIMEOUT=3
 ```
 export GRUB_CMDLINE_LINUX_EXTRA=""
 ```
-Changes to `/etc/default/grub`:<br/>
+Changes to `/etc/grub.d/10_linux`:<br/>
 ```
 # mhealy: Start of second (custom) option
 linux_entry "${OS} (test)" "${version}" simple \
