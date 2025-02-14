@@ -117,6 +117,7 @@ Notes:
 
 * Per Beelink's technical support, the barrel jack size for the power interface is 5.5mm x 2.5mm.
 * Configuring a [Beelink EQ* for autoboot on power-on](https://www.reddit.com/r/BeelinkOfficial/comments/13lqrz4/beelink_eq12_eq12pro_how_to_set_auto_power_on/)
+* If someone accidentally installs/enables a graphical login, this can significantly impact the machine's performance.  Be sure to switch it back to a "multi-user" default ([resource 1](https://www.linuxuprising.com/2020/01/how-to-boot-to-console-text-mode-in.html), [resource 2](https://www.linuxquestions.org/questions/debian-26/how-do-i-disable-x-at-boot-time-so-that-the-system-boots-in-text-mode-4175630991/))
 
 ## Installing PhotonVision on an OrangePi
 
