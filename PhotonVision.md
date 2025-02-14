@@ -116,6 +116,7 @@ Notes:
 ### Additional information
 
 * Per Beelink's technical support, the barrel jack size for the power interface is 5.5mm x 2.5mm.
+* Configuring a [Beelink EQ* for autoboot on power-on](https://www.reddit.com/r/BeelinkOfficial/comments/13lqrz4/beelink_eq12_eq12pro_how_to_set_auto_power_on/)
 
 ## Installing PhotonVision on an OrangePi
 
