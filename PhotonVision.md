@@ -185,7 +185,7 @@ Based on Mr. Healy's experiments with the process outlined above, there appear t
 ## Additional resources
 * [Using PhotonVision in FRC](https://docs.google.com/presentation/d/1jWI084k_ajXSdM9D9Yv7fgtcw47BqAu9SVIZjuO7Lkc/edit#slide=id.p) (presentation from Dec2023 SCRA Academy)
 
-## Setting up image streams on the driver's station
+# Setting up image streams on the driver's station
 
 This should simply be a matter of:
 * Bringing up Shuffleboard on the driver's station
@@ -195,11 +195,10 @@ This should simply be a matter of:
 
 **Worst-case** scenario, you can also try opening a web browser and pointing it at either the [raw image stream](http://photonvision.local:1181/) or the [processed stream](http://photonvision.local:1182/), and then adjusting windows on the laptop to suit the drive team's needs.
 
-### Trouble-shooting
+## Trouble-shooting
 
 * If the Camera Server list is empty:
   * Make sure that the coprocessor running PhotonVision is actually running.
   * Make sure that PhotonVision is _running_ on the coprocessor (e.g., try connecting to http://photonvision.local:5800, assuming that the coprocessor's hostname _is_ "photonvision").
   * Make sure that the camera(s) are detected, and the image streams are active (e.g., by checking the main page for PhotonVision on the coprocessor, or browsing the streams directly).
   * Check the configuration settings in PhotonVision, and make sure that the team number is configured.  (If it isn't, then PhotonVision won't "know" what robot to connect to in order to publish the information.)
-
