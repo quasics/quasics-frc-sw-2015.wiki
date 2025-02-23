@@ -13,7 +13,7 @@ There are directions for doing this [here](https://medium.com/@andreas.schallwig
 
 ### Step By Step Process:
 
-**Step 1:** Download current version of photon vision from [here](https://docs.photonvision.org/en/latest/docs/installation/sw_install/raspberry-pi.html)
+**Step 1:** Download current version of photon vision from [here](https://github.com/PhotonVision/photonvision/releases) - select the most recent revision -> assets -> "photonvision-vXXXX.XX.X-linuxarm64_RaspberryPi.img.xz
 
 **Step 2:** With the SD card in the computer, use something like [Balena Etcher](https://github.com/balena-io/etcher/releases/tag/v1.18.11) to flash the SD card from the raspberry Pi with the current image.
 
@@ -37,6 +37,17 @@ There are directions for doing this [here](https://medium.com/@andreas.schallwig
 * Corrections to the tutorial (**Check here if anything is spitting back errors**): 
    * When creating the read-only and read-write swap command, remove the " ; sudo mount -o remount,ro /boot" part from the parts that say alias and replace it with " ; sudo systemctl daemon-reload"
    * When making the bash.bash_logout file, make sure to add "sudo" before the commands, additionally, omit the "mount -o remount,ro /boot" and add the command "sudo systemctl daemon-reload"
+
+### Configuring the BeeLink for Smart Dashboard configuration
+- Once the Bee Link is configured (TODO: How was this done?), connect it to the roboRio. Connect to [http://photonvision.local:5800/#/dashboard](http://photonvision.local:5800/#/dashboard). Note that if you put in `https://`, you will likely get a security warning. This is because the photon vision setup does not provide secure HTTP, so the browser tries to protect you from treating it like a secure website. (By putting `http://` we are telling the browser that we do not expect the website to be secure/encrypted). 
+- Go to the "Camera Matching" tab to activate the connected cameras. 
+- Go to the "Settings" tab to import old settings (These are checked into Git for 2025 [here](https://github.com/quasics/quasics-frc-sw-2015/blob/master/Quasics2025Code/photonvision-settings-export.zip).), or export current settings (Please check them into git!)
+- If it is not connecting to the smart dashboard, check that your "Team Number/Network Tables address" is set to 2656.
+![Screenshot](https://github.com/user-attachments/assets/01aa369a-a468-43dd-aa1e-0c56c80871fe)
+
+
+
+
 
 ### Additional resources
 
