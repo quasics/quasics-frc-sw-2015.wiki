@@ -81,7 +81,7 @@ The docs above talk about how to use "overlayroot" to boot the box in read-only 
 
 What Mr. Healy has done on our box for 2024 is outlined below.  (Note: at each step along the way, the changes were tested by re-running `sudo update-grub` and then rebooting the box and performing the specified confirmation steps.)
 
-1. Update `/etc/defaults/grub` with the following settings:<br/>
+1. Update `/etc/default/grub` with the following settings:<br/>
 ```
 # timeout styles: hidden (default on install), menu, countdown
 GRUB_TIMEOUT_STYLE=menu
@@ -110,7 +110,7 @@ Change the `GRUB_DEFAULT` variable in `/etc/default/grub` to be:<br/>
 ```
 GRUB_DEFAULT=1   # Default to the read-only configuration (#2 in the list)
 ```
-Change the line in `/etc/default/grub` that generates the new configuration to:<br/>
+Change the line in `/etc/grub.d/10_linux` that generates the new configuration to:<br/>
 ```
 # mhealy: Start of second (custom) option
 linux_entry "${OS} (read-only)" "${version}" simple \
