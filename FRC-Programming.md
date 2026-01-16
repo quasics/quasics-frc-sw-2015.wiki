@@ -1,7 +1,7 @@
 # Setting up tools and getting the code
 ## Current instructions
-   * 2025 season:
-     * [In-team instructions for software setup](https://github.com/quasics/quasics-frc-sw-2015/wiki/Setting-up-2025-Programming-tools)
+   * 2026 season:
+     * [In-team instructions for software setup](https://github.com/quasics/quasics-frc-sw-2015/wiki/Setting-up-2026-Programming-tools)
       * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html).
 
 ## Other versions
