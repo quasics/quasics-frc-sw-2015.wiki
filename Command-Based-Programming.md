@@ -1,4 +1,7 @@
 # Command Based Programming
+
+**Note:** The following discussion is from when the team was still using C++ as our language when programming the robots.  As a result, some pieces should be updated to reflect language-specific differences (e.g., "`bool IsFinished()`" in C++ would be "`public void isFinished()`" in Java), while others need to reflect changes to WPILib (e.g., the handling of sequential/parallel command groups).
+
 ![Chain of command](https://angrystaffofficer.files.wordpress.com/2015/09/wpid-wp-1442686042167.jpg)
 
 Command Based programming is a method of developing your robot's code with built-in [Abstraction Layers](https://en.wikipedia.org/wiki/Abstraction_layer), officially supported and designed by FIRST to be easy to set up, develop, and implement. Used by Quasics from the 2016 season, [FIRST Stronghold](https://en.wikipedia.org/wiki/FIRST_Stronghold) with our robot, Dante, and has been used since.
