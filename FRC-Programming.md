@@ -3,6 +3,7 @@
    * 2026 season:
      * [In-team instructions for software setup](https://github.com/quasics/quasics-frc-sw-2015/wiki/Setting-up-2026-Programming-tools)
       * Instructions from FIRST on installing the tools are available on [[http://docs.wpilib.org]], beginning [here](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/offline-installation-preparations.html).
+   * A list of [software to consider for broader FRC use](Software-to-consider-for-FRC), including for the driver station laptops.
 
 ## Other versions
 The following instructions are for other versions of the tools/IDE.  **DO NOT USE THESE FOR 2024 CODING** unless you really know what you're doing (and even then, talk to Matt first).
