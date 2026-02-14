@@ -1,5 +1,7 @@
 _Combining several pages to make them easy to find. Raymond Healy compiled the information_
 
+## TODO: Comparison table
+
 # Jaguar (Motor Controller)
 
 ![](http://www.vexrobotics.com/media/catalog/product/cache/11/image/296x/5e06319eda06f020e43594a9c230972d/2/1/217-3367-jaguar-motor-controller-a.jpeg)
