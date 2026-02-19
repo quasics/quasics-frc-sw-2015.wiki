@@ -33,4 +33,5 @@ This is a fast, generally simple approach, but is also less precise than using S
 
 # Caveats
 * The preceding assumes that we're using onboard closed-loop control of a SparkMax, vs. other motors or the WPILib's `PIDController`.  Adjust accordingly if that assumption is broken.
+  * For example, for information on tuning a flywheel using a CTRE TalonFX controller, you'd want to look at their documentation on [SysId integration](https://v6.docs.ctr-electronics.com/en/latest/docs/api-reference/wpilib-integration/sysid-integration/index.html) and [extracting signal logs](https://v6.docs.ctr-electronics.com/en/latest/docs/tuner/tools/log-extractor.html).
 * Using onboard closed-loop control is usually _much_ better than using the WPILib controller, simply because it will be **much** more responsive to external changes (e.g., due to the flywheel actually starting to move something) because of its faster cycle time (e.g., 1000x per second with a SparkMax vs. ~50x per second with WPILib).
