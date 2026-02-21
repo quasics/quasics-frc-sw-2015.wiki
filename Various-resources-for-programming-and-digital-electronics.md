@@ -12,7 +12,7 @@
 * Learning (very) basic programming (or, "How to become dangerous")
    * [C++](C---Programming)
    * [Java](Java-Programming)
-* [Arduino information](Arduino-information)
+* [Github Account Setup](https://github.com/quasics/quasics-frc-sw-2015/wiki/Creating-a-GitHub-account)
 * [Digital electronics](Digital-electronics-resources)
 * [PID control](PID-control)
 * [Version control (Subversion)](Version-control)
