@@ -1,6 +1,6 @@
 # Important stuff during build season
 * [FRC (RoboRio) programming](FRC-Programming)
-* [Arduino programming environment set-up](Setting-up-for-competition-oriented-Arduino-programming)
+* [WPILib]()
 * [Robot SysAdmin information](SysAdmin-information)
 
 ## Build season-specific
@@ -14,7 +14,6 @@
    * [Java](Java-Programming)
 * [Github Account Setup](https://github.com/quasics/quasics-frc-sw-2015/wiki/Creating-a-GitHub-account)
 * [Digital electronics](Digital-electronics-resources)
-* [PID control](PID-control)
 * [Version control (Subversion)](Version-control)
 
 <hr />
