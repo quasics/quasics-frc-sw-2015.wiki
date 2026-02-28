@@ -18,10 +18,8 @@ Addressable LEDs (like the WS2811) allow us to control every single light indivi
 
 ## 🔌 Wiring Procedure
 
-
-
 ### 1. High-Power Circuit (PDH)
-The LEDs get their "juice" directly from the PDH because they draw more current than the RoboRIO can handle.
+The LEDs get their power directly from the PDH because they draw more current (and voltage) than the RoboRIO can manage.
 
 1. **Identify Polarity:** Find the **12V (+)** and **GND (-)** wires on your LED strip.
 2. **PDH Connection:**
@@ -41,7 +39,7 @@ To tell the LEDs what color to be, we use a PWM signal. This requires a "Common 
    * Connect the **White/Yellow** PWM wire to the **DI (Data In)** wire on the LED strip.
 4. **Establish Common Ground:**
    * Splice the **Black** PWM wire into the **GND** line of the LED strip. 
-   * *Note: The LED strip GND is now connected to both the PDH and the RoboRIO. This is necessary so the signal has a reference point.*
+   * *Note: The LED strip GND is now connected to both the PDH and the RoboRIO. This is necessary (and safe) so the signal has a reference point.*
 
 ---
 
