@@ -26,7 +26,7 @@ Using a USB power bank is a great way to power LED strips without taxing the rob
 1. Connect the **USB Red (5V)** wire to the LED strip's **5V / V+** wire.
 2. Connect the **USB Black (GND)** wire to the LED strip's **GND** wire.
 
-### 3. Logic & Common Ground (The "Secret Sauce")
+### 3. Logic & Common Ground
 1. **The Signal:** Connect the **White/Yellow** PWM wire from the RoboRIO to the **DI (Data In)** on the strip.
 2. **The Shared Ground:** Take the **Black** PWM wire from the RoboRIO and splice it into the same **GND** connection where the USB Black wire meets the LED strip.
    * *This links the USB battery's ground to the RoboRIO's ground, allowing the signal to flow correctly.*
