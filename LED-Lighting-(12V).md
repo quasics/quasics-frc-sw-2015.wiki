@@ -7,55 +7,67 @@ Addressable LEDs (like the WS2811) allow us to control every single light indivi
 
 ---
 
-## 🛠️ Required Components
-* **LED Strip:** 12V Addressable (WS2811 or equivalent).
-* **Power Source:** REV Power Distribution Hub (PDH).
-* **Controller:** RoboRIO 2.0 (Any open PWM port).
-* **Fuse:** 5A or 10A ATO Fuse.
-* **Connectors:** WAGO terminals (for PDH) and a sacrificed PWM cable.
+## 🔌 Wiring Procedure
+
+### 🔍 Step 1: Identify Your Strip
+
+| Feature | **Legacy 12V (WS2811)** | **Modern 12V (REV/GS8208)** |
+| :--- | :--- | :--- |
+| **Cut Points** | Every 3 LEDs (approx. 2 inches) | **Every 1 LED** |
+| **Granularity** | 3 LEDs = 1 Pixel (Grouped) | 1 LED = 1 Pixel (Individual) |
+| **Appearance** | Large black IC chips every 3 LEDs | Tiny ICs inside or next to every LED |
+
+---
+
+### 🛠️ Required Components
+* **12V LED Strip** (Identify type above).
+* **REV Power Distribution Hub (PDH)**.
+* **RoboRIO 2.0** (Any PWM port).
+* **5A ATO Fuse**.
+* **Sacrificed PWM Cable** (3-wire).
 
 ---
 
 ## 🔌 Wiring Procedure
 
-### 1. High-Power Circuit (PDH)
-The LEDs get their power directly from the PDH because they draw more current (and voltage) than the RoboRIO can manage.
+### 1. PDH Power
+1. **Connect 12V (Red):** Insert the strip's 12V wire into a positive WAGO terminal on the PDH.
+2. **Connect GND (Black):** Insert the strip's Ground wire into the negative WAGO terminal.
+3. **Fuse:** Insert a **5A fuse** into the corresponding PDH slot.
 
-1. **Identify Polarity:** Find the **12V (+)** and **GND (-)** wires on your LED strip.
-2. **PDH Connection:**
-   * Connect the **12V (Red)** wire to a positive WAGO terminal on the PDH.
-   * Connect the **GND (Black)** wire to the corresponding negative terminal.
-3. **Fuse:** Insert a **5A or 10A fuse** into the slot corresponding to the WAGO terminal you used.
+### 2. RoboRIO Data (The "Brain")
+1. **The Safety Cut:** Take your PWM cable and **CUT THE RED (5V) WIRE**. Tape it back or heat-shrink it. **Do not connect this to the 12V strip.**
+2. **Signal:** Connect the **White/Yellow** PWM wire to the **DI (Data In)** pad on the strip.
+3. **Common Ground:** Splice the **Black** PWM wire into the **GND** line of the LED strip. 
+   * *Note: The strip GND is now shared between the PDH and the RoboRIO.*
 
-### 2. Data & Logic Circuit (RoboRIO)
-To tell the LEDs what color to be, we use a PWM signal. This requires a "Common Ground" to work correctly.
+---
 
-1. **Prepare the PWM Cable:** Take a standard 3-wire PWM cable.
-    * **White/Yellow:** Signal Wire.
-    * **Black:** Ground Wire.
-    * **Red:** 5V Power Wire (**DO NOT USE**).
-2. **The "Safety Cut":** Cut the **Red wire** on the PWM cable and pull it back or cover it with heat shrink. **Never connect this to the 12V strip.**
-3. **Splice the Data Line:**
-   * Connect the **White/Yellow** PWM wire to the **DI (Data In)** wire on the LED strip.
-4. **Establish Common Ground:**
-   * Splice the **Black** PWM wire into the **GND** line of the LED strip. 
-   * *Note: The LED strip GND is now connected to both the PDH and the RoboRIO. This is necessary (and safe) so the signal has a reference point.*
+## ✂️ Cutting & Sizing
+
+### For Legacy 12V (3-LED Groups):
+* You **MUST** only cut on the copper pads located every three LEDs. 
+* If you cut between LEDs within a group, that entire 3-LED segment will die.
+
+### For Modern 12V (Individual Pixels):
+* You can cut on the copper pads between **any two LEDs**. 
+* This allows for much more precise lengths for mounting on robot frames.
 
 ---
 
 ## 📌 Wiring Reference Table
 
-| LED Strip Wire | Destination | Notes |
+| LED Strip Wire | Connects To | Notes |
 | :--- | :--- | :--- |
-| **12V (V+)** | PDH Positive (+) | Main power source. |
-| **GND (-)** | PDH Negative (-) **AND** PWM Black | Essential for a stable signal. |
-| **Data (DI)** | RoboRIO PWM Signal (White/Yellow) | Controls the patterns. |
-| **DO NOT CONNECT** | RoboRIO PWM 5V (Red) | **Keep this disconnected to prevent damage.** |
+| **12V (V+)** | PDH Positive (+) | Power source. |
+| **GND (-)** | PDH Negative (-) **AND** PWM Black | **Crucial for signal stability.** |
+| **Data (DI)** | RoboRIO PWM Signal (White) | High-resolution instructions. |
+| **CUT & SEAL** | RoboRIO PWM 5V (Red) | **PREVENTS ROBORIO DESTRUCTION.** |
 
 ---
 
 ## ✅ Pre-Flight Checklist
-* [ ] **Direction Check:** Is the PWM cable connected to the "Data In" end of the strip? (Look for the arrows pointing away from the wires).
-* [ ] **Voltage Check:** Did you use a 12V PDH port and not a 5V/VRM port?
-* [ ] **Isolation Check:** Is the Red PWM wire safely tucked away and not touching anything?
-* [ ] **Secure Fit:** Give every wire a "tug test" to ensure they are seated firmly in the terminals.
+* [ ] **Identify:** Did you confirm if your strip is 1-LED or 3-LED granularity?
+* [ ] **Isolation:** Is the Red PWM wire cut and unable to touch any metal?
+* [ ] **Direction:** Is the data entering at the "Tail" of the arrow on the strip?
+* [ ] **Tug Test:** Give every wire a gentle pull to ensure it’s secure in the WAGO or crimp.
