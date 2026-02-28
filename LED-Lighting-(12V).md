@@ -24,8 +24,9 @@ Addressable LEDs (like the WS2811) allow us to control every single light indivi
 The LEDs get their "juice" directly from the PDH because they draw more current than the RoboRIO can handle.
 
 1. **Identify Polarity:** Find the **12V (+)** and **GND (-)** wires on your LED strip.
-2. **PDH Connection:** * Connect the **12V (Red)** wire to a positive WAGO terminal on the PDH.
-    * Connect the **GND (Black)** wire to the corresponding negative terminal.
+2. **PDH Connection:**
+   * Connect the **12V (Red)** wire to a positive WAGO terminal on the PDH.
+   * Connect the **GND (Black)** wire to the corresponding negative terminal.
 3. **Fuse:** Insert a **5A or 10A fuse** into the slot corresponding to the WAGO terminal you used.
 
 ### 2. Data & Logic Circuit (RoboRIO)
@@ -36,10 +37,11 @@ To tell the LEDs what color to be, we use a PWM signal. This requires a "Common 
     * **Black:** Ground Wire.
     * **Red:** 5V Power Wire (**DO NOT USE**).
 2. **The "Safety Cut":** Cut the **Red wire** on the PWM cable and pull it back or cover it with heat shrink. **Never connect this to the 12V strip.**
-3. **Splice the Data Line:** * Connect the **White/Yellow** PWM wire to the **DI (Data In)** wire on the LED strip.
+3. **Splice the Data Line:**
+   * Connect the **White/Yellow** PWM wire to the **DI (Data In)** wire on the LED strip.
 4. **Establish Common Ground:**
-    * Splice the **Black** PWM wire into the **GND** line of the LED strip. 
-    * *Note: The LED strip GND is now connected to both the PDH and the RoboRIO. This is necessary so the signal has a reference point.*
+   * Splice the **Black** PWM wire into the **GND** line of the LED strip. 
+   * *Note: The LED strip GND is now connected to both the PDH and the RoboRIO. This is necessary so the signal has a reference point.*
 
 ---
 
