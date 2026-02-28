@@ -35,7 +35,8 @@ If we want a long strip (e.g., 50+ LEDs), we have to "inject" power from multipl
 ### How to Segment:
 1. **Data & Ground stay continuous:** The **Data (DI)** and **GND** wires run the entire length of the strip.
 2. **Break the 5V Line:** Cut the **5V (Red)** copper trace or wire between LED #25 and LED #26. 
-3. **Independent Power:** * **VRM #1** powers the 5V line for LEDs 1–25.
+3. **Independent Power:**
+   * **VRM #1** powers the 5V line for LEDs 1–25.
    * **VRM #2** powers the 5V line for LEDs 26–50.
 4. **Shared Signal:** The RoboRIO PWM signal still starts at LED #1 and flows through the entire strip.
 
