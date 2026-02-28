@@ -73,5 +73,5 @@ The biggest "gotcha" here is that the power bank is a floating power source. Sin
 
 ## Other wiki content
 * [LED Lighting (12V)](https://github.com/quasics/quasics-frc-sw-2015/wiki/LED-Lighting-(12V))
-* [LED Lighting (5V, using strap-on power](https://github.com/quasics/quasics-frc-sw-2015/wiki/LED-Lighting-(5V,-using-strap%E2%80%90on-power))
+* [LED Lighting (5V, using strap-on power)](https://github.com/quasics/quasics-frc-sw-2015/wiki/LED-Lighting-(5V,-using-strap%E2%80%90on-power))
 * [LED Lighting (5V, using robot power)](https://github.com/quasics/quasics-frc-sw-2015/wiki/LED-Lighting-(5V,-using-robot-power))
