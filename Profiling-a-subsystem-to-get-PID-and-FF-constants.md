@@ -93,7 +93,8 @@ If your turret is capable of spinning 360° (using a slip ring), you should enab
 
 This uses the same general technique as profiling a flywheel or drivebase, but there are a few key differences that you need to keep in mind.
 
-### Mechanical limits (the "rip" risk)
+### Things of which you should be aware
+#### Mechanical limits (the "rip" risk)
 Most turrets are not continuous 360° rotations. SysId works by sending voltage pulses to the motor, and during the Quasistatic test, the motor will move slowly but steadily.
 
 The danger here is that if you don't stop the test in time, the motor will drive the turret straight into its hard stops, potentially stripping gears or snapping the wiring harness.
@@ -104,7 +105,7 @@ Addressing this risk:
 * Set the Step Voltage in SysId to a low value so the turret doesn't move too fast to react.
 * Have someone ready at the spacebar (emergency stop) on the laptop.
 
-### Directional bias (the "wire drag" problem)
+#### Directional bias (the "wire drag" problem)
 
 Unlike a drivetrain, a turret often requires more force to turn in one direction than the other because of the resistance of the wire bundle.
 
@@ -112,7 +113,7 @@ The issue here is that if you only profile in one direction, your `kS` (static f
 
 To address this, you'll want to bear in mind that SysId typically runs tests in both forward and reverse. Ensure your wires are routed exactly as they will be during a match. If the "pull" from the wires is significant, you may need to take the average of both directions or use the more conservative (higher) value.
 
-### Gearbox backlash
+#### Gearbox backlash
 
 Many FRC turrets use high-reduction gearboxes (like a VersaPlanetary) or large ring gears. If there is "slop" or play in the gears, SysId will pick up that tiny movement before the turret actually starts rotating.
 
@@ -120,7 +121,7 @@ The issue here is that this can result in a `kS` value that is too low, causing 
 
 To addres this, you should ensure the turret has a slight load on it or that the gears are properly tensioned. When looking at the SysId data, look for "noise" at the very beginning of the velocity graph.
 
-### High reduction vs. resolution
+#### High reduction vs. resolution
 
 Turrets usually move much _slower_ than flywheels or drivetrains but require much higher _precision_.
 
@@ -128,16 +129,46 @@ The issue here is that if your encoder is on the motor (before the gearbox), the
 
 Addressing this risk is simple: ensure your encoder CPR and gearing ratio are entered _perfectly_ into the SysId tool. If using a TalonFX, the built-in rotor encoder is usually the best source for profiling data.  (The same may be true for other controllers.)
 
-### Soft limits while profiling
+#### Soft limits while profiling
 
 During characterization, the motor controller's built-in "soft limits" can interfere with the test data by cutting voltage prematurely.
 
 As a result, you'll want to temporarily disable soft limits in your SysId Routine code, but be doubly vigilant with the physical safety of the robot. You want "pure" voltage-to-movement data without the controller intervening.
 
+### SysId settings to use
+
+When analyzing the data, you'll select:
+* Analysis Type: General or Position.
+* Units: Rotations or Degrees. (Using Rotations is usually easier because it matches the internal math of the TalonFX/SparkMax.)
+* Total Gearing: the ratio from the motor's internal encoder to the actual turret ring. (For example, if your motor turns 100 times to move the turret once, your gearing is 100:1.)
+   * If this is wrong, your `kV` can be off by an order of magnitude (or more), and your turret will either crawl at a snail's pace or slam into the hard stops.
+* Gain Schedule: Select Position.
+* Measurement Delay: For most FRC setups, a value between 10ms and 20ms is standard. This accounts for the time it takes the signal to travel over the CAN bus.
+* Controller Period: Set this to 0.001s (1ms) if you are using a TalonFX or SparkMax with the PID loop running on the hardware. If you are running the PID loop in your `periodic()` method, set it to 0.02s (20ms).
+
+SysId doesn't just give you one `kP` value; it lets you decide how aggressive the turret should be using the LQR (Linear Quadratic Regulator) sliders.
+* Max Error: This is the "tolerance." How many rotations/degrees is an "acceptable" mistake? For a turret, you might set this to 0.01 rotations (about 3.6°).
+   * If the turret is "jittery", you can increase the Max Error slider. This will lower the calculated `kP` and make the turret less twitchy.
+* Max Control Effort: Usually set to 12.0 (representing 12 Volts).
+
+Because turrets are prone to backlash (slop in the gears), your velocity data might look "noisy."
+* Window Size: If the velocity graph (top left) looks like a jagged saw blade, increase the Window Size to smooth the data.
+* Trim: Use the "Trim" tool to cut off the data at the very end of the run where the turret might have hit a limit or the operator let go of the button.
+
+### Sanity checking the results
+
+When you get your results, look at the R-squared (`r^2`) value for the Velocity vs. Voltage graph.
+* 0.95 or higher: Excellent. Your `kV` is reliable.
+* Below 0.90: Something is wrong. Usually, this means the turret was binding, the wires were pulling too hard, or the battery was dying.
+* If you are getting a high `kS` (static) value, but the turret still won't move when you command it, check if you profiled it while the robot wasn't fully assembled. The friction changes significantly when the turret is carrying a heavy shooter assembly!
+
 ### A final tip
 
 After SysId gives you a `kS` value, it's good to manually test it.
-* If SysId says `kS` is `0.15V`, try to move the turret with `0.14V` in the code. If it doesn't move, the value is good. If the turret moves at `0.10`V`, the SysId test was likely skewed by gravity or momentum, and you should lower the value to avoid "jitter."
+
+For example, let's say that SysId says `kS` is `0.15V`.
+* Try to move the turret with `0.14V` in the code. If it doesn't move, the value is good.
+* If the turret is able to move at a value like `0.10V` (vs. the `0.15V` value), the SysId test was likely skewed by gravity or momentum, and you should lower the value to avoid "jitter."
 
 ## Approach 2 - Manual tuning
 
