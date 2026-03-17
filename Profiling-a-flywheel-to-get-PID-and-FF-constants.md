@@ -38,7 +38,7 @@ This is a fast, generally simple approach, but is also less precise than using S
    * This is where logging/displaying the motor speed within the dashboard is helpful (if not _essential_), though a "calibrated eardrum" may be a little helpful in trying to find this this (by listening to the motor speed).
 
 # Also worth noting
-* For flywheels, you can generally ignore kI and kD.  The latter can cause instability, and usually isn't needed; if we see a persistent small gap between the target RPM and what we're actually getting out of the subsystem, then try adding a tiny bit of kI (it'll add up quickly).
+* For flywheels, you can generally ignore kI and kD.  The latter can cause instability, and usually isn't needed; if we see a persistent small gap between the target RPM and what we're actually getting out of the subsystem, then try adding a **tiny** bit of kI. (This will add up quickly.)
 * kS usually isn't a factor for a high-speed flywheel, so you can generally get away with treating this as 0.
 * kP will usually be a very small number (e.g., 0.0001 to 0.0005) because of the high-speed updating provided by the onboard control.  (For WPILib PID control, it'll still be small, but not nearly *as* small.)
    * If you see the motor stuttering or making a high-pitched noise, the kP value is too high for the update cycle, and you need to reduce it.
