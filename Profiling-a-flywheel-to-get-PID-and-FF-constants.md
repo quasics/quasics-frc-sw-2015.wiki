@@ -35,7 +35,7 @@ This is a fast, generally simple approach, but is also less precise than using S
    * For this target value, we'll aim for the RPM to be right around (or just below) what we think we want to use for the shooting speed.
    * Note that this means that we can also generate different values if we want to have different speeds for different ranges, etc.
 * Gradually increase kP until the flywheel comes back up to speed quickly after we fire the ball.
-   * This is where logging/displaying the motor speed within the dashboard is helpful (if not _essential), though a "calibrated eardrum" may be a little helpful in trying to find this this (by listening to the motor speed).
+   * This is where logging/displaying the motor speed within the dashboard is helpful (if not _essential_), though a "calibrated eardrum" may be a little helpful in trying to find this this (by listening to the motor speed).
 
 # Also worth noting
 * For flywheels, you can generally ignore kI and kD.  The latter can cause instability, and usually isn't needed; if we see a persistent small gap between the target RPM and what we're actually getting out of the subsystem, then try adding a tiny bit of kI (it'll add up quickly).
