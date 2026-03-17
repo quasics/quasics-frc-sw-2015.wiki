@@ -28,8 +28,10 @@ However, there's more work that's involved, so if you need something quick and d
 
 This is a fast, generally simple approach, but is also less precise than using SysId to _really_ get the values dialed in.
 
+### Steps you'll need to take
+
 * Start by setting kP, kI, and kD to 0.
-* Figure out the feedforward value by increasing the feedforward gain until the flywheel reaches your target RPM (see below) using only feedforward.
+* Figure out the feedforward value by increasing the feedforward gain until the flywheel reaches your target RPM (see below) using *only* feedforward.
    * For this target value, we'll aim for the RPM to be right around (or just below) what we think we want to use for the shooting speed.
    * Note that this means that we can also generate different values if we want to have different speeds for different ranges, etc.
 * Gradually increase kP until the flywheel comes back up to speed quickly after we fire the ball.
