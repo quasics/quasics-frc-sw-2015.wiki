@@ -49,6 +49,8 @@ This is a fast, generally simple approach, but is also less precise than using S
 
 **TODO: Add details, expanding on the following notes**
 
+*(Please note that the following is theoretical on the author's part, since Quasics has never built a rotating turret for a shooter.  However, it's based on information shared by those that have, and generally makes sense from a "just physics" angle.  Please feel free to provide corrections as needed!)*
+
 ## Differences from flywheel control
 
 While flywheel control is about **velocity** (steady state speed), a rotating turret is about **position** control. This introduces a few new challenges, primarily related to things like:
